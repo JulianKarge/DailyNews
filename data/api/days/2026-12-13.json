@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-13",
+  "date": "2026-12-13",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 13.12.2026",
+  "title": "Daily AI News, Sonntag, 13.12.2026",
+  "dek": "Google öffnet seinen Gemini-Agenten für Firmen jeder Größe, Anthropic nimmt Claude Duet aus der Testphase, und OpenAI bringt GPT-6.3 Astra in ChatGPT.",
+  "summary": "Alle drei Anbieter schieben diese Woche KI-Assistenten weiter in den Arbeitsalltag. Für Betriebe zählt vor allem, was davon schon verfügbar ist und was in Europa noch fehlt.",
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-13T19:13:11Z",
+  "tags": [
+    "Google",
+    "Gemini",
+    "Workspace",
+    "Agenten",
+    "Anthropic",
+    "Claude",
+    "EU",
+    "OpenAI",
+    "ChatGPT",
+    "GPT-6.3",
+    "Preise"
+  ],
+  "hero": {
+    "topic": "Google öffnet seinen Gemini-Agenten für Firmen jeder Größe, Anthropic nimmt Claude Duet aus der Testphase, und OpenAI bringt GPT-6.3 Astra in ChatGPT.",
+    "accent": "#3369f2",
+    "image_alt": "Abstrakte KI-News-Karte für Sonntag, 13.12.2026"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-13.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-13.html",
+  "items": [
+    {
+      "title": "Google öffnet den Gemini-Agenten für Unternehmen jeder Größe",
+      "summary": "Google hat am 9. Dezember angekündigt, dass der Gemini-Agent, ein KI-Assistent für Büroaufgaben, nun Firmen jeder Größe offensteht. Er ist in Google Workspace eingebaut, lässt sich auch aus Slack aufrufen und bekommt in einer Vorschau eigene kleine Spezialagenten, sogenannte Minis. Neue Business-Kunden erhalten ihn ohne Zusatzpaket, bestehende Kunden in den kommenden Wochen.",
+      "why_it_matters": "Wenn Sie Workspace nutzen, sollten Sie im Admin-Bereich prüfen, ob und wann der Agent bei Ihnen auftaucht und wer ihn nutzen darf. Preise und die Verfügbarkeit in der EU nennt Google in der Ankündigung nicht, auch Datenresidenz-Kontrollen sollen erst Anfang 2027 folgen. Klären Sie das, bevor Sie Kundendaten damit verarbeiten.",
+      "source": {
+        "name": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+      },
+      "sources": [
+        {
+          "name": "Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Workspace",
+        "Agenten"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude Duet verlässt die Testphase, in der EU aber noch nicht verfügbar",
+      "summary": "Anthropic hat am 10. Dezember mitgeteilt, dass Claude Duet keine Warteliste mehr hat. Der Assistent verbindet sich mit E-Mail und Kalender und übernimmt Aufgaben von sich aus. Er steht Pro-, Max-, Ultra- und Team-Nutzern zur Verfügung, bei Team-Tarifen wird er am 17. Dezember eingeschaltet.",
+      "why_it_matters": "Der Dienst ist laut Anthropic im Europäischen Wirtschaftsraum, in Großbritannien und in der Schweiz noch nicht verfügbar. Für deutsche Betriebe ist das also zunächst eine Beobachtungsmeldung. Wer einen Team-Tarif außerhalb dieser Regionen hat, kann als Inhaber die Funktion früher aktivieren oder ausgeschaltet lassen.",
+      "source": {
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+      },
+      "sources": [
+        {
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Agenten",
+        "EU"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI startet GPT-6.3 Astra in ChatGPT mit dreifacher Nutzung",
+      "summary": "OpenAI hat am 11. Dezember das Modell GPT-6.3 Astra vorgestellt. Es ist in ChatGPT für Plus, Pro, Business, Edu und Enterprise sowie in Codex und per API verfügbar. Neu sind Audio- und Videoverständnis und ein Dauermodus für lange Aufgaben, die API-Preise bleiben laut OpenAI gleich.",
+      "why_it_matters": "Plus-, Pro- und Business-Nutzer bekommen nach Angaben von OpenAI dreimal so viel Nutzung wie mit dem Vorgänger, ohne Aufpreis. Das lohnt einen Test mit Ihren typischen Aufgaben wie Angeboten, Auswertungen oder Dokumenten mit Bildern. Prüfen Sie, ob Ihre Ergebnisse besser werden, bevor Sie Arbeitsabläufe umstellen.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-6.3",
+        "Preise"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+    },
+    {
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    }
+  ]
+}

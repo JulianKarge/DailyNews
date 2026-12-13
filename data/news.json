@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-13",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 13.12.2026",
+    "title": "Daily AI News, Sonntag, 13.12.2026",
+    "summary": "Google öffnet seinen Gemini-Agenten für Firmen jeder Größe, Anthropic nimmt Claude Duet aus der Testphase, und OpenAI bringt GPT-6.3 Astra in ChatGPT.",
+    "file": "pages/2026-12-13.html",
+    "markdownFile": "news/2026-12-13.md",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Workspace",
+      "Agenten",
+      "Anthropic",
+      "Claude",
+      "EU",
+      "OpenAI",
+      "ChatGPT",
+      "GPT-6.3",
+      "Preise"
+    ],
+    "sources": [
+      {
+        "label": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+      },
+      {
+        "label": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+      }
+    ]
+  },
+  {
     "date": "2026-10-14",
     "weekday": "Mittwoch",
     "dateLabel": "Mittwoch, 14.10.2026",

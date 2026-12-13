@@ -4,11 +4,43 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-10-14T14:13:58Z",
-  "count": 83,
-  "latest_date": "2026-10-14",
+  "updated_at": "2026-12-13T19:13:11Z",
+  "count": 84,
+  "latest_date": "2026-12-13",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-13",
+      "date": "2026-12-13",
+      "weekday": "Sonntag",
+      "date_label": "Sonntag, 13.12.2026",
+      "title": "Daily AI News, Sonntag, 13.12.2026",
+      "dek": "Google öffnet seinen Gemini-Agenten für Firmen jeder Größe, Anthropic nimmt Claude Duet aus der Testphase, und OpenAI bringt GPT-6.3 Astra in ChatGPT.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Workspace",
+        "Agenten",
+        "Anthropic",
+        "Claude",
+        "EU",
+        "OpenAI",
+        "ChatGPT",
+        "GPT-6.3",
+        "Preise"
+      ],
+      "hero": {
+        "topic": "Google öffnet seinen Gemini-Agenten für Firmen jeder Größe, Anthropic nimmt Claude Duet aus der Testphase, und OpenAI bringt GPT-6.3 Astra in ChatGPT.",
+        "accent": "#3369f2",
+        "image_alt": "Abstrakte KI-News-Karte für Sonntag, 13.12.2026"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-13.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-13.html",
+      "item_count": 3,
+      "source_count": 4
+    },
     {
       "id": "2026-10-14",
       "date": "2026-10-14",
