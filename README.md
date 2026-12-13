@@ -32,10 +32,8 @@ Empfohlene Pages-Einstellung:
 
 - Source: `Deploy from a branch` → `main` → `/root`
 
-## Workflow-Idee
+## Wie die News entstehen
 
-Telegram bekommt künftig nur noch kurze Hinweise wie:
+Ein geplanter Claude-Code-Cloud-Task läuft einmal täglich auf den Servern von Anthropic, ohne dass ein eigener Rechner an sein muss. Er recherchiert die wichtigsten KI-Meldungen für kleine und mittlere Betriebe, schreibt `data/api/days/YYYY-MM-DD.json`, baut den Feed mit `scripts/build_feed.py` und pusht direkt auf `main`.
 
-> Daily News ist online: https://juliankarge.github.io/DailyNews/
-
-Der vollständige Digest landet hier im Repo.
+Der vollständige Auftrag für den Agenten steht in `CLAUDE.md`. Das Skript prüft jede Tagesdatei gegen die redaktionellen Regeln und erzeugt Index, Tagesseite und Markdown-Archiv.
