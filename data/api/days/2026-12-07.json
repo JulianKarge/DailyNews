@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "weekday": "Montag",
+  "date_label": "Montag, 07.12.2026",
+  "title": "Daily AI News, Montag, 07.12.2026",
+  "issue": 180,
+  "dek": "Meta startet den KI-Agenten Muse in Deutschland, und Google Sheets baut aus Tabellen Mini-Apps, jetzt auch auf Deutsch.",
+  "summary": "Zwei Assistenten, die mehr tun als antworten: einer erledigt Aufgaben im Netz, der andere baut aus Ihren Zahlen kleine Programme. Beide wollen Zugriff auf Daten, deshalb lohnt der Blick in die Einstellungen.",
+  "mood": "curious",
+  "ball_take": "Zwei neue Helfer auf Deutsch: Ausprobieren ja, Kundendaten erst nach dem Kleingedruckten.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Meta",
+    "Muse",
+    "Agenten",
+    "WhatsApp",
+    "Datenschutz",
+    "Google",
+    "Sheets",
+    "Gemini",
+    "Workspace",
+    "Deutsch"
+  ],
+  "hero": {
+    "topic": "Meta startet den KI-Agenten Muse in Deutschland, und Google Sheets baut aus Tabellen Mini-Apps, jetzt auch auf Deutsch.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-07.svg",
+    "image_alt": "Titelbild der KI-News vom 07.12.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-07.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-07.html",
+  "items": [
+    {
+      "title": "Meta startet den KI-Agenten Muse in Deutschland, auch über WhatsApp",
+      "summary": "Meta hat am 7. Dezember seinen persönlichen KI-Agenten Muse in Deutschland gestartet. Er läuft als App für iOS und Android, auf muse.ai und über WhatsApp und steht Menschen ab 18 offen. Die Grundnutzung ist kostenlos, optionale Abos schalten mehr Funktionen frei. Muse kann Mails senden, Reisen buchen, Webformulare ausfüllen und Erstattungen verhandeln, auch weiter, wenn die App geschlossen ist. Vor wichtigen Aktionen wie einem Mailversand oder Kauf fragt er nach.",
+      "why_it_matters": "Mitarbeitende könnten Muse privat nutzen, dienstliche oder Kundendaten gehören ohne klare Regel nicht hinein. Meta sagt, Gespräche gelangen nicht in die Werbesysteme, und Nutzer entscheiden selbst, ob ihre Eingaben das Training der Meta-KI verbessern, private Nachrichten wie Mails sind davon ausgenommen. Prüfen Sie die Einstellung. Einen Tarif für Firmen nennt die Meldung nicht.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-12-07",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-07-1.svg",
+      "source": {
+        "name": "Meta",
+        "url": "https://about.fb.com/de/news/2026/12/muse-startet-in-deutschland-der-persoenliche-ki-agent-den-du-steuerst/"
+      },
+      "sources": [
+        {
+          "name": "Meta",
+          "url": "https://about.fb.com/de/news/2026/12/muse-startet-in-deutschland-der-persoenliche-ki-agent-den-du-steuerst/"
+        }
+      ],
+      "tags": [
+        "Meta",
+        "Muse",
+        "Agenten",
+        "WhatsApp",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Sheets Canvas: Gemini baut aus Tabellen Mini-Apps, jetzt auch auf Deutsch",
+      "summary": "Die Funktion Canvas in Google Sheets erzeugt mit Gemini aus Tabellendaten per Texteingabe interaktive Mini-Apps. Bisher gab es sie nur auf Englisch, jetzt kommen 28 Sprachen dazu, darunter Deutsch. Titel, Beschriftungen und Bedienelemente entstehen in der gewählten Sprache, Datum, Zahlen und Währungen folgen den Einstellungen der Tabelle. Verfügbar ist die Funktion in Business und Enterprise Standard und Plus, der Rollout läuft seit dem 2. Dezember.",
+      "why_it_matters": "Aus einer Preisliste kann so ein Angebotsrechner werden, aus Auftragsdaten eine Übersicht, ohne Programmierkenntnisse. Die Funktion ist für Nutzer mit Gemini in Sheets standardmäßig verfügbar, es gelten Nutzungslimits pro Person. Kontrollieren Sie Ergebnisse und Formeln, bevor Sie sie an Kunden weitergeben oder Entscheidungen darauf stützen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-07",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-07-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Sheets",
+        "Gemini",
+        "Workspace",
+        "Deutsch"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Meta",
+      "url": "https://about.fb.com/de/news/2026/12/muse-startet-in-deutschland-der-persoenliche-ki-agent-den-du-steuerst/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html"
+    }
+  ]
+}

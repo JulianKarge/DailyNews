@@ -35,7 +35,8 @@
   "hero": {
     "topic": "Enterprise-AI, Long-Horizon-Modelle und Multi-Agent-Orchestrierung",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 22.06.2026"
+    "image_alt": "Titelbild der KI-News vom 22.06.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-22.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-22.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-22.html",
@@ -62,7 +63,10 @@
         "Enterprise AI",
         "Coding Agents"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-22-1.svg"
     },
     {
       "title": "Z.AI stellt GLM-5.2 für Long-Horizon-Aufgaben vor",
@@ -86,7 +90,10 @@
         "Agents",
         "Coding"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-22-2.svg"
     },
     {
       "title": "Sakana AI stellt Fugu als Multi-Agent-System hinter einer API vor",
@@ -114,7 +121,10 @@
         "API",
         "Automation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-22-3.svg"
     },
     {
       "title": "Hugging Face skizziert Agentic Resource Discovery für Tool- und Agenten-Suche",
@@ -138,7 +148,10 @@
         "Tool Discovery",
         "Automation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-22-4.svg"
     }
   ],
   "item_count": 4,
@@ -170,5 +183,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-22.md",
     "html_url": "pages/2026-06-22.html"
-  }
+  },
+  "mood": "calm",
+  "issue": 12
 }

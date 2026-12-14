@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-21",
+  "date": "2026-09-21",
+  "weekday": "Montag",
+  "date_label": "Montag, 21.09.2026",
+  "title": "Daily AI News, Montag, 21.09.2026",
+  "issue": 103,
+  "dek": "Google Sheets bekommt eine manuelle Berechnung und ein Workday-Add-on für Finanzplanung, und Amazon sperrt Metas KI-Agenten Muse vom Online-Einkauf aus.",
+  "summary": "Tabellen werden steuerbarer, Planungsdaten wandern ohne CSV-Umweg in Sheets, und beim Einkaufen durch KI-Agenten zeigt Amazon, wo die Grenzen liegen. Alles hat mit Kontrolle über Abläufe zu tun.",
+  "mood": "curious",
+  "ball_take": "Sheets lässt Sie das Rechnen anhalten, Amazon lässt fremde Agenten gar nicht erst einkaufen. Kontrolle ist heute das Stichwort.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Sheets",
+    "Tabellen",
+    "Workspace",
+    "Workday",
+    "Finanzplanung",
+    "Amazon",
+    "Meta",
+    "Muse",
+    "KI-Agenten",
+    "E-Commerce"
+  ],
+  "hero": {
+    "topic": "Google Sheets bekommt eine manuelle Berechnung und ein Workday-Add-on für Finanzplanung, und Amazon sperrt Metas KI-Agenten Muse vom Online-Einkauf aus.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-21.svg",
+    "image_alt": "Titelbild der KI-News vom 21.09.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-21.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-21.html",
+  "items": [
+    {
+      "title": "Google Sheets bekommt eine Einstellung für manuelle Berechnung",
+      "summary": "Google Sheets lässt sich künftig so einstellen, dass die automatische Neuberechnung pausiert. Man ändert viele Werte, löst die Berechnung dann für die ganze Tabelle aus und prüft das Ergebnis. Die Funktion ist standardmäßig aus und liegt unter Datei, Einstellungen, Berechnungseinstellungen. Administratoren können sie nicht steuern.",
+      "why_it_matters": "Bei großen Tabellen mit vielen Formeln, etwa Kalkulationen oder Szenario-Rechnungen, spart das Wartezeit und verhindert, dass sich Zufallswerte oder Zeitstempel ständig ändern. Vergessen Sie aber nicht, vor dem Versenden neu zu berechnen, sonst gehen veraltete Zahlen an Kunden. Das Rollout läuft in Stufen und kann bis zu 15 Tage dauern.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-21-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/new-manual-calculation-setting-in-Google-Sheets.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/new-manual-calculation-setting-in-Google-Sheets.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Sheets",
+        "Tabellen",
+        "Workspace"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Workday-Add-on holt Planungsdaten live in Google Sheets",
+      "summary": "Im Google Workspace Marketplace gibt es ein Add-on, das Adaptive von Workday mit Google Sheets verbindet. Berichte lassen sich live abrufen und aktualisieren, Vorlagen wiederverwenden, und Budgetänderungen können zurückgeschrieben werden, abgesichert über die Rechte in Adaptive und ein Prüfprotokoll. Es braucht eine Adaptive-Lizenz.",
+      "why_it_matters": "Für Firmen, die Adaptive nutzen, entfällt das manuelle Herunterladen und Einlesen von CSV-Dateien. Für alle anderen ist es ein Beispiel dafür, wie Planungssoftware und Tabellen enger zusammenwachsen. Administratoren müssen Sheets zuerst in Workday freigeben, bevor das Add-on installiert wird.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-21-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/use-ai-to-supercharge-your-financial-analysis-with-Workday-for-Google-Sheets.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/use-ai-to-supercharge-your-financial-analysis-with-Workday-for-Google-Sheets.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Sheets",
+        "Workday",
+        "Finanzplanung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Amazon sperrt Metas KI-Agenten Muse vom Online-Shopping aus",
+      "summary": "Amazon hat Metas neuen KI-Agenten Muse auf Amazon.com gesperrt. Laut Amazon wurde der Agent ohne Vereinbarung eingesetzt, gibt sich beim Surfen nicht als KI zu erkennen und speichert offenbar Kundendaten. Meta sagt, Muse sehe keine Passwörter oder Zahlungsdaten. Nutzer sehen einen Hinweis auf einen Verstoß gegen die Nutzungsbedingungen. So berichtet The Decoder.",
+      "why_it_matters": "Wer Waren online verkauft, kann Agenten per Nutzungsbedingungen aussperren, muss aber damit rechnen, dass Kunden künftig KI einkaufen lassen. Wer selbst Agenten zum Bestellen einsetzt, sollte wissen, dass große Marktplätze sie blockieren können. Klären Sie, ob Ihre Plattform Regeln für automatisierte Zugriffe hat.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-09-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-21-3.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/amazon-sperrt-metas-ki-agenten-muse-vom-online-shopping-aus/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/amazon-sperrt-metas-ki-agenten-muse-vom-online-shopping-aus/"
+        }
+      ],
+      "tags": [
+        "Amazon",
+        "Meta",
+        "Muse",
+        "KI-Agenten",
+        "E-Commerce"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/new-manual-calculation-setting-in-Google-Sheets.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/use-ai-to-supercharge-your-financial-analysis-with-Workday-for-Google-Sheets.html"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/amazon-sperrt-metas-ki-agenten-muse-vom-online-shopping-aus/"
+    }
+  ]
+}

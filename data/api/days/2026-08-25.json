@@ -55,7 +55,8 @@
   "hero": {
     "topic": "Coding-Kosten, Dokument-zu-Video, Enterprise-Agenten, AI-Missbrauch, sichtbare Workflows und Lernen mit AI",
     "accent": "#f97316",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 25.08.2026"
+    "image_alt": "Titelbild der KI-News vom 25.08.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-25.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-25.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-25.html",
@@ -87,7 +88,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-25-1.svg"
     },
     {
       "title": "Alibaba macht aus Dokumenten längere AI-Videos",
@@ -120,7 +124,10 @@
       "source": {
         "name": "QwenCloud",
         "url": "https://qwencloud.com/models/wan3.0-video"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-25-2.svg"
     },
     {
       "title": "Cohere schiebt Coding-Agenten stärker in die Unternehmens-Ecke",
@@ -148,7 +155,10 @@
       "source": {
         "name": "Cohere",
         "url": "https://cohere.com/north-mini-code"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-25-3.svg"
     },
     {
       "title": "Agenten-Sicherheit bekommt eine unbequem konkrete Frage: Was darf am Ende passieren?",
@@ -173,7 +183,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2608.21126v1"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-25-4.svg"
     },
     {
       "title": "OpenAI zeigt, wie billig politische Scheinwelten werden",
@@ -202,7 +215,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-25-5.svg"
     },
     {
       "title": "Gradio macht AI-Pipelines sichtbar statt nur lauffähig",
@@ -227,7 +243,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/gradio-workflow-guide"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-25-6.svg"
     },
     {
       "title": "Ein Paper erinnert: Wer AI immer sofort fragt, lernt weniger selbst",
@@ -252,7 +271,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2608.23543v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-25-7.svg"
     }
   ],
   "sources": [
@@ -300,5 +322,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2608.23543v1"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 76
 }

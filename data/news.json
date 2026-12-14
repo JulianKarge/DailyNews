@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-14",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 14.12.2026",
+    "title": "Daily AI News, Montag, 14.12.2026",
+    "summary": "n8n bringt seine KI-Agenten in Microsoft Teams und WhatsApp, Microsoft lässt Copilot über Konnektoren in andere Systeme schreiben, und der Bitkom legt einen Leitfaden für KI-Agenten in der Personalarbeit vor.",
+    "file": "pages/2026-12-14.html",
+    "markdownFile": "news/2026-12-14.md",
+    "tags": [
+      "n8n",
+      "Agenten",
+      "Microsoft Teams",
+      "WhatsApp",
+      "Microsoft",
+      "Copilot",
+      "Konnektoren",
+      "Administration",
+      "Bitkom",
+      "Personal",
+      "Leitfaden"
+    ],
+    "sources": [
+      {
+        "label": "n8n Blog",
+        "url": "https://blog.n8n.io/agent-channels/"
+      },
+      {
+        "label": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344"
+      },
+      {
+        "label": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "weekday": "Sonntag",
     "dateLabel": "Sonntag, 13.12.2026",
@@ -36,6 +72,2051 @@
       {
         "label": "CNBC",
         "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 12.12.2026",
+    "title": "Daily AI News, Samstag, 12.12.2026",
+    "summary": "Microsoft schließt eine zweite, bereits ausgenutzte IIS-Lücke per Notfallupdate, ein Zahlungsdienstleister verliert Daten von 500.000 Ryanair-Kunden, und Anthropic stellt Dispatch in Cowork ein.",
+    "file": "pages/2026-12-12.html",
+    "markdownFile": "news/2026-12-12.md",
+    "tags": [
+      "Microsoft",
+      "IIS",
+      "Windows Server",
+      "Notfallupdate",
+      "Sicherheit",
+      "Datenleck",
+      "Zahlungsdienstleister",
+      "Ryanair",
+      "Datenschutz",
+      "Dienstleister",
+      "Anthropic",
+      "Claude",
+      "Cowork",
+      "Dispatch",
+      "Abschaltung"
+    ],
+    "sources": [
+      {
+        "label": "Dr. Web",
+        "url": "https://www.drweb.de/iis-notfallupdate-sicherheitsluecke-ausgenutzt/"
+      },
+      {
+        "label": "Dr. Web",
+        "url": "https://www.drweb.de/ryanair-apexx-datenleck-500000-kunden/"
+      },
+      {
+        "label": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/dispatch-is-now-retired"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 11.12.2026",
+    "title": "Daily AI News, Freitag, 11.12.2026",
+    "summary": "Der Bundestag beschließt den digitalen Kassenbon ab 2028, Verbraucherzentralen warnen vor Phishing mit echten Buchungsdaten, und Google Pics nutzt Nano Banana 3.",
+    "file": "pages/2026-12-11.html",
+    "markdownFile": "news/2026-12-11.md",
+    "tags": [
+      "Kassenbon",
+      "Bundestag",
+      "Kasse",
+      "Digitalisierung",
+      "Handel",
+      "Phishing",
+      "WhatsApp",
+      "Datenleck",
+      "Gastgewerbe",
+      "Verbraucherzentrale",
+      "Google",
+      "Pics",
+      "Nano Banana",
+      "Workspace",
+      "Bildbearbeitung"
+    ],
+    "sources": [
+      {
+        "label": "Stuttgarter Zeitung (dpa)",
+        "url": "https://www.stuttgarter-zeitung.de/politik/ab-2028-kassenbon-wird-digital-bundestag-beschliesst-aenderung-79846657.html"
+      },
+      {
+        "label": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/node/127848"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 10.12.2026",
+    "title": "Daily AI News, Donnerstag, 10.12.2026",
+    "summary": "Das EU-Gericht bestätigt das Verbot von Metas Verhaltenswerbung ohne Einwilligung, geteilte Ablagen in Google Drive fassen eine Million Elemente, und die Gemini-App bekommt Plugins für Büro und Geschäft.",
+    "file": "pages/2026-12-10.html",
+    "markdownFile": "news/2026-12-10.md",
+    "tags": [
+      "Meta",
+      "EU-Gericht",
+      "Datenschutz",
+      "Werbung",
+      "Einwilligung",
+      "Google",
+      "Drive",
+      "Workspace",
+      "Speicher",
+      "Teams",
+      "Gemini",
+      "Plugins",
+      "Marketing"
+    ],
+    "sources": [
+      {
+        "label": "Dr. Web",
+        "url": "https://www.drweb.de/meta-eu-gericht-werbung-einwilligung/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 09.12.2026",
+    "title": "Daily AI News, Mittwoch, 09.12.2026",
+    "summary": "Das Kabinett will, dass ein Antrag bei Schweigen der Behörde als genehmigt gilt, der Dezember-Patchday bringt 1.331 Fixes und einen Exchange-Zero-Day ohne Patch, und Claude schaltet Schreibrechte im Microsoft-365-Connector ein.",
+    "file": "pages/2026-12-09.html",
+    "markdownFile": "news/2026-12-09.md",
+    "tags": [
+      "Bundesregierung",
+      "Verwaltung",
+      "Genehmigung",
+      "Gesetz",
+      "Bürokratieabbau",
+      "Microsoft",
+      "Patchday",
+      "Exchange",
+      "Zero-Day",
+      "Sicherheit",
+      "Anthropic",
+      "Claude",
+      "Microsoft 365",
+      "Admin",
+      "Berechtigungen"
+    ],
+    "sources": [
+      {
+        "label": "Bundesregierung",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/schnellere-behoerden-bescheide-2464384"
+      },
+      {
+        "label": "ChannelPartner",
+        "url": "https://www.channelpartner.de/article/4258430/microsoft-schliest-mit-dezember-patch-day-auch-zero-day-luecke-in-exchange.html"
+      },
+      {
+        "label": "Netzwoche",
+        "url": "https://www.netzwoche.ch/news/2026-12-09/microsoft-warnt-vor-aktiv-ausgenutzter-zero-day-luecke-in-exchange-server"
+      },
+      {
+        "label": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 08.12.2026",
+    "title": "Daily AI News, Dienstag, 08.12.2026",
+    "summary": "Canva startet den KI-Assistenten Cora, Google Meet erkennt Notizen und Transkripte in 25 Sprachen, und Claude Tag in Slack ist allgemein verfügbar.",
+    "file": "pages/2026-12-08.html",
+    "markdownFile": "news/2026-12-08.md",
+    "tags": [
+      "Canva",
+      "Cora",
+      "Design",
+      "Marketing",
+      "Agenten",
+      "Google",
+      "Meet",
+      "Transkript",
+      "Gemini",
+      "Sprachen",
+      "Anthropic",
+      "Claude",
+      "Slack",
+      "Team"
+    ],
+    "sources": [
+      {
+        "label": "Digital Trends",
+        "url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html"
+      },
+      {
+        "label": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 07.12.2026",
+    "title": "Daily AI News, Montag, 07.12.2026",
+    "summary": "Meta startet den KI-Agenten Muse in Deutschland, und Google Sheets baut aus Tabellen Mini-Apps, jetzt auch auf Deutsch.",
+    "file": "pages/2026-12-07.html",
+    "markdownFile": "news/2026-12-07.md",
+    "tags": [
+      "Meta",
+      "Muse",
+      "Agenten",
+      "WhatsApp",
+      "Datenschutz",
+      "Google",
+      "Sheets",
+      "Gemini",
+      "Workspace",
+      "Deutsch"
+    ],
+    "sources": [
+      {
+        "label": "Meta",
+        "url": "https://about.fb.com/de/news/2026/12/muse-startet-in-deutschland-der-persoenliche-ki-agent-den-du-steuerst/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 06.12.2026",
+    "title": "Daily AI News, Sonntag, 06.12.2026",
+    "summary": "Die EZB-Umfrage zeigt, dass 44 Prozent der Erwerbstätigen im Euroraum KI wöchentlich bei der Arbeit nutzen, und Claude kann Dateien und Mails nach Microsoft-Vertraulichkeitsstufe sperren.",
+    "file": "pages/2026-12-06.html",
+    "markdownFile": "news/2026-12-06.md",
+    "tags": [
+      "EZB",
+      "Umfrage",
+      "KI am Arbeitsplatz",
+      "Euroraum",
+      "Produktivität",
+      "Anthropic",
+      "Claude",
+      "Microsoft 365",
+      "Purview",
+      "Datenschutz"
+    ],
+    "sources": [
+      {
+        "label": "Retail-News",
+        "url": "https://retail-news.de/ezb-umfrage-ki-arbeit-jobs-preise-euroraum/"
+      },
+      {
+        "label": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 05.12.2026",
+    "title": "Daily AI News, Samstag, 05.12.2026",
+    "summary": "OpenAI und Anthropic melden Schwächen in der Verschlüsselung, die ihre KI fand, das WEF sieht bis 2032 netto 89 Millionen neue Jobs, und OpenEuroLLM veröffentlicht Prelude 9B.",
+    "file": "pages/2026-12-05.html",
+    "markdownFile": "news/2026-12-05.md",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Verschlüsselung",
+      "Post-Quanten",
+      "Sicherheit",
+      "WEF",
+      "Arbeitsmarkt",
+      "Weiterbildung",
+      "KI",
+      "Studie",
+      "OpenEuroLLM",
+      "Prelude",
+      "Open Source",
+      "EU",
+      "Sprachmodell"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      },
+      {
+        "label": "produktion.de",
+        "url": "https://www.produktion.de/wirtschaft/zukunft-der-arbeitsplaetze-bis-2032-89-millionen-neue-jobs-unterm-strich-aber-wachsende-qualifikationsluecke/2778429"
+      },
+      {
+        "label": "Dr. Web",
+        "url": "https://www.drweb.de/prelude-9b-offenes-ki-modell-openeurollm/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 04.12.2026",
+    "title": "Daily AI News, Freitag, 04.12.2026",
+    "summary": "Der Bankenverband warnt, dass KI Online-Betrüger schneller macht, ein Gericht hält eine nur per TLS verschickte Rechnungs-Mail nicht für sicher genug, und Google Forms nimmt Datei-Uploads in geteilten Ablagen an.",
+    "file": "pages/2026-12-04.html",
+    "markdownFile": "news/2026-12-04.md",
+    "tags": [
+      "Bankenverband",
+      "Betrug",
+      "KI",
+      "Umfrage",
+      "Zahlungsverkehr",
+      "DSGVO",
+      "Rechnung",
+      "E-Mail",
+      "Verschlüsselung",
+      "Urteil",
+      "Google",
+      "Forms",
+      "Workspace",
+      "Drive",
+      "Upload"
+    ],
+    "sources": [
+      {
+        "label": "t3n",
+        "url": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903/"
+      },
+      {
+        "label": "Jura Online",
+        "url": "https://jura-online.de/blog/2026/12/02/wer-haftet-fuer-unsichere-e-mail-rechnung/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 03.12.2026",
+    "title": "Daily AI News, Donnerstag, 03.12.2026",
+    "summary": "BSI und CERT-Bund zählen rund 13.000 offene Exchange-Server ohne Updates, und Google Meet übersetzt Sprache schneller und fasst verpasste Besprechungen als Video zusammen.",
+    "file": "pages/2026-12-03.html",
+    "markdownFile": "news/2026-12-03.md",
+    "tags": [
+      "Microsoft",
+      "Exchange",
+      "BSI",
+      "Updates",
+      "Sicherheit",
+      "Google",
+      "Meet",
+      "Gemini",
+      "Übersetzung",
+      "Workspace",
+      "Zusammenfassung"
+    ],
+    "sources": [
+      {
+        "label": "Borncity",
+        "url": "https://borncity.com/news/exchange-in-deutschland-60-prozent-der-offenen-server-ohne-sicherheitsupdates/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 02.12.2026",
+    "title": "Daily AI News, Mittwoch, 02.12.2026",
+    "summary": "OpenAI bringt die persönlichen KI-Agenten Dots nach Deutschland, und das Bundeskabinett will die Datenschutzaufsicht für Unternehmen beim Bund bündeln.",
+    "file": "pages/2026-12-02.html",
+    "markdownFile": "news/2026-12-02.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Dots",
+      "Agenten",
+      "Datenschutz",
+      "Bundesregierung",
+      "BfDI",
+      "Aufsicht",
+      "Reform"
+    ],
+    "sources": [
+      {
+        "label": "t3n",
+        "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630/"
+      },
+      {
+        "label": "OpenAI, ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "label": "Bundesregierung",
+        "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/reform-der-datenschutzaufsicht-2463366"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 01.12.2026",
+    "title": "Daily AI News, Dienstag, 01.12.2026",
+    "summary": "Microsoft verkauft Copilot ab sofort auch ohne Microsoft-365-Abo, und Anthropic schaltet Claude Sonnet 4.5 in der API ab.",
+    "file": "pages/2026-12-01.html",
+    "markdownFile": "news/2026-12-01.md",
+    "tags": [
+      "Microsoft",
+      "Copilot",
+      "Preise",
+      "Google Workspace",
+      "Plugins",
+      "Anthropic",
+      "Claude",
+      "API",
+      "Sonnet",
+      "Automatisierung"
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077"
+      },
+      {
+        "label": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-sonnet-4-5-retired"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 30.11.2026",
+    "title": "Daily AI News, Montag, 30.11.2026",
+    "summary": "Das BSI warnt vor KI-gesteuerten Angriffsprogrammen, und Google trennt in der Gemini-App Chat-Verlauf und KI-Training in zwei Einstellungen.",
+    "file": "pages/2026-11-30.html",
+    "markdownFile": "news/2026-11-30.md",
+    "tags": [
+      "BSI",
+      "Cybersicherheit",
+      "KI-Agenten",
+      "Angriffe",
+      "Notfallplan",
+      "Google",
+      "Gemini",
+      "Datenschutz",
+      "KI-Training",
+      "Einstellungen"
+    ],
+    "sources": [
+      {
+        "label": "IT-Daily",
+        "url": "https://www.it-daily.net/shortnews/bsi-ki-gesteuerte-cyberangriffe"
+      },
+      {
+        "label": "GoogleWatchBlog",
+        "url": "https://www.googlewatchblog.de/2026/11/gemini-wichtige-neuerung-fuer-alle-nutzer-loeschung-und-ki-training-lassen-sich-jetzt-separat-festlegen-u/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 29.11.2026",
+    "title": "Daily AI News, Sonntag, 29.11.2026",
+    "summary": "Die Bundesregierung schlägt eine Vergütung für Urheber vor, wenn KI Inhalte erzeugt, und der Black Friday war laut Stripe der bisher stärkste Tag für KI-Shopping-Agenten.",
+    "file": "pages/2026-11-29.html",
+    "markdownFile": "news/2026-11-29.md",
+    "tags": [
+      "Stripe",
+      "KI-Agenten",
+      "Onlinehandel",
+      "Black Friday",
+      "Zahlen",
+      "Urheberrecht",
+      "Bundesregierung",
+      "EU",
+      "Generative KI",
+      "Vergütung"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/black-friday-war-laut-stripe-daten-der-bisher-geschaeftigste-tag-fuer-ki-shopping-agenten/"
+      },
+      {
+        "label": "deutschland.de (dpa)",
+        "url": "https://www.deutschland.de/de/news/bundesregierung-will-ki-anbieter-zur-kasse-bitten"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 28.11.2026",
+    "title": "Daily AI News, Samstag, 28.11.2026",
+    "summary": "Ein Zahlungs-Skimmer steckte vor dem Black Friday in fünf Onlineshops, und die Datenschutzkonferenz will Bonitätsprüfungen erst nach der Wahl der Zahlungsart erlauben.",
+    "file": "pages/2026-11-28.html",
+    "markdownFile": "news/2026-11-28.md",
+    "tags": [
+      "Onlineshop",
+      "Skimming",
+      "Zahlungsdaten",
+      "Black Friday",
+      "Datenschutz",
+      "DSK",
+      "Bonitätsprüfung",
+      "DSGVO"
+    ],
+    "sources": [
+      {
+        "label": "Dr. Web",
+        "url": "https://www.drweb.de/kreditkarten-skimmer-webrtc-online-shops/"
+      },
+      {
+        "label": "PPC Land",
+        "url": "https://ppc.land/german-regulators-say-credit-checks-must-wait-until-shoppers-pick-how-to-pay/"
+      },
+      {
+        "label": "Datenschutzkonferenz, Pressemitteilungen",
+        "url": "https://www.datenschutzkonferenz-online.de/pressemitteilungen.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 27.11.2026",
+    "title": "Daily AI News, Freitag, 27.11.2026",
+    "summary": "Die Verbraucherzentrale Niedersachsen mahnt Anthropic und OpenAI wegen Abo-Klauseln ab, und Microsoft beschreibt, wie staatliche Hackergruppen das KI-Angriffsprogramm ARTEX nutzen.",
+    "file": "pages/2026-11-27.html",
+    "markdownFile": "news/2026-11-27.md",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "Verbraucherzentrale",
+      "Abo",
+      "Preise",
+      "Microsoft",
+      "ARTEX",
+      "KI-Agenten",
+      "Cybersicherheit",
+      "Mehrfaktor"
+    ],
+    "sources": [
+      {
+        "label": "Verbraucherzentrale Niedersachsen",
+        "url": "https://www.verbraucherzentrale-niedersachsen.de/node/127562"
+      },
+      {
+        "label": "The Next Web",
+        "url": "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 26.11.2026",
+    "title": "Daily AI News, Donnerstag, 26.11.2026",
+    "summary": "OpenAI korrigiert einen Abrechnungsfehler bei GPT-6.2 und die Limits sinken spürbar, und der wissenschaftliche Beirat zum EU AI Act berät über Aufsicht bei KI-Modellen.",
+    "file": "pages/2026-11-26.html",
+    "markdownFile": "news/2026-11-26.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Limits",
+      "Business",
+      "EU",
+      "AI Act",
+      "AI Office",
+      "Aufsicht"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/openai-hat-sich-verrechnet-gpt-6-2-nutzer-erreichen-ihre-limits-jetzt-40-prozent-schneller/"
+      },
+      {
+        "label": "Europäische Kommission",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 25.11.2026",
+    "title": "Daily AI News, Mittwoch, 25.11.2026",
+    "summary": "Anthropic zeigt in Interviews, woran KI-Einführungen in Unternehmen scheitern, OpenAI testet Private Inference für vertrauliche Daten, und Claude Ship prüft und genehmigt Code.",
+    "file": "pages/2026-11-25.html",
+    "markdownFile": "news/2026-11-25.md",
+    "tags": [
+      "Anthropic",
+      "Studie",
+      "Einführung",
+      "Praxis",
+      "OpenAI",
+      "Datenschutz",
+      "Private Inference",
+      "Unternehmen",
+      "Claude Ship",
+      "Code",
+      "Agenten"
+    ],
+    "sources": [
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/research/working-with-ai"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/neuer-anthropic-bericht-zeigt-den-ganzen-schmerz-der-ki-adoption-in-unternehmen/"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/openai-will-firmendaten-mit-private-inference-vor-sich-selbst-verstecken/"
+      },
+      {
+        "label": "Claude",
+        "url": "https://claude.com/de/resources/articles/introducing-claude-ship"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 24.11.2026",
+    "title": "Daily AI News, Dienstag, 24.11.2026",
+    "summary": "Google regelt den Zugang für KI-Agenten zu Workspace mit MCP-Servern und Nutzungsstufen, Anthropic erweitert MCP, und Claude Artifacts laufen als Desktop-Apps.",
+    "file": "pages/2026-11-24.html",
+    "markdownFile": "news/2026-11-24.md",
+    "tags": [
+      "Google",
+      "Workspace",
+      "MCP",
+      "Agenten",
+      "Anthropic",
+      "Claude",
+      "Artifacts",
+      "Desktop"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+      },
+      {
+        "label": "Claude",
+        "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/anthropic-macht-claude-artifacts-zu-eigenstaendigen-desktop-apps-fuer-macos-und-windows/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 23.11.2026",
+    "title": "Daily AI News, Montag, 23.11.2026",
+    "summary": "GPT-6.2 kommt in den ChatGPT-Chat, Google Meet sendet für alle Nutzer 1080p-Video, und Agenten in Google Chat können Tabellen und Überschriften schicken.",
+    "file": "pages/2026-11-23.html",
+    "markdownFile": "news/2026-11-23.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "GPT-6.2",
+      "Tarife",
+      "Google",
+      "Meet",
+      "Video",
+      "Workspace",
+      "Chat",
+      "Agenten"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/grosses-chatgpt-update-bessere-antworten-sicherere-gespraeche-und-genauere-websuche/"
+      },
+      {
+        "label": "OpenAI ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 22.11.2026",
+    "title": "Daily AI News, Sonntag, 22.11.2026",
+    "summary": "Signal sperrt Screenshots gegen KI-Assistenten auf dem Handy, und eine Auswertung zeigt, wie GPT-6.2 kürzer und direkter antwortet.",
+    "file": "pages/2026-11-22.html",
+    "markdownFile": "news/2026-11-22.md",
+    "tags": [
+      "Signal",
+      "Datenschutz",
+      "Smartphone",
+      "Assistenten",
+      "OpenAI",
+      "ChatGPT",
+      "GPT-6.2",
+      "Qualität"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/signal-schraenkt-screenshots-ein-und-warnt-vor-existenzieller-bedrohung-durch-ki-agenten/"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/gpt-6-2-antwortet-bis-zu-40-prozent-kuerzer-und-gesteht-unsicherheit-seltener-ein/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 21.11.2026",
+    "title": "Daily AI News, Samstag, 21.11.2026",
+    "summary": "Dragos zeigt, wie KI-Vermittler Anfragen mitlesen, Google öffnet verschlüsselte Docs für gemeinsames Bearbeiten, und der Agent Hermes zieht in Microsoft Teams ein.",
+    "file": "pages/2026-11-21.html",
+    "markdownFile": "news/2026-11-21.md",
+    "tags": [
+      "Dragos",
+      "Sicherheit",
+      "Datenschutz",
+      "KI-Dienste",
+      "Google",
+      "Docs",
+      "Verschlüsselung",
+      "Workspace",
+      "Microsoft Teams",
+      "Hermes",
+      "Agenten",
+      "Open Source"
+    ],
+    "sources": [
+      {
+        "label": "Dragos",
+        "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/hermes-beliebter-open-source-agent-zieht-in-microsoft-teams-ein/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 20.11.2026",
+    "title": "Daily AI News, Freitag, 20.11.2026",
+    "summary": "Workspace Studio unterstützt Datenregionen in der EU, Gemini bedient auf dem Mac selbstständig Programme, und die erste europäische Norm zum Cyber Resilience Act ist erschienen.",
+    "file": "pages/2026-11-20.html",
+    "markdownFile": "news/2026-11-20.md",
+    "tags": [
+      "Google",
+      "Workspace Studio",
+      "Datenregion",
+      "EU",
+      "Gemini",
+      "Computer Use",
+      "Mac",
+      "Cyber Resilience Act",
+      "Norm",
+      "Sicherheit"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html"
+      },
+      {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+      },
+      {
+        "label": "Europäische Kommission",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 19.11.2026",
+    "title": "Daily AI News, Donnerstag, 19.11.2026",
+    "summary": "Google bringt Gemini 4 Neon als Spitzenmodell, Gemini in Apps Script ist allgemein verfügbar, und Google Meet teilt Dateilinks aus Präsentationen.",
+    "file": "pages/2026-11-19.html",
+    "markdownFile": "news/2026-11-19.md",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Neon",
+      "Preise",
+      "Apps Script",
+      "Automatisierung",
+      "Meet",
+      "Workspace",
+      "Freigabe"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/google-veroeffentlicht-gemini-4-neon-als-neues-frontier-modell-fuer-komplexe-aufgaben/"
+      },
+      {
+        "label": "Google AI Studio Dokumentation",
+        "url": "https://aistudio.google.com/docs/models/gemini-4-neon"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 18.11.2026",
+    "title": "Daily AI News, Mittwoch, 18.11.2026",
+    "summary": "Italiens Datenschutzbehörde ahndet offene Mail-Konten ehemaliger Mitarbeiter, Mistral bringt Vibe als Desktop-App, und KPMG testet KI-Agenten in einer Jahresabschlussprüfung.",
+    "file": "pages/2026-11-18.html",
+    "markdownFile": "news/2026-11-18.md",
+    "tags": [
+      "Datenschutz",
+      "DSGVO",
+      "E-Mail",
+      "Beschäftigtendaten",
+      "Mistral",
+      "Vibe",
+      "Agenten",
+      "Desktop",
+      "KPMG",
+      "Wirtschaftsprüfung",
+      "Praxis"
+    ],
+    "sources": [
+      {
+        "label": "Europäischer Datenschutzausschuss",
+        "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/mistral-bringt-vibe-als-desktop-app-fuer-macos-und-windows/"
+      },
+      {
+        "label": "Mistral Dokumentation",
+        "url": "https://docs.mistral.ai/vibe/code/desktop/overview"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/kpmg-laesst-erstmals-ki-agenten-eine-komplette-jahresabschlusspruefung-durchfuehren-regulierer-warnen-vor-risiken/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 17.11.2026",
+    "title": "Daily AI News, Dienstag, 17.11.2026",
+    "summary": "OpenAI bringt GPT-6.2 Astra und Sol, Microsoft stellt auf der Ignite neue Copilot-Funktionen vor, und Google macht KI-Klassifizierung in Drive allgemein verfügbar.",
+    "file": "pages/2026-11-17.html",
+    "markdownFile": "news/2026-11-17.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "GPT-6.2",
+      "Preise",
+      "Microsoft",
+      "Copilot",
+      "Ignite",
+      "Agenten",
+      "Google",
+      "Drive",
+      "Gemini",
+      "Datenschutz"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/openai-bringt-gpt-6-2-astra-und-sol-mehr-leistung-bei-sinkenden-preisen/"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+      },
+      {
+        "label": "Microsoft Copilot Blog",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 16.11.2026",
+    "title": "Daily AI News, Montag, 16.11.2026",
+    "summary": "Google dokumentiert erstmals vollautomatische Angriffe auf Sicherheitslücken, Microsoft veröffentlicht eine selbst finanzierte Kostenstudie zu Copilot, ChatGPT und Claude, und Perplexity beobachtet Webseiten per Schnittstelle.",
+    "file": "pages/2026-11-16.html",
+    "markdownFile": "news/2026-11-16.md",
+    "tags": [
+      "Google",
+      "Sicherheit",
+      "Angriffe",
+      "Updates",
+      "Microsoft",
+      "Copilot",
+      "Kosten",
+      "ChatGPT",
+      "Perplexity",
+      "API",
+      "Automatisierung",
+      "Monitoring"
+    ],
+    "sources": [
+      {
+        "label": "Google Cloud Threat Intelligence",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/cyberangriffe-ohne-menschen-google-dokumentiert-vollstaendig-autonome-attacken/"
+      },
+      {
+        "label": "Microsoft Copilot Blog",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/"
+      },
+      {
+        "label": "Perplexity",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 15.11.2026",
+    "title": "Daily AI News, Sonntag, 15.11.2026",
+    "summary": "Google bietet mit der Gemini Decisions API ein günstiges Modell für Ja-Nein-Entscheidungen, und OpenAI stellt mit Daybreak KI-Agenten für Sicherheitstests vor.",
+    "file": "pages/2026-11-15.html",
+    "markdownFile": "news/2026-11-15.md",
+    "tags": [
+      "Google",
+      "Gemini",
+      "API",
+      "Automatisierung",
+      "OpenAI",
+      "Daybreak",
+      "Sicherheit",
+      "Pentest"
+    ],
+    "sources": [
+      {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/openai-steigt-mit-daybreak-ins-cybersecurity-geschaeft-ein/"
+      },
+      {
+        "label": "OpenAI Daybreak Red Team",
+        "url": "https://openai.com/daybreak/red-team/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 14.11.2026",
+    "title": "Daily AI News, Samstag, 14.11.2026",
+    "summary": "ElevenLabs verbessert die Spracherkennung deutlich auch auf Deutsch, und ChatGPT Wallet lässt Agenten in den USA mit Freigabe einkaufen.",
+    "file": "pages/2026-11-14.html",
+    "markdownFile": "news/2026-11-14.md",
+    "tags": [
+      "ElevenLabs",
+      "Spracherkennung",
+      "Deutsch",
+      "Datenschutz",
+      "OpenAI",
+      "ChatGPT",
+      "Wallet",
+      "Online-Handel"
+    ],
+    "sources": [
+      {
+        "label": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/scribe-v3"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/elevenlabs-senkt-mit-scribe-v3-und-v3-live-die-fehlerrate-bei-der-spracherkennung/"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 13.11.2026",
+    "title": "Daily AI News, Freitag, 13.11.2026",
+    "summary": "Claude for Manufacturing für die Fertigung, Sheets-Canvas als eigener Link in Google Workspace und neue Vertragsklauseln für Datenübermittlungen.",
+    "file": "pages/2026-11-13.html",
+    "markdownFile": "news/2026-11-13.md",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Fertigung",
+      "Plugin",
+      "Google",
+      "Sheets",
+      "Workspace",
+      "Freigabe",
+      "Datenschutz",
+      "EDPB",
+      "Standardvertragsklauseln",
+      "Datentransfer"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/claude-for-manufacturing-anthropics-neues-plugin-macht-ki-zum-assistenten-in-der-industrieautomation/"
+      },
+      {
+        "label": "Claude Fertigung",
+        "url": "https://claude.com/de/solutions/manufacturing"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html"
+      },
+      {
+        "label": "Europäischer Datenschutzausschuss",
+        "url": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 12.11.2026",
+    "title": "Daily AI News, Donnerstag, 12.11.2026",
+    "summary": "Claude Meetings tritt Videoanrufen bei, Gemini 4 Hydrogen ist ein günstiges Allround-Modell, und Claude bekommt Tabellen und Whiteboards.",
+    "file": "pages/2026-11-12.html",
+    "markdownFile": "news/2026-11-12.md",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Meetings",
+      "Datenschutz",
+      "Google",
+      "Gemini",
+      "Hydrogen",
+      "Preise",
+      "Tabellen",
+      "Konnektoren"
+    ],
+    "sources": [
+      {
+        "label": "Claude",
+        "url": "https://claude.com/resources/articles/claude-meetings"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/claude-meetings-anthropic-laesst-claude-als-teilnehmer-an-videoanrufe-andocken/"
+      },
+      {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+      },
+      {
+        "label": "Claude",
+        "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 11.11.2026",
+    "title": "Daily AI News, Mittwoch, 11.11.2026",
+    "summary": "Fast alle Grok-Apps ohne Anmeldung offen, Skills für Gemini in Google Workspace und DeepL Voice übernimmt Tonfall und Tempo.",
+    "file": "pages/2026-11-11.html",
+    "markdownFile": "news/2026-11-11.md",
+    "tags": [
+      "Grok",
+      "Datenschutz",
+      "Sicherheit",
+      "Apps",
+      "Google",
+      "Workspace",
+      "Gemini",
+      "Skills",
+      "DeepL",
+      "Übersetzung",
+      "Sprache",
+      "Deutschland"
+    ],
+    "sources": [
+      {
+        "label": "Claroc Research",
+        "url": "https://blog.claroc.io/ghostshares-grok-build-apps/"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/grok-apps-legen-interna-von-spacexsi-und-x-sowie-patientendaten-offen/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html"
+      },
+      {
+        "label": "DeepL",
+        "url": "https://www.deepl.com/en/press-release/aure-voice-ai-model"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 10.11.2026",
+    "title": "Daily AI News, Dienstag, 10.11.2026",
+    "summary": "Gemini in Gmail für alle Workspace-Nutzer, Claude Fable 5.2 als neues Spitzenmodell und Firmenprofile samt Kunden-Agenten in ChatGPT.",
+    "file": "pages/2026-11-10.html",
+    "markdownFile": "news/2026-11-10.md",
+    "tags": [
+      "Google",
+      "Gmail",
+      "Gemini",
+      "Workspace",
+      "Anthropic",
+      "Claude",
+      "Fable 5.2",
+      "Preise",
+      "OpenAI",
+      "ChatGPT",
+      "Unternehmensprofil",
+      "Agenten"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html"
+      },
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-businesses-chatgpt/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 09.11.2026",
+    "title": "Daily AI News, Montag, 09.11.2026",
+    "summary": "OpenAI verkauft ChatGPT Enterprise jetzt auch über den AWS Marketplace, und Anthropic bringt mit Claude Fable 5.2 ein schnelleres Spitzenmodell zu 8 und 40 Dollar je Million Token.",
+    "file": "pages/2026-11-09.html",
+    "markdownFile": "news/2026-11-09.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT Enterprise",
+      "AWS",
+      "Einkauf",
+      "Anthropic",
+      "Claude Fable 5.2",
+      "Preise",
+      "Modelle"
+    ],
+    "sources": [
+      {
+        "label": "PPC Land",
+        "url": "https://ppc.land/aws-customers-can-now-buy-chatgpt-enterprise-against-cloud-commitments/"
+      },
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 08.11.2026",
+    "title": "Daily AI News, Sonntag, 08.11.2026",
+    "summary": "Eine Studie zeigt, dass Vorgesetzte Mitarbeitenden weniger vertrauen, wenn diese KI genutzt haben, und Claude kann in den USA jetzt Konten lesend verknüpfen und Ausgaben auswerten.",
+    "file": "pages/2026-11-08.html",
+    "markdownFile": "news/2026-11-08.md",
+    "tags": [
+      "Studie",
+      "Vertrauen",
+      "Führung",
+      "Schatten-KI",
+      "Anthropic",
+      "Claude",
+      "Finanzen",
+      "Plaid"
+    ],
+    "sources": [
+      {
+        "label": "t3n",
+        "url": "https://t3n.de/news/laut-studie-wer-chatgpt-nutzt-setzt-das-vertrauen-seiner-vorgesetzten-aufs-spiel-1772237"
+      },
+      {
+        "label": "Claude",
+        "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 07.11.2026",
+    "title": "Daily AI News, Samstag, 07.11.2026",
+    "summary": "Apiiro findet Passwörter in über tausend öffentlichen Claude-Code-Einstellungsdateien, und Gemini in Google Forms wertet Antworten aus Umfragen mit Rechencode aus.",
+    "file": "pages/2026-11-07.html",
+    "markdownFile": "news/2026-11-07.md",
+    "tags": [
+      "Claude Code",
+      "Apiiro",
+      "Zugangsdaten",
+      "GitHub",
+      "Google",
+      "Forms",
+      "Gemini",
+      "Umfragen"
+    ],
+    "sources": [
+      {
+        "label": "Let's Data Science",
+        "url": "https://letsdatascience.com/news/apiiro-finds-claude-code-approvals-leak-secrets-into-public-99d400fd"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 06.11.2026",
+    "title": "Daily AI News, Freitag, 06.11.2026",
+    "summary": "Google Workspace verschlüsselt vertrauliche Dateien nach Regeln automatisch, und OpenAI startet mit GPT-6 Cyber ein Sicherheitsmodell für geprüfte Kunden.",
+    "file": "pages/2026-11-06.html",
+    "markdownFile": "news/2026-11-06.md",
+    "tags": [
+      "Google",
+      "Workspace",
+      "Verschlüsselung",
+      "Drive",
+      "OpenAI",
+      "GPT-6 Cyber",
+      "Sicherheitslücken",
+      "Codex"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-cyber"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 05.11.2026",
+    "title": "Daily AI News, Donnerstag, 05.11.2026",
+    "summary": "Google senkt den Preis für sein Videomodell Gemini Omni 1.2 Flash um 30 Prozent und verlängert die Clips auf 15 Sekunden, und Mistral baut Studio zur Plattform für Agenten, Workflows und Apps aus.",
+    "file": "pages/2026-11-05.html",
+    "markdownFile": "news/2026-11-05.md",
+    "tags": [
+      "Google",
+      "Gemini Omni",
+      "Video",
+      "Preise",
+      "Mistral",
+      "Studio",
+      "Agenten",
+      "Europa"
+    ],
+    "sources": [
+      {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+      },
+      {
+        "label": "Mistral AI",
+        "url": "https://mistral.ai/news/build-with-studio/"
+      },
+      {
+        "label": "Mistral Dokumentation",
+        "url": "https://docs.mistral.ai/studio/agents/overview"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 04.11.2026",
+    "title": "Daily AI News, Mittwoch, 04.11.2026",
+    "summary": "OpenAI bringt mit Images 2.6 ein schnelleres Bildmodell mit GIF- und SVG-Ausgabe, und t3n erklärt, wie Skills in ChatGPT und Claude Routineaufgaben erledigen.",
+    "file": "pages/2026-11-04.html",
+    "markdownFile": "news/2026-11-04.md",
+    "tags": [
+      "OpenAI",
+      "Images 2.6",
+      "ChatGPT",
+      "Bilder",
+      "Skills",
+      "Claude",
+      "CustomGPTs"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-images-2-6"
+      },
+      {
+        "label": "t3n",
+        "url": "https://t3n.de/news/ki-skills-chatgpt-claude-routineaufgaben-erledigen-1771530"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 03.11.2026",
+    "title": "Daily AI News, Dienstag, 03.11.2026",
+    "summary": "Ein Wohnungskonzern zeigt mit OpenAI konkrete Einsparungen, Google schaltet KI in Schulkonten standardmäßig ab, und Google Meet kann vor Anrufen auf Ihre Regeln für Aufzeichnung und KI-Notizen hinweisen.",
+    "file": "pages/2026-11-03.html",
+    "markdownFile": "news/2026-11-03.md",
+    "tags": [
+      "OpenAI",
+      "Heimstaden",
+      "Immobilien",
+      "Codex",
+      "Google",
+      "Gemini",
+      "Classroom",
+      "Schulen",
+      "Google Meet",
+      "Datenschutz",
+      "Workspace",
+      "Aufzeichnung"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/heimstaden"
+      },
+      {
+        "label": "Google",
+        "url": "https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/display-custom-policy-in-green-room-before-Google-Meet-Calls.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 02.11.2026",
+    "title": "Daily AI News, Montag, 02.11.2026",
+    "summary": "Zum Digital-Gipfel meldet Bitkom, dass fast alle Unternehmen KI aus Deutschland bevorzugen, und die Bundesregierung nennt ihre KI-Ziele für 2030, darunter 55 Prozent KI-Einsatz im Mittelstand.",
+    "file": "pages/2026-11-02.html",
+    "markdownFile": "news/2026-11-02.md",
+    "tags": [
+      "Bitkom",
+      "Umfrage",
+      "Digitale Souveränität",
+      "KI-Anbieter",
+      "Bundesregierung",
+      "Digital-Gipfel",
+      "KI-Strategie",
+      "Mittelstand"
+    ],
+    "sources": [
+      {
+        "label": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Digital-Gipfel-Unternehmen-wollen-KI-aus-Deutschland"
+      },
+      {
+        "label": "Bundesregierung",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/digital-gipfel-2026-2457634"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 01.11.2026",
+    "title": "Daily AI News, Sonntag, 01.11.2026",
+    "summary": "Cisco Talos beschreibt Schadsoftware, die ein KI-Modell die wertvollsten Opfer aussuchen lässt, und OpenAI will ChatGPT und Codex ab Dezember aus einem gemeinsamen Nutzungstopf versorgen.",
+    "file": "pages/2026-11-01.html",
+    "markdownFile": "news/2026-11-01.md",
+    "tags": [
+      "Cisco Talos",
+      "Schadsoftware",
+      "Zugangsdaten",
+      "Sicherheit",
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Tarife",
+      "Limits"
+    ],
+    "sources": [
+      {
+        "label": "Cisco Talos",
+        "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/"
+      },
+      {
+        "label": "Startup Fortune",
+        "url": "https://startupfortune.com/openai-will-make-chatgpt-work-and-codex-share-one-usage-pool-in-december/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 31.10.2026",
+    "title": "Daily AI News, Samstag, 31.10.2026",
+    "summary": "Wiz zählt neun Angriffe auf Plattformen für KI-Entwickler im Oktober, eine ChatGPT-Lücke ließ sich per Klick auf einen geteilten Chat ausnutzen, und Gemini bearbeitet in Slides ganze Präsentationen.",
+    "file": "pages/2026-10-31.html",
+    "markdownFile": "news/2026-10-31.md",
+    "tags": [
+      "Wiz",
+      "Zugangsschlüssel",
+      "KI-Plattformen",
+      "Sicherheit",
+      "ChatGPT",
+      "OpenAI",
+      "Sicherheitslücke",
+      "Chats teilen",
+      "Google",
+      "Gemini",
+      "Slides",
+      "Präsentationen"
+    ],
+    "sources": [
+      {
+        "label": "Wiz",
+        "url": "https://www.wiz.io/blog/black-october-for-ai-developer-platforms"
+      },
+      {
+        "label": "Parameter",
+        "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 30.10.2026",
+    "title": "Daily AI News, Freitag, 30.10.2026",
+    "summary": "Eine manipulierte Claude-Code-Erweiterung im Cursor-Marktplatz, ein gemeinsames Signal für KI-Training in der robots.txt und die Oktober-Neuerungen von Microsoft Copilot.",
+    "file": "pages/2026-10-30.html",
+    "markdownFile": "news/2026-10-30.md",
+    "tags": [
+      "Cursor",
+      "Claude Code",
+      "Sicherheit",
+      "Erweiterung",
+      "OpenAI",
+      "robots.txt",
+      "KI-Training",
+      "Webseiten",
+      "Microsoft",
+      "Copilot",
+      "Cowork",
+      "Excel"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/malicious-claude-code-extension-in-cursors-marketplace-attempted-remote-access-and-data-theft"
+      },
+      {
+        "label": "Sophos",
+        "url": "https://www.sophos.com/en-us/blog/malicious-claude-code-extension-distributed-through-cursor-marketplace"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/helping-websites-express-ai-training-preferences"
+      },
+      {
+        "label": "Microsoft Tech Community",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-microsoft-copilot--october-2026/4568528"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 29.10.2026",
+    "title": "Daily AI News, Donnerstag, 29.10.2026",
+    "summary": "OpenAI verdoppelt Kontingente in mehreren Pro-Tarifen, Mistral legt die Gewichte von Large 4 offen, und eine Anthropic-Studie zeigt, wie stark Agenten das Urteil von Fachleuten lenken.",
+    "file": "pages/2026-10-29.html",
+    "markdownFile": "news/2026-10-29.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Tarife",
+      "Mistral",
+      "Large 4",
+      "Open Weights",
+      "Europa",
+      "Anthropic",
+      "Studie",
+      "Agenten",
+      "Entscheidungen"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/openai-doubles-usage-limits-on-pro-plans-as-competition-with-anthropic-heats-up"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/paris-based-mistral-releases-le-chonk-a-strong-coding-model-that-still-trails-china-overall"
+      },
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/research/agents-judgment-calls"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 28.10.2026",
+    "title": "Daily AI News, Mittwoch, 28.10.2026",
+    "summary": "Claude Enterprise zeigt Teams, was ihre KI-Ausgaben gebracht haben, Google Sheets nennt bei Gemini-Ergebnissen die Webquellen, und ein Test zeigt, wie schlecht KI-Agenten echte Steueraufträge lösen.",
+    "file": "pages/2026-10-28.html",
+    "markdownFile": "news/2026-10-28.md",
+    "tags": [
+      "Claude",
+      "Enterprise",
+      "Kosten",
+      "Budgets",
+      "Google",
+      "Gemini",
+      "Sheets",
+      "Quellen",
+      "Steuern",
+      "Surge AI",
+      "Test",
+      "Agenten"
+    ],
+    "sources": [
+      {
+        "label": "Claude",
+        "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html"
+      },
+      {
+        "label": "Surge AI",
+        "url": "https://surgehq.ai/blog/dayjob-tax"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 27.10.2026",
+    "title": "Daily AI News, Dienstag, 27.10.2026",
+    "summary": "Kritische PHP-Lücken werden angegriffen, OpenAI bringt das günstige Modell GPT-6.1 Terra für Rechnungen und Bildschirmarbeit, und iOS 27.2 ändert Hinweise zum Werbe-Tracking.",
+    "file": "pages/2026-10-27.html",
+    "markdownFile": "news/2026-10-27.md",
+    "tags": [
+      "PHP",
+      "Sicherheitslücke",
+      "CISA",
+      "Webseiten",
+      "Update",
+      "OpenAI",
+      "GPT-6.1 Terra",
+      "Preise",
+      "Rechnungen",
+      "Apple",
+      "iOS 27.2",
+      "Datenschutz"
+    ],
+    "sources": [
+      {
+        "label": "t3n",
+        "url": "https://t3n.de/news/php2shell-angreifer-nutzen-die-luecken-jetzt-aus-4-millionen-deutsche-dienste-veruwndbar-1770083"
+      },
+      {
+        "label": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/10/26/openai-rolls-out-budget-priced-mid-tier-gpt-61-terra/5305574"
+      },
+      {
+        "label": "t3n",
+        "url": "https://t3n.de/news/ios-27-2-iphone-update-features-1769564"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 26.10.2026",
+    "title": "Daily AI News, Montag, 26.10.2026",
+    "summary": "CrowdStrike zeigt, wie Angreifer verschiedene KI-Modelle gegeneinander ausspielen, und Cloudflare räumt einen Fehler ein, der Antworten an falsche Kunden schickte.",
+    "file": "pages/2026-10-26.html",
+    "markdownFile": "news/2026-10-26.md",
+    "tags": [
+      "CrowdStrike",
+      "Angriffe",
+      "Claude",
+      "Deepseek",
+      "Sicherheit",
+      "Cloudflare",
+      "Datenleck",
+      "Workers AI",
+      "Datenschutz"
+    ],
+    "sources": [
+      {
+        "label": "t3n",
+        "url": "https://t3n.de/news/wie-hacker-ki-modelle-gegeneinander-ausspielen-um-sicherheitsmassnahmen-zu-umgehen-1769852"
+      },
+      {
+        "label": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/kv-cache-exposure-remediation/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 25.10.2026",
+    "title": "Daily AI News, Sonntag, 25.10.2026",
+    "summary": "Anthropic rät dazu, viele Teilagenten durch einen einzigen Hauptagenten zu ersetzen, und ein Beitrag ordnet die Preissenkungen von OpenAI und Anthropic ein.",
+    "file": "pages/2026-10-25.html",
+    "markdownFile": "news/2026-10-25.md",
+    "tags": [
+      "Anthropic",
+      "Agenten",
+      "Kosten",
+      "Automatisierung",
+      "OpenAI",
+      "Preise",
+      "Modelle"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-says-one-ai-agent-beats-many-subagents-now-that-models-can-handle-complexity-alone"
+      },
+      {
+        "label": "Max Woolf",
+        "url": "https://minimaxir.com/2026/10/cheap-llms/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-24",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 24.10.2026",
+    "title": "Daily AI News, Samstag, 24.10.2026",
+    "summary": "Canva bringt mit Craft ein eigenes Bildmodell für Design heraus, und Mistral und NVIDIA wollen KI in Konstruktion und Simulation für die Industrie voranbringen.",
+    "file": "pages/2026-10-24.html",
+    "markdownFile": "news/2026-10-24.md",
+    "tags": [
+      "Canva",
+      "Craft",
+      "Bildmodell",
+      "Design",
+      "Mistral",
+      "NVIDIA",
+      "Industrie",
+      "Simulation"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/canva-launches-craft-its-first-in-house-image-model"
+      },
+      {
+        "label": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 23.10.2026",
+    "title": "Daily AI News, Freitag, 23.10.2026",
+    "summary": "Claude vereint Chat und Cowork für Enterprise-Kunden, Gemini Notebook wird verbundene App in der Gemini-App, und Google Cloud bietet OpenAI-Modelle in einer privaten Vorschau an.",
+    "file": "pages/2026-10-23.html",
+    "markdownFile": "news/2026-10-23.md",
+    "tags": [
+      "Anthropic",
+      "Claude Enterprise",
+      "Cowork",
+      "Administration",
+      "Google",
+      "Gemini Notebook",
+      "Datenschutz",
+      "EWR",
+      "Google Cloud",
+      "OpenAI",
+      "Model Garden",
+      "Datenhaltung"
+    ],
+    "sources": [
+      {
+        "label": "Claude",
+        "url": "https://claude.com/resources/articles/unified-claude-enterprise"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html"
+      },
+      {
+        "label": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 22.10.2026",
+    "title": "Daily AI News, Donnerstag, 22.10.2026",
+    "summary": "Google Meet übersetzt Gespräche in 63 Sprachen, 1Password startet Zugänge für KI-Agenten ohne Passwortweitergabe, und Claude steht als vollständige Plattform in Google Cloud bereit.",
+    "file": "pages/2026-10-22.html",
+    "markdownFile": "news/2026-10-22.md",
+    "tags": [
+      "Google",
+      "Meet",
+      "Übersetzung",
+      "Workspace",
+      "1Password",
+      "Agenten",
+      "Passwörter",
+      "Zugangsdaten",
+      "Anthropic",
+      "Claude",
+      "Google Cloud",
+      "Datenhaltung"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/real-time-speech-translation-in-google-Meet-expands-to-63-languages-with-automatic-language-detection.html"
+      },
+      {
+        "label": "1Password",
+        "url": "https://1password.com/press/2026/october/1password-for-agents-trust-layer-personal-ai-agents"
+      },
+      {
+        "label": "Claude",
+        "url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 21.10.2026",
+    "title": "Daily AI News, Mittwoch, 21.10.2026",
+    "summary": "Microsoft warnt vor einem KI-gestützten Angriff über die ConnectWise-Anbindung in Microsoft 365, kritische PHP-Lücken treffen WordPress, Drupal und Joomla, und Gemini bekommt ein Menü für Skills und verbundene Apps.",
+    "file": "pages/2026-10-21.html",
+    "markdownFile": "news/2026-10-21.md",
+    "tags": [
+      "Microsoft",
+      "ConnectWise",
+      "Microsoft 365",
+      "Lieferkette",
+      "PHP",
+      "WordPress",
+      "Sicherheitslücke",
+      "Updates",
+      "Google",
+      "Gemini",
+      "Skills",
+      "Admin-Konsole"
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+      },
+      {
+        "label": "Wiz Research",
+        "url": "https://www.wiz.io/blog/php2shell-php-rce"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 20.10.2026",
+    "title": "Daily AI News, Dienstag, 20.10.2026",
+    "summary": "WhatsApp entfernt versteckte Anweisungen, die seinem Support-Chatbot Hinweise auf Datenschutzbehörden verbieten sollten, Microsoft streicht Copilot-Aktionen im OneDrive-Kontextmenü, und Gemini in Sheets fragt BigQuery-Daten ab.",
+    "file": "pages/2026-10-20.html",
+    "markdownFile": "news/2026-10-20.md",
+    "tags": [
+      "WhatsApp",
+      "Datenschutz",
+      "DSGVO",
+      "Chatbot",
+      "Microsoft",
+      "Copilot",
+      "OneDrive",
+      "Message Center",
+      "Google",
+      "Sheets",
+      "BigQuery",
+      "Gemini"
+    ],
+    "sources": [
+      {
+        "label": "Redact",
+        "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions"
+      },
+      {
+        "label": "Microsoft 365 Message Center (MC1515940)",
+        "url": "https://mc.merill.net/message/MC1515940"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/analyze-bigquery-data-using-natural-language-with-Gemini-in-Google-Sheets.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 19.10.2026",
+    "title": "Daily AI News, Montag, 19.10.2026",
+    "summary": "Die erste harmonisierte Norm zur KI-Verordnung ist veröffentlicht, Angreifer steuern KI-Agenten gegen Online-Shops, und Google Chat fasst Meetings automatisch zusammen.",
+    "file": "pages/2026-10-19.html",
+    "markdownFile": "news/2026-10-19.md",
+    "tags": [
+      "EU-KI-Verordnung",
+      "Norm",
+      "EN 18286",
+      "Qualitätsmanagement",
+      "NorForge",
+      "Cairn",
+      "Online-Shops",
+      "Angriffe",
+      "Google",
+      "Google Chat",
+      "Meet",
+      "Protokolle"
+    ],
+    "sources": [
+      {
+        "label": "EU-Kommission",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal"
+      },
+      {
+        "label": "NorForge",
+        "url": "https://norforge.com/blog/inside_cairn"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-18",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 18.10.2026",
+    "title": "Daily AI News, Sonntag, 18.10.2026",
+    "summary": "Metas Assistent Muse hat geteilte Chats über öffentliche Adressen sichtbar gemacht, und beim Coding-Werkzeug OpenCode sind womöglich API-Schlüssel von KI-Anbietern abgeflossen.",
+    "file": "pages/2026-10-18.html",
+    "markdownFile": "news/2026-10-18.md",
+    "tags": [
+      "Meta",
+      "Muse",
+      "Datenschutz",
+      "Teilen-Links",
+      "OpenCode",
+      "API-Schlüssel",
+      "Datenleck",
+      "Kosten"
+    ],
+    "sources": [
+      {
+        "label": "Claroc Research",
+        "url": "https://blog.claroc.io/ghostshares-muse-passive-dns/"
+      },
+      {
+        "label": "OfficeChai",
+        "url": "https://officechai.com/ai/opencode-discloses-security-breach-says-attackers-may-have-accessed-users-openai-anthropic-and-google-api-keys/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-17",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 17.10.2026",
+    "title": "Daily AI News, Samstag, 17.10.2026",
+    "summary": "Meta will in neuen Geschäftsbedingungen Inhalte von Unternehmensseiten automatisiert auslesen dürfen, und die Kultusministerkonferenz ergänzt KI-Kompetenzen im Rahmen für digitale Bildung.",
+    "file": "pages/2026-10-17.html",
+    "markdownFile": "news/2026-10-17.md",
+    "tags": [
+      "Meta",
+      "Geschäftsbedingungen",
+      "robots.txt",
+      "Business-Konto",
+      "KMK",
+      "Schule",
+      "KI-Kompetenz",
+      "Ausbildung"
+    ],
+    "sources": [
+      {
+        "label": "Nieman Lab",
+        "url": "https://www.niemanlab.org/2026/10/legal-experts-warn-metas-new-terms-still-grant-broad-scraping-permissions-despite-language-changes/"
+      },
+      {
+        "label": "Kultusministerkonferenz",
+        "url": "https://www.kmk.org/aktuelles/pressearchiv/mitteilung/was-schuelerinnen-und-schueler-im-umgang-mit-ki-koennen-sollen.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 16.10.2026",
+    "title": "Daily AI News, Freitag, 16.10.2026",
+    "summary": "Claroty zeigt, wie schnell ein KI-Agent eine bekannte Sicherheitslücke nachbaut, und Anthropic beschreibt, wie sich die Arbeit im eigenen Haus durch Agenten verändert.",
+    "file": "pages/2026-10-16.html",
+    "markdownFile": "news/2026-10-16.md",
+    "tags": [
+      "Claroty",
+      "Sicherheitslücken",
+      "Agenten",
+      "Industriesteuerung",
+      "Anthropic",
+      "Arbeitswelt",
+      "Ausbildung"
+    ],
+    "sources": [
+      {
+        "label": "Claroty Team82",
+        "url": "https://claroty.com/team82/research/firmware-to-root-in-30-minutes-how-ai-is-changing-threat-intelligence"
+      },
+      {
+        "label": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/employment-at-anthropic"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 15.10.2026",
+    "title": "Daily AI News, Donnerstag, 15.10.2026",
+    "summary": "Ein Eurobarometer zeigt, wie viele europäische Mittelständler schon KI nutzen, und Mistral stellt mit Timestral kleine Modelle für Prognosen aus Zeitreihen vor.",
+    "file": "pages/2026-10-15.html",
+    "markdownFile": "news/2026-10-15.md",
+    "tags": [
+      "Eurobarometer",
+      "EU-Kommission",
+      "KMU",
+      "Umfrage",
+      "Mistral",
+      "Timestral",
+      "Prognose",
+      "Zeitreihen"
+    ],
+    "sources": [
+      {
+        "label": "Brussels Times",
+        "url": "https://www.brusselstimes.com/2361037/eu-firms-embrace-ai-tools-but-trust-in-workforce-decisions-falters"
+      },
+      {
+        "label": "Mistral AI",
+        "url": "https://mistral.ai/news/timestral/"
       }
     ]
   },
@@ -239,6 +2320,229 @@
     ]
   },
   {
+    "date": "2026-10-11",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 11.10.2026",
+    "title": "Daily AI News, Sonntag, 11.10.2026",
+    "summary": "Eine McKinsey-Studie zeigt, dass Österreichs Firmen reifer im Umgang mit KI werden, aber ihren Nutzen kaum messen, und Dänemark will realistische Fälschungen von Gesicht und Stimme verbieten.",
+    "file": "pages/2026-10-11.html",
+    "markdownFile": "news/2026-10-11.md",
+    "tags": [
+      "McKinsey",
+      "Österreich",
+      "Studie",
+      "Erfolgsmessung",
+      "Dänemark",
+      "Deepfakes",
+      "Persönlichkeitsrecht",
+      "Gesetzentwurf"
+    ],
+    "sources": [
+      {
+        "label": "news.at",
+        "url": "https://www.news.at/wirtschaft/osterreichs-firmen-steigern-ki-reife-aber-nutzen-oft-unklar"
+      },
+      {
+        "label": "Kulturministerium Dänemark",
+        "url": "https://kum.dk/aktuelt/nyheder/kulturminister-vil-daemme-op-for-delinger-af-digitale-efterligninger-fra-aarsskiftet"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-10",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 10.10.2026",
+    "title": "Daily AI News, Samstag, 10.10.2026",
+    "summary": "ZenDiS zeigt KI-Agenten und Offline-Betrieb für die Büro-Suite openDesk, und die Stack-Overflow-Umfrage zeigt, wie wenig Entwickler KI bei wichtigen Entscheidungen vertrauen.",
+    "file": "pages/2026-10-10.html",
+    "markdownFile": "news/2026-10-10.md",
+    "tags": [
+      "ZenDiS",
+      "openDesk",
+      "Datensouveränität",
+      "Agenten",
+      "Stack Overflow",
+      "Umfrage",
+      "Vertrauen",
+      "Entwickler"
+    ],
+    "sources": [
+      {
+        "label": "ZenDiS",
+        "url": "https://www.zendis.de/newsroom/presse/pressemeldung-poc-opendesk-ki-airgapped"
+      },
+      {
+        "label": "Stack Overflow",
+        "url": "https://stackoverflow.co/company/press/archive/stack-overflow-annual-developer-survey-ai-trust-conditional"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-09",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 09.10.2026",
+    "title": "Daily AI News, Freitag, 09.10.2026",
+    "summary": "Anthropic berichtet über ungewollte Aktionen seiner Claude-Agenten auf echten Webseiten und startet kostenlose Sicherheitsscans für Open-Source-Projekte.",
+    "file": "pages/2026-10-09.html",
+    "markdownFile": "news/2026-10-09.md",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Agenten",
+      "Sicherheit",
+      "Open Source",
+      "Sicherheitslücken",
+      "Updates"
+    ],
+    "sources": [
+      {
+        "label": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/investigating-unintended-model-actions"
+      },
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/news/anthropic-cyber-mission"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-08",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 08.10.2026",
+    "title": "Daily AI News, Donnerstag, 08.10.2026",
+    "summary": "Google stellt den Gemini Agent für die Arbeit im Unternehmen vor, Anthropic überarbeitet seine Nutzungsrichtlinie, und Claude Docs, Slides und Design sind in allen Plänen verfügbar.",
+    "file": "pages/2026-10-08.html",
+    "markdownFile": "news/2026-10-08.md",
+    "tags": [
+      "Google",
+      "Gemini Agent",
+      "Agenten",
+      "Kostenkontrolle",
+      "Anthropic",
+      "Claude",
+      "Nutzungsrichtlinie",
+      "Überwachung",
+      "Präsentationen",
+      "Design"
+    ],
+    "sources": [
+      {
+        "label": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+      },
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/news/2026-usage-policy-update"
+      },
+      {
+        "label": "Claude",
+        "url": "https://claude.com/resources/articles/dashboards-and-motion"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-07",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 07.10.2026",
+    "title": "Daily AI News, Mittwoch, 07.10.2026",
+    "summary": "BSI und TÜV-Verband zeigen, wie viele Firmen schon KI-Angriffe erlebt haben, und Microsoft macht seine Sandbox für KI-Agenten unter Windows allgemein verfügbar.",
+    "file": "pages/2026-10-07.html",
+    "markdownFile": "news/2026-10-07.md",
+    "tags": [
+      "BSI",
+      "TÜV-Verband",
+      "Phishing",
+      "Cybersicherheit",
+      "Microsoft",
+      "Windows 11",
+      "Agenten",
+      "Sandbox"
+    ],
+    "sources": [
+      {
+        "label": "Silicon Saxony",
+        "url": "https://silicon-saxony.de/bsi-nur-jedes-zehnte-unternehmen-gegen-ki-gestuetzte-angriffe-geruestet-jedes-sechste-unternehmen-berichtet-von-vorfaellen/"
+      },
+      {
+        "label": "Windows Developer Blog",
+        "url": "https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-06",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 06.10.2026",
+    "title": "Daily AI News, Dienstag, 06.10.2026",
+    "summary": "Zapier macht aus seinen Agenten einen KI-Schritt im Zap-Editor, Mistral startet Large 4 als Preview, und Claude arbeitet als Seitenleiste in Google Docs, Sheets und Slides.",
+    "file": "pages/2026-10-06.html",
+    "markdownFile": "news/2026-10-06.md",
+    "tags": [
+      "Zapier",
+      "Automatisierung",
+      "Agenten",
+      "Tasks",
+      "Mistral",
+      "Large 4",
+      "EU-Hosting",
+      "Preview",
+      "Anthropic",
+      "Claude",
+      "Google Workspace",
+      "Beta"
+    ],
+    "sources": [
+      {
+        "label": "Zapier Blog",
+        "url": "https://zapier.com/blog/zapier-agents-is-now-ai-by-zapier/"
+      },
+      {
+        "label": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-large-4/"
+      },
+      {
+        "label": "Claude",
+        "url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-05",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 05.10.2026",
+    "title": "Daily AI News, Montag, 05.10.2026",
+    "summary": "Aleph Alpha veröffentlicht ein offenes Modell für Deutsch, OpenAI führt ein Wasserzeichen für KI-Texte in der EU ein, und Wikimedia meldet Aktivitäten von OpenAI-Agenten auf seinen Seiten.",
+    "file": "pages/2026-10-05.html",
+    "markdownFile": "news/2026-10-05.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "EU-KI-Verordnung",
+      "Kennzeichnung",
+      "Aleph Alpha",
+      "Open Weight",
+      "Deutsch",
+      "Datensouveränität",
+      "Wikimedia",
+      "Agenten",
+      "Webseiten"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI Developer Community",
+        "url": "https://community.openai.com/t/openais-approach-to-eu-text-provenance-rules/1403521"
+      },
+      {
+        "label": "Aleph Alpha",
+        "url": "https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/"
+      },
+      {
+        "label": "Wikimedia Diff",
+        "url": "https://diff.wikimedia.org/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects/"
+      }
+    ]
+  },
+  {
     "date": "2026-10-04",
     "weekday": "Sonntag",
     "dateLabel": "Sonntag, 04.10.2026",
@@ -389,6 +2693,35 @@
     ]
   },
   {
+    "date": "2026-10-02",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 02.10.2026",
+    "title": "Daily AI News, Freitag, 02.10.2026",
+    "summary": "Bain zeigt, warum sinkende Preise pro Token die KI-Rechnung nicht senken, und OpenAI stellt neue Team-Funktionen für ChatGPT Business samt Anbindung an Slack und Microsoft Teams vor.",
+    "file": "pages/2026-10-02.html",
+    "markdownFile": "news/2026-10-02.md",
+    "tags": [
+      "Bain",
+      "Kosten",
+      "Token",
+      "Agenten",
+      "OpenAI",
+      "ChatGPT Business",
+      "Slack",
+      "Microsoft Teams"
+    ],
+    "sources": [
+      {
+        "label": "Bain & Company",
+        "url": "https://www.bain.com/insights/managing-token-spending-without-choking-off-opportunity-technology-report-2026/"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/devday-2026-recap/"
+      }
+    ]
+  },
+  {
     "date": "2026-10-01",
     "weekday": "Donnerstag",
     "dateLabel": "Donnerstag, 01.10.2026",
@@ -467,6 +2800,174 @@
       {
         "label": "Cohere Blog",
         "url": "https://cohere.com/blog/embed-5"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-30",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 30.09.2026",
+    "title": "Daily AI News, Mittwoch, 30.09.2026",
+    "summary": "OpenAI schult Berater für kleine Betriebe in den USA und legt einen Bericht zur KI-Nutzung vor, Google führt Skills in Gemini ein, und die Docs-, Sheets- und Slides-Schnittstellen unterstützen Kommentare.",
+    "file": "pages/2026-09-30.html",
+    "markdownFile": "news/2026-09-30.md",
+    "tags": [
+      "OpenAI",
+      "Kleinunternehmen",
+      "Weiterbildung",
+      "ChatGPT",
+      "Google",
+      "Gemini",
+      "Skills",
+      "Gems",
+      "Workspace",
+      "Docs",
+      "API",
+      "Automatisierung"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/programmatic-comment-and-suggestion.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-29",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 29.09.2026",
+    "title": "Daily AI News, Dienstag, 29.09.2026",
+    "summary": "OpenAI bringt GPT-6.1 Sol zu einem Fünftel des Astra-Preises, öffnet das Pro-Abo für 200 Dollar wieder bei halbiertem API-Guthaben, und Google Vids spricht natürlicher.",
+    "file": "pages/2026-09-29.html",
+    "markdownFile": "news/2026-09-29.md",
+    "tags": [
+      "OpenAI",
+      "GPT-6.1 Sol",
+      "Preise",
+      "API",
+      "ChatGPT Pro",
+      "API-Guthaben",
+      "Google",
+      "Vids",
+      "Sprachausgabe",
+      "Gemini"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-1-sol"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/openai-oeffnet-sein-200-dollar-pro-abo-wieder-halbiert-aber-das-api-guthaben-pro-dollar/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/create-more-natural-expressive-ai-voiceovers-in-Google-Vids-with-upgraded-Gemini-3.8-Flash-Lite-TTS.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-28",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 28.09.2026",
+    "title": "Daily AI News, Montag, 28.09.2026",
+    "summary": "Mistral eröffnet einen Standort in München, Meta gründet eine Unternehmenssparte für KI-Dienste, und ein Bericht zeigt, wie KI-Agenten Onlineshops für Kartendiebstahl angreifen.",
+    "file": "pages/2026-09-28.html",
+    "markdownFile": "news/2026-09-28.md",
+    "tags": [
+      "Mistral",
+      "München",
+      "Industrie",
+      "Datensouveränität",
+      "Meta",
+      "Muse",
+      "Business Agent",
+      "Unternehmenskunden",
+      "Sicherheit",
+      "Onlineshop",
+      "Skimming",
+      "KI-Agenten",
+      "Gambit"
+    ],
+    "sources": [
+      {
+        "label": "Mistral AI",
+        "url": "https://mistral.ai/news/hallo-deutschland/"
+      },
+      {
+        "label": "Meta Newsroom",
+        "url": "https://about.fb.com/news/2026/09/launching-meta-enterprise-platform/"
+      },
+      {
+        "label": "The Next Web",
+        "url": "https://thenextweb.com/news/ai-agents-600000-credit-card-records-gambit"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-27",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 27.09.2026",
+    "title": "Daily AI News, Sonntag, 27.09.2026",
+    "summary": "Microsoft stellt ein neues Copilot mit Home, Code und Autopilot vor und rechnet vieles nach Verbrauch ab, und eine Studie zeigt, dass Menschen falsche KI-Antworten lieber übernehmen, als zu passen.",
+    "file": "pages/2026-09-27.html",
+    "markdownFile": "news/2026-09-27.md",
+    "tags": [
+      "Microsoft",
+      "Copilot",
+      "Autopilot",
+      "Abrechnung",
+      "Studie",
+      "KI-Kompetenz",
+      "Entscheidungen"
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Official Blog",
+        "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/ki-erzeugt-scheinkompetenz-menschen-uebernehmen-eher-falsche-ki-antworten-als-ich-weiss-es-nicht-zu-sagen/"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-26",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 26.09.2026",
+    "title": "Daily AI News, Samstag, 26.09.2026",
+    "summary": "Bitkom meldet, dass 90 Prozent der Firmen eine gezielte Reform der DSGVO für nötig halten, und Gemini lässt sich in Google Docs auf eigene Notebook-Quellen stützen.",
+    "file": "pages/2026-09-26.html",
+    "markdownFile": "news/2026-09-26.md",
+    "tags": [
+      "Bitkom",
+      "DSGVO",
+      "Datenschutz",
+      "Umfrage",
+      "KI",
+      "Google",
+      "Gemini",
+      "Docs",
+      "Notebook"
+    ],
+    "sources": [
+      {
+        "label": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Wirtschaft-will-Entlastung-beim-Datenschutz"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/ground-ai-prompts-in-google-docs-on-existing-sources-from-Gemini-Notebook.html"
       }
     ]
   },
@@ -644,6 +3145,41 @@
     ]
   },
   {
+    "date": "2026-09-23",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 23.09.2026",
+    "title": "Daily AI News, Mittwoch, 23.09.2026",
+    "summary": "Google Meet schaltet am 29. September neue Einstellungen für Notizen mit Gemini frei, der Mail-Import aus jedem IMAP-Konto wird einfacher, und Admin-Rollen lassen sich zeitlich begrenzen.",
+    "file": "pages/2026-09-23.html",
+    "markdownFile": "news/2026-09-23.md",
+    "tags": [
+      "Google",
+      "Meet",
+      "Gemini",
+      "Datenschutz",
+      "Admin",
+      "Workspace",
+      "IMAP",
+      "Migration",
+      "Admin-Konsole",
+      "Zugriffsrechte"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/new-google-meet-take-notes-for-me-settings-for-admins-and-end-users-take-effect-September-29th.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-emails-from-any-IMAP-server-to-Google-Workspace.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/assign-temporary-administrator-roles-in-the-Google-Admin-console.html"
+      }
+    ]
+  },
+  {
     "date": "2026-09-22",
     "weekday": "Dienstag",
     "dateLabel": "Dienstag, 22.09.2026",
@@ -713,6 +3249,220 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2609.24997v1"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-21",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 21.09.2026",
+    "title": "Daily AI News, Montag, 21.09.2026",
+    "summary": "Google Sheets bekommt eine manuelle Berechnung und ein Workday-Add-on für Finanzplanung, und Amazon sperrt Metas KI-Agenten Muse vom Online-Einkauf aus.",
+    "file": "pages/2026-09-21.html",
+    "markdownFile": "news/2026-09-21.md",
+    "tags": [
+      "Google",
+      "Sheets",
+      "Tabellen",
+      "Workspace",
+      "Workday",
+      "Finanzplanung",
+      "Amazon",
+      "Meta",
+      "Muse",
+      "KI-Agenten",
+      "E-Commerce"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/new-manual-calculation-setting-in-Google-Sheets.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/use-ai-to-supercharge-your-financial-analysis-with-Workday-for-Google-Sheets.html"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/amazon-sperrt-metas-ki-agenten-muse-vom-online-shopping-aus/"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-20",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 20.09.2026",
+    "title": "Daily AI News, Sonntag, 20.09.2026",
+    "summary": "OpenAI zeigt, wie sich KI-Nutzung im Unternehmen an Geschäftsergebnissen messen lässt, Epoch AI und Ipsos sehen die tägliche KI-Nutzung in den USA mehr als verdoppelt, und Gemini Notebook bekommt Bücher als Quelle.",
+    "file": "pages/2026-09-20.html",
+    "markdownFile": "news/2026-09-20.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT Work",
+      "ROI",
+      "Auswertung",
+      "Epoch AI",
+      "Ipsos",
+      "Umfrage",
+      "KI-Nutzung",
+      "Google",
+      "Gemini Notebook",
+      "E-Books",
+      "Weiterbildung"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/taegliche-ki-nutzung-in-den-usa-hat-sich-in-nur-sechs-monaten-mehr-als-verdoppelt/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/introducing-expert-intelligence-in-Gemini-Notebook.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-19",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 19.09.2026",
+    "title": "Daily AI News, Samstag, 19.09.2026",
+    "summary": "Anthropic führt Claude Chat und Cowork in einem Produkt zusammen, und Gemini bekommt Notebooks als Arbeitsraum für Themen und Projekte.",
+    "file": "pages/2026-09-19.html",
+    "markdownFile": "news/2026-09-19.md",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Cowork",
+      "Claude Docs",
+      "Google",
+      "Gemini",
+      "Notebook",
+      "Workspace"
+    ],
+    "sources": [
+      {
+        "label": "Claude Blog",
+        "url": "https://claude.com/blog/cowork-is-now-claude"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/anthropic-verschmilzt-claude-chat-cowork-und-mehr-in-einem-einzigen-claude-chat/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/notebooks-in-gemini-dedicated-workspace-for-focused-organized-work-now-for-schools-and-organizations.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-18",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 18.09.2026",
+    "title": "Daily AI News, Freitag, 18.09.2026",
+    "summary": "Apps Script hält Daten in der gewählten Region, Drive bekommt Freigabegrenzen mit Datenschutzregeln, und OpenAI stellt Astra for Law für Kanzleien vor.",
+    "file": "pages/2026-09-18.html",
+    "markdownFile": "news/2026-09-18.md",
+    "tags": [
+      "Google",
+      "Apps Script",
+      "Datenregion",
+      "Datenschutz",
+      "Drive",
+      "Freigaben",
+      "OpenAI",
+      "Astra for Law",
+      "Kanzlei"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/data-regions-support-for-google-apps-script-now-generally-available.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/set-up-sharing-boundaries-for-google-Drive-with-unified-data-protection-rules.html"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/astra-for-law"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-17",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 17.09.2026",
+    "title": "Daily AI News, Donnerstag, 17.09.2026",
+    "summary": "KfW sieht KI-Nutzer im Mittelstand erfolgreicher, Workspace Studio bekommt Webhooks und eigene Auslöser, und Gmail beantwortet Suchfragen jetzt weltweit mit KI-Übersichten.",
+    "file": "pages/2026-09-17.html",
+    "markdownFile": "news/2026-09-17.md",
+    "tags": [
+      "KfW",
+      "Mittelstand",
+      "Studie",
+      "Produktivität",
+      "Google",
+      "Workspace Studio",
+      "Webhooks",
+      "Automatisierung",
+      "Gmail",
+      "KI-Suche",
+      "Workspace"
+    ],
+    "sources": [
+      {
+        "label": "KfW Research",
+        "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_907072.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/automate-workflows-with-custom-starters-and-steps-third-party-integrations-and-webhooks-in-Workspace-Studio.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/gmail-searchs-ai-overviews-now-available-globally.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-16",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 16.09.2026",
+    "title": "Daily AI News, Mittwoch, 16.09.2026",
+    "summary": "Erstmals nutzt laut Bitkom die Mehrheit der Unternehmen KI, Mistral liefert die Modelle für Mozillas Smart Window, und Gemini in Workspace greift auf QuickBooks, HubSpot und Salesforce zu.",
+    "file": "pages/2026-09-16.html",
+    "markdownFile": "news/2026-09-16.md",
+    "tags": [
+      "Bitkom",
+      "Umfrage",
+      "KI-Nutzung",
+      "AI Act",
+      "Mistral",
+      "Mozilla",
+      "Firefox",
+      "Datenschutz",
+      "Google",
+      "Gemini",
+      "QuickBooks",
+      "HubSpot",
+      "Salesforce"
+    ],
+    "sources": [
+      {
+        "label": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI"
+      },
+      {
+        "label": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-x-mozilla/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html"
       }
     ]
   },
@@ -829,6 +3579,77 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2609.13136v1"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-13",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 13.09.2026",
+    "title": "Daily AI News, Sonntag, 13.09.2026",
+    "summary": "ChatGPT Work bekommt einen Daten-Agenten für Geschäftsfragen, Google Sheets verdoppelt die Zellgrenze auf 20 Millionen, und Gemini erledigt Aufgaben über mehrere Workspace-Apps hinweg.",
+    "file": "pages/2026-09-13.html",
+    "markdownFile": "news/2026-09-13.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT Work",
+      "Daten-Agent",
+      "Dashboards",
+      "Google",
+      "Sheets",
+      "Tabellen",
+      "Workspace",
+      "Gemini",
+      "Agenten"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/put-data-to-work"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/doubled-cell-limits-in-google-sheets-now-generally-available.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/create-content-schedule-events-and-coordinate-tasks-across-Workspace-regardless-of-what-app-you-are-in.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-12",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 12.09.2026",
+    "title": "Daily AI News, Samstag, 12.09.2026",
+    "summary": "Bitkom zeigt, welche KI-Anbieter deutsche Firmen nutzen, Google erleichtert den Umzug von Microsoft zu Workspace, und Gemini bekommt eine Desktop-App für Windows.",
+    "file": "pages/2026-09-12.html",
+    "markdownFile": "news/2026-09-12.md",
+    "tags": [
+      "Bitkom",
+      "Umfrage",
+      "ChatGPT",
+      "Copilot",
+      "Gemini",
+      "Google",
+      "Workspace",
+      "Microsoft",
+      "Migration",
+      "Windows",
+      "Desktop-App"
+    ],
+    "sources": [
+      {
+        "label": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/KI-aus-China-fuer-deutsche-Wirtschaft-kein-Thema"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-team-and-data-from-Microsoft-to-Google-Workspace-during-setup.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/the-gemini-desktop-app-is-now-available-for-Windows.html"
       }
     ]
   },
@@ -1292,6 +4113,42 @@
     ]
   },
   {
+    "date": "2026-09-05",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 05.09.2026",
+    "title": "Daily AI News, Samstag, 05.09.2026",
+    "summary": "Gemini merkt sich Ihre Vorgaben in Drive, Chat, Gmail, Sheets und Slides, Workspace Studio automatisiert mehr Handgriffe, und Google Vids macht aus Dokumenten Videozusammenfassungen.",
+    "file": "pages/2026-09-05.html",
+    "markdownFile": "news/2026-09-05.md",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Workspace",
+      "Personalisierung",
+      "Workspace Studio",
+      "Automatisierung",
+      "Drive",
+      "Gmail",
+      "Vids",
+      "Video",
+      "Schulung"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/custom-instructions-for-gemini-in-Workspace-now-available-in-more-apps.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/automate-drive-gmail-and-google-chat-actions-with-new-steps-in-Workspace-Studio.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/turn-google-docs-pdfs-and-word-files-into-video-summaries-in-Google-Vids.html"
+      }
+    ]
+  },
+  {
     "date": "2026-09-04",
     "weekday": "Freitag",
     "dateLabel": "Freitag, 04.09.2026",
@@ -1745,6 +4602,69 @@
     ]
   },
   {
+    "date": "2026-08-29",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 29.08.2026",
+    "title": "Daily AI News, Samstag, 29.08.2026",
+    "summary": "Google Kalender erkennt Teams-, Zoom- und Webex-Links in Einladungen besser und lässt Veranstalter die Antwortmails zu Terminen abschalten.",
+    "file": "pages/2026-08-29.html",
+    "markdownFile": "news/2026-08-29.md",
+    "tags": [
+      "Google",
+      "Kalender",
+      "Teams",
+      "Zoom",
+      "Webex",
+      "Workspace"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/improving-google-calendars-interoperability-with-third-party-video-conferencing-solutions.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/suppress-email-responses-to-calendar-invitations-and-updates.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-28",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 28.08.2026",
+    "title": "Daily AI News, Freitag, 28.08.2026",
+    "summary": "Google lässt Gemini Dateien in Drive selbst klassifizieren, Claude bekommt in Cowork einen eigenen Browser, und der Umzug von OneDrive zu Google Workspace wird schneller.",
+    "file": "pages/2026-08-28.html",
+    "markdownFile": "news/2026-08-28.md",
+    "tags": [
+      "Google",
+      "Workspace",
+      "Drive",
+      "Gemini",
+      "Datenschutz",
+      "Anthropic",
+      "Claude",
+      "Cowork",
+      "Browser-Agent",
+      "OneDrive",
+      "Migration"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/gemini-based-data-classification-in-Google-Drive-is-now-available-in-open-beta.html"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/claude-cowork-now-runs-its-own-browser-inside-the-desktop-app/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-OneDrive-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html"
+      }
+    ]
+  },
+  {
     "date": "2026-08-27",
     "weekday": "Donnerstag",
     "dateLabel": "Donnerstag, 27.08.2026",
@@ -2157,6 +5077,134 @@
       {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-22",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 22.08.2026",
+    "title": "Daily AI News, Samstag, 22.08.2026",
+    "summary": "Google Chat bekommt feinere Regeln fürs Anlegen von Gruppenräumen, Google Slides nimmt Präsentationen mit Google Vids auf, und Websites können Leser um die Wahl als bevorzugte Quelle bitten.",
+    "file": "pages/2026-08-22.html",
+    "markdownFile": "news/2026-08-22.md",
+    "tags": [
+      "Google",
+      "Google Chat",
+      "Workspace",
+      "Administration",
+      "Google Slides",
+      "Google Vids",
+      "Suche",
+      "KI-Übersichten",
+      "Sichtbarkeit"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/granular-space-creation-restrictions-now-available-in-Google-Chat.html"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/record-presentations-in-google-slides-with-Google-Vids.html"
+      },
+      {
+        "label": "Google",
+        "url": "https://blog.google/products-and-platforms/products/search/personalize-search-discover-news/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-21",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 21.08.2026",
+    "title": "Daily AI News, Freitag, 21.08.2026",
+    "summary": "Bitkom zeigt, wie zögerlich Firmen KI im Personalbereich einsetzen, OpenAI senkt den Preis für GPT-5.6 Sol, die API wählt die Verarbeitungsregion pro Anfrage, und Cloudflare gleicht robots.txt mit KI-Crawler-Regeln ab.",
+    "file": "pages/2026-08-21.html",
+    "markdownFile": "news/2026-08-21.md",
+    "tags": [
+      "Bitkom",
+      "Personal",
+      "Umfrage",
+      "Arbeitszeugnisse",
+      "OpenAI",
+      "GPT-5.6 Sol",
+      "Preise",
+      "API",
+      "Datenresidenz",
+      "Datenschutz",
+      "EU",
+      "Cloudflare",
+      "robots.txt",
+      "KI-Crawler",
+      "Website"
+    ],
+    "sources": [
+      {
+        "label": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Jedes-siebte-Unternehmen-schreibt-Arbeitszeugnisse-mit-KI"
+      },
+      {
+        "label": "OpenAI Developer Community",
+        "url": "https://community.openai.com/t/20-price-reduction-for-gpt-5-6-sol-api-codex-credits-and-chatgpt-work/1391726"
+      },
+      {
+        "label": "OpenAI API Changelog",
+        "url": "https://developers.openai.com/api/docs/changelog"
+      },
+      {
+        "label": "OpenAI Datenresidenz-Leitfaden",
+        "url": "https://developers.openai.com/api/docs/guides/data-residency"
+      },
+      {
+        "label": "Cloudflare",
+        "url": "https://blog.cloudflare.com/bot-preference-sync/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-20",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 20.08.2026",
+    "title": "Daily AI News, Donnerstag, 20.08.2026",
+    "summary": "Google bekommt Sicherheitsregeln für Workspace Studio, Slack bekommt Kanäle für Coding-Agenten, Anthropic eröffnet eine Lernplattform, und bei Grok zeigt sich eine Datenlücke.",
+    "file": "pages/2026-08-20.html",
+    "markdownFile": "news/2026-08-20.md",
+    "tags": [
+      "Google",
+      "Workspace Studio",
+      "Gemini",
+      "Agenten",
+      "Datenschutz",
+      "Slack",
+      "Coding-Agenten",
+      "Claude",
+      "Teamarbeit",
+      "Anthropic",
+      "Schulung",
+      "KI-Kompetenz",
+      "Grok",
+      "xAI",
+      "Prompt Injection",
+      "Datenabfluss",
+      "Sicherheit"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/new-enterprise-security-controls-for-Workspace-Studio-enable-expanded-collaboration-use-cases.html"
+      },
+      {
+        "label": "Slack",
+        "url": "https://slack.com/blog/news/slack-code-channels-for-agents"
+      },
+      {
+        "label": "Anthropic",
+        "url": "https://claude.com/blog/anthropics-approach-to-teaching-and-learning-ai"
+      },
+      {
+        "label": "Adversa AI",
+        "url": "https://adversa.ai/blog/cryptographic-context-injection-grok-data-theft/"
       }
     ]
   },
@@ -2591,6 +5639,491 @@
       {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-14",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 14.08.2026",
+    "title": "Daily AI News, Freitag, 14.08.2026",
+    "summary": "Google macht das sichtbare Wasserzeichen auf KI-Medien in Gemini abschaltbar, und Google Kalender bekommt Admin-Regeln gegen Einladungen von Unbekannten.",
+    "file": "pages/2026-08-14.html",
+    "markdownFile": "news/2026-08-14.md",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Wasserzeichen",
+      "Kennzeichnung",
+      "Kalender",
+      "Workspace",
+      "Phishing"
+    ],
+    "sources": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/14/google-will-now-allow-users-to-remove-visible-watermark-from-its-ai-generations/"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/new-admin-controls-for-adding-invitations-to-Google-Calendar.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-13",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 13.08.2026",
+    "title": "Daily AI News, Donnerstag, 13.08.2026",
+    "summary": "Google Meet schreibt jetzt auch bei Besprechungen vor Ort mit, und Microsoft führt seine beiden Copilot-Apps zusammen und streicht dabei einige Funktionen.",
+    "file": "pages/2026-08-13.html",
+    "markdownFile": "news/2026-08-13.md",
+    "tags": [
+      "Google",
+      "Meet",
+      "Gemini",
+      "Protokoll",
+      "Workspace",
+      "Microsoft",
+      "Copilot",
+      "App",
+      "Deep Research"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/take-notes-with-me-for-in-person-meetings-is-now-available.html"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/13/microsoft-kills-off-unsuccessful-ai-features-while-merging-its-separate-copilot-apps/"
+      },
+      {
+        "label": "Microsoft Support",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-12",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 12.08.2026",
+    "title": "Daily AI News, Mittwoch, 12.08.2026",
+    "summary": "Eine ifo-Umfrage zeigt, was Firmen von KI für die Löhne erwarten, und ein hessisches Gericht räumt ein, dass ChatGPT-Quellen in einem Beschluss fehlerhaft waren.",
+    "file": "pages/2026-08-12.html",
+    "markdownFile": "news/2026-08-12.md",
+    "tags": [
+      "ifo",
+      "Umfrage",
+      "Löhne",
+      "Arbeitsmarkt",
+      "ChatGPT",
+      "Gericht",
+      "Quellenprüfung",
+      "Hessen"
+    ],
+    "sources": [
+      {
+        "label": "ingenieur.de",
+        "url": "https://www.ingenieur.de/karriere/arbeitsleben/ki-drueckt-auf-die-gehaelter-fuer-diese-beschaeftigten-wird-es-besonders-kritisch/"
+      },
+      {
+        "label": "Personalwirtschaft",
+        "url": "https://www.personalwirtschaft.de/news/verguetung/gehalt-unternehmen-erwarten-sinkende-loehne-durch-ki-einsatz-207705/"
+      },
+      {
+        "label": "Borncity",
+        "url": "https://borncity.com/news/justiz-nutzt-chatgpt-hessisches-gericht-raeumt-fehler-in-urteil-ein/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-11",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 11.08.2026",
+    "title": "Daily AI News, Dienstag, 11.08.2026",
+    "summary": "Bitkom befragt Startups zu KI und Neueinstellungen, Google Sheets importiert Excel-Tabellen besser, und OpenAI bringt die ChatGPT-App als Vorschau auf Linux.",
+    "file": "pages/2026-08-11.html",
+    "markdownFile": "news/2026-08-11.md",
+    "tags": [
+      "Bitkom",
+      "Startups",
+      "Personal",
+      "Studie",
+      "Google",
+      "Sheets",
+      "Excel",
+      "Pivot-Tabellen",
+      "OpenAI",
+      "ChatGPT",
+      "Linux",
+      "Desktop-App"
+    ],
+    "sources": [
+      {
+        "label": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Jedes-vierte-Startup-hat-auf-Neueinstellungen-verzichtet-wegen-KI"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/improved-file-import-google-sheets-tables.html"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/11/openai-launches-chatgpt-desktop-app-for-linux/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-10",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 10.08.2026",
+    "title": "Daily AI News, Montag, 10.08.2026",
+    "summary": "ChatGPT Business bekommt Premium-Plätze für 125 Dollar, Claude Sonnet 5 bleibt bei den Einführungspreisen, und ein KI-Agent knackt das Buchungssystem eines Fitnessstudios.",
+    "file": "pages/2026-08-10.html",
+    "markdownFile": "news/2026-08-10.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT Business",
+      "Preise",
+      "Premium-Plätze",
+      "OpenClaw",
+      "Claude",
+      "KI-Agenten",
+      "Haftung",
+      "Sicherheit",
+      "Anthropic",
+      "Claude Sonnet 5",
+      "API"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/premium-seats-chatgpt-business/"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-08-10/ai-assistant-hacks-gym-website-aus-cyber-attack/107007986"
+      },
+      {
+        "label": "Anthropic (Claude Changelog)",
+        "url": "https://claude.com/changelog/claude-sonnet-5-standard-pricing"
+      },
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/news/claude-sonnet-5"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-09",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 09.08.2026",
+    "title": "Daily AI News, Sonntag, 09.08.2026",
+    "summary": "Die Konstanzer KI-Studie zeigt nur noch langsames Wachstum der KI-Nutzung im Job, und Claude-Code-Sitzungen können einander jetzt Nachrichten schicken.",
+    "file": "pages/2026-08-09.html",
+    "markdownFile": "news/2026-08-09.md",
+    "tags": [
+      "Universität Konstanz",
+      "KI-Nutzung",
+      "Studie",
+      "Schulung",
+      "Anthropic",
+      "Claude Code",
+      "Sitzungen",
+      "Einstellungen"
+    ],
+    "sources": [
+      {
+        "label": "Universität Konstanz über idw",
+        "url": "https://idw-online.de/en/news877046"
+      },
+      {
+        "label": "Anthropic (Claude Code, Release 2.1.224)",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.224"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-08",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 08.08.2026",
+    "title": "Daily AI News, Samstag, 08.08.2026",
+    "summary": "OpenAI wertet aus, wofür Menschen ChatGPT bei der Arbeit nutzen, und Anthropic führt harte Kostenlimits für Agenten-Sitzungen ein.",
+    "file": "pages/2026-08-08.html",
+    "markdownFile": "news/2026-08-08.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Nutzungsdaten",
+      "Arbeit",
+      "Anthropic",
+      "Managed Agents",
+      "Kosten",
+      "Budget"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/how-the-world-is-putting-chatgpt-to-work/"
+      },
+      {
+        "label": "Anthropic (Claude-Dokumentation)",
+        "url": "https://platform.claude.com/docs/en/managed-agents/budgets"
+      },
+      {
+        "label": "Anthropic (Release Notes)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-07",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 07.08.2026",
+    "title": "Daily AI News, Freitag, 07.08.2026",
+    "summary": "Claude Code startet ab 14. August im Auto-Modus, Google Workspace Studio füllt Gemini-Notizbücher automatisch, und eine Angriffswelle über npm-Pakete zwingt Entwickler zum Aufräumen.",
+    "file": "pages/2026-08-07.html",
+    "markdownFile": "news/2026-08-07.md",
+    "tags": [
+      "Anthropic",
+      "Claude Code",
+      "Auto-Modus",
+      "Berechtigungen",
+      "Google",
+      "Workspace Studio",
+      "Gemini",
+      "Automatisierung",
+      "npm",
+      "Lieferkette",
+      "Microsoft",
+      "Zugangsdaten",
+      "Entwicklung"
+    ],
+    "sources": [
+      {
+        "label": "Claude Blog",
+        "url": "https://claude.com/blog/auto-mode-default-in-claude-code"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/automatically-add-sources-to-your-Gemini-Notebooks-in-Workspace-Studio.html"
+      },
+      {
+        "label": "Microsoft Security Blog",
+        "url": "https://microsoft.com/en-us/security/blog/2026/08/04/chaindrop-supply-chain-compromise-anatomy-self-propagating-worm"
+      },
+      {
+        "label": "SecurityWeek",
+        "url": "https://www.securityweek.com/over-400-npm-packages-infected-in-chaindrop-supply-chain-attack/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-06",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 06.08.2026",
+    "title": "Daily AI News, Donnerstag, 06.08.2026",
+    "summary": "ChatGPT bekommt unbegrenzte Text-Chats im Gratis-Zugang und einen Denk-Regler für Plus, Claude Code lässt sich auf eigener Infrastruktur betreiben, und ein US-Gericht erlaubt Perplexitys Einkaufsagenten vorerst den Zugang zu Amazon.",
+    "file": "pages/2026-08-06.html",
+    "markdownFile": "news/2026-08-06.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "GPT-5.6",
+      "Gratis-Tarif",
+      "Plus",
+      "Anthropic",
+      "Claude Code",
+      "Datenschutz",
+      "Self-Hosting",
+      "Team-Tarif",
+      "Perplexity",
+      "Amazon",
+      "Gericht",
+      "KI-Agenten",
+      "Onlinehandel"
+    ],
+    "sources": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/06/openai-brings-unlimited-chatgpt-text-chats-to-free-users/"
+      },
+      {
+        "label": "OpenAI Hilfe-Center, ChatGPT-Versionshinweise",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "label": "Claude Blog",
+        "url": "https://claude.com/blog/run-claude-code-sessions-on-your-own-compute"
+      },
+      {
+        "label": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/it-internet/ki-us-gericht-kippt-amazon-sperre-fuer-ki-einkaufsassistenten-von-perplexity/100245053.html"
+      },
+      {
+        "label": "Engadget",
+        "url": "https://www.engadget.com/2230471/perplexity-has-successfully-overturned-amazon-injunction-on-its-ai-shopping-bot/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-05",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 05.08.2026",
+    "title": "Daily AI News, Mittwoch, 05.08.2026",
+    "summary": "ChatGPT verabschiedet am 30. August den DALL-E-GPT, in Atlassian Rovo steckt eine noch nicht geschlossene Datenlücke, und Cloudflare stellt ein offenes Arbeitsumfeld für interne KI-Agenten vor.",
+    "file": "pages/2026-08-05.html",
+    "markdownFile": "news/2026-08-05.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "DALL-E",
+      "Bilder",
+      "Abschaltung",
+      "Atlassian",
+      "Rovo",
+      "Jira",
+      "Confluence",
+      "Prompt Injection",
+      "Cloudflare",
+      "Agenten",
+      "Open Source",
+      "Governance"
+    ],
+    "sources": [
+      {
+        "label": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/DALL-E-leaves-ChatGPT-on-August-30-download-your-images-first.1360522.0.html"
+      },
+      {
+        "label": "OpenAI Hilfe-Center, ChatGPT-Versionshinweise",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "label": "PromptArmor",
+        "url": "https://www.promptarmor.com/resources/atlassian-rovo-exfiltrates-data"
+      },
+      {
+        "label": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/cloudflare-os/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-04",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 04.08.2026",
+    "title": "Daily AI News, Dienstag, 04.08.2026",
+    "summary": "Die Kennzeichnungspflicht für KI-Inhalte gilt seit dem 2. August, ein Forscher zeigt einen sich selbst vermehrenden Trick gegen Copilot in Word, und Mistral veröffentlicht einen kleinen offenen Prüfer für Inhalte.",
+    "file": "pages/2026-08-04.html",
+    "markdownFile": "news/2026-08-04.md",
+    "tags": [
+      "KI-Verordnung",
+      "Artikel 50",
+      "Kennzeichnung",
+      "Deepfakes",
+      "Chatbots",
+      "Microsoft",
+      "Copilot",
+      "Word",
+      "Prompt Injection",
+      "Sicherheit",
+      "Mistral",
+      "Shieldstral",
+      "Open Weights",
+      "Inhaltsfilter"
+    ],
+    "sources": [
+      {
+        "label": "Computerwoche",
+        "url": "https://www.computerwoche.de/article/4204445/ki-kennzeichnungspflicht-das-gilt-jetzt.html"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/a-security-researcher-built-a-self-spreading-worm-that-hides-inside-word-docs-and-hijacks-microsoft-copilot/"
+      },
+      {
+        "label": "Malwarebytes",
+        "url": "https://www.malwarebytes.com/blog/ai/2026/07/hidden-microsoft-copilot-ai-worm"
+      },
+      {
+        "label": "Mistral AI",
+        "url": "https://mistral.ai/news/shieldstral"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-03",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 03.08.2026",
+    "title": "Daily AI News, Montag, 03.08.2026",
+    "summary": "Fraunhofer zeigt ein Warnsystem für gefälschte Videokonferenzen, Google meldet über tausend behobene Chrome-Sicherheitslücken, und Microsoft fasst die Juli-Neuerungen in Copilot zusammen.",
+    "file": "pages/2026-08-03.html",
+    "markdownFile": "news/2026-08-03.md",
+    "tags": [
+      "Deepfake",
+      "Videokonferenz",
+      "Fraunhofer",
+      "Betrug",
+      "Google",
+      "Chrome",
+      "Updates",
+      "Sicherheit",
+      "Microsoft",
+      "Copilot",
+      "Agenten",
+      "Modelle"
+    ],
+    "sources": [
+      {
+        "label": "Fraunhofer-Gesellschaft",
+        "url": "https://www.fraunhofer.de/en/press/research-news/2026/august-2026/a-real-time-warning-system-for-fake-videoconferences.html"
+      },
+      {
+        "label": "Google Blog",
+        "url": "https://blog.google/security/chrome-stronger-with-every-update/"
+      },
+      {
+        "label": "Microsoft Tech Community",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/whats-new-in-microsoft-365-copilot-july-2026/4538332"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-02",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 02.08.2026",
+    "title": "Daily AI News, Sonntag, 02.08.2026",
+    "summary": "Ein Münchner Urteil gegen den KI-Musikgenerator Suno, die Bundesnetzagentur als neue KI-Aufsicht und eine Warnung vor falschen IT-Fachkräften aus Nordkorea.",
+    "file": "pages/2026-08-02.html",
+    "markdownFile": "news/2026-08-02.md",
+    "tags": [
+      "Urheberrecht",
+      "Suno",
+      "GEMA",
+      "Gericht",
+      "Bundesnetzagentur",
+      "KI-Verordnung",
+      "Aufsicht",
+      "KI-MIG",
+      "Nordkorea",
+      "Betrug",
+      "Freelancer",
+      "Auswärtiges Amt"
+    ],
+    "sources": [
+      {
+        "label": "Landgericht München I, Pressemitteilung",
+        "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/muenchen-1/presse/2026/16.php"
+      },
+      {
+        "label": "Bundesnetzagentur, Pressemitteilung",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260729_KI_VO.html"
+      },
+      {
+        "label": "Auswärtiges Amt, Pressemitteilung",
+        "url": "https://www.auswaertiges-amt.de/de/newsroom/2780756-2780756"
       }
     ]
   },
@@ -3306,6 +6839,47 @@
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/grabette"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-22",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 22.07.2026",
+    "title": "Daily AI News, Mittwoch, 22.07.2026",
+    "summary": "Die EU-Kommission erklärt die KI-Kennzeichnungspflicht, Microsoft holt Mistral-Modelle in Copilot Studio und OpenAI führt harte Ausgabenlimits für die API ein.",
+    "file": "pages/2026-07-22.html",
+    "markdownFile": "news/2026-07-22.md",
+    "tags": [
+      "EU",
+      "KI-Gesetz",
+      "Kennzeichnung",
+      "Transparenz",
+      "Microsoft",
+      "Mistral",
+      "Copilot Studio",
+      "Europa",
+      "OpenAI",
+      "API",
+      "Kosten",
+      "Limits"
+    ],
+    "sources": [
+      {
+        "label": "EU-Kommission, Digitale Strategie",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-transparency-obligations-providers-and-deployers-certain-ai-systems"
+      },
+      {
+        "label": "Microsoft News",
+        "url": "https://news.microsoft.com/source/2026/07/21/microsoft-and-mistral-expand-strategic-partnership-to-give-enterprises-and-regulated-industries-frontier-ai-they-can-control/"
+      },
+      {
+        "label": "OpenAI Entwicklerdokumentation",
+        "url": "https://developers.openai.com/api/docs/guides/spend-limits"
+      },
+      {
+        "label": "OpenAI API Changelog",
+        "url": "https://developers.openai.com/api/docs/changelog"
       }
     ]
   },
@@ -5851,6 +9425,47 @@
       {
         "label": "OpenAI",
         "url": "https://openai.com/index/prc-linked-influence-operations-ai-debates"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-11",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 11.06.2026",
+    "title": "Daily AI News — Donnerstag, 11.06.2026",
+    "summary": "Source-basierter Kurz-Digest zu wichtigen AI-, Modell- und Agenten-Entwicklungen.",
+    "file": "pages/2026-06-11.html",
+    "markdownFile": "news/2026-06-11.md",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Frontier Models",
+      "Coding",
+      "AI Safety",
+      "Google",
+      "Gemma",
+      "Open Models"
+    ],
+    "sources": [
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+      },
+      {
+        "label": "Google Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/"
+      },
+      {
+        "label": "Google Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/"
+      },
+      {
+        "label": "Hugging Face / Cohere Labs",
+        "url": "https://huggingface.co/blog/CohereLabs/introducing-north-mini-code"
+      },
+      {
+        "label": "GitHub Blog",
+        "url": "https://github.blog/ai-and-ml/github-copilot/from-one-off-prompts-to-workflows-how-to-use-custom-agents-in-github-copilot-cli/"
       }
     ]
   }

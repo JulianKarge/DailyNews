@@ -50,7 +50,8 @@
   "hero": {
     "topic": "AI wird betrieblicher: Modellwahl, Training, günstige Agenten, Business-Skills, synthetische Daten, Research-Modelle und präzisere Security-Benchmarks",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Samstag, 03.10.2026"
+    "image_alt": "Titelbild der KI-News vom 03.10.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-03.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-03.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-03.html",
@@ -77,7 +78,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/practical-guide-building-gpt-6"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-03-1.svg"
     },
     {
       "title": "Anthropic steckt 100 Millionen Dollar in Menschen, nicht nur in Modelle",
@@ -101,7 +105,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/claude-frontier-academy"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-03-2.svg"
     },
     {
       "title": "DeepSeek V4.1 Flash zielt auf schnellere Agenten und günstigere Multimodalität",
@@ -125,7 +132,10 @@
       "source": {
         "name": "DeepSeek",
         "url": "https://www.deepseek.com/news/deepseek-v4-1-flash/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-03-3.svg"
     },
     {
       "title": "Perplexity und Amex packen AI in kleine Business-Aufgaben",
@@ -149,7 +159,10 @@
       "source": {
         "name": "Perplexity Blog",
         "url": "https://www.perplexity.ai/hub/blog/perplexity-and-american-express-make-ai-easier-for-growing-businesses"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-03-4.svg"
     },
     {
       "title": "Hugging Face zeigt, wie Agenten an brauchbare Trainingsdaten kommen sollen",
@@ -173,7 +186,10 @@
       "source": {
         "name": "Hugging Face / ServiceNow AI",
         "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-03-5.svg"
     },
     {
       "title": "AstaBrief zeigt, warum Forschungs-Agenten eigene Modelle brauchen",
@@ -197,7 +213,10 @@
       "source": {
         "name": "Hugging Face / Ai2",
         "url": "https://huggingface.co/blog/allenai/astabrief"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-03-6.svg"
     },
     {
       "title": "KaliBench prüft, ob Security-Agenten wirklich die richtigen Befehle schreiben",
@@ -221,7 +240,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2610.02206v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-03-7.svg"
     }
   ],
   "sources": [
@@ -253,5 +275,7 @@
       "label": "arXiv",
       "url": "https://arxiv.org/abs/2610.02206v1"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 115
 }

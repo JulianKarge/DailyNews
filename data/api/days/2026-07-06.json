@@ -27,7 +27,8 @@
   "hero": {
     "topic": "Brain2Qwerty v2, Hugging Face Kernels und LLM-Inference-Chips",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 06.07.2026"
+    "image_alt": "Titelbild der KI-News vom 06.07.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-06.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-06.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-06.html",
@@ -53,7 +54,10 @@
       "source": {
         "name": "Meta AI Blog",
         "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-06-1.svg"
     },
     {
       "title": "Hugging Face baut Kernels zur Hub-Infrastruktur für schnellere AI-Bausteine aus",
@@ -76,7 +80,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/revamped-kernels"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-06-2.svg"
     },
     {
       "title": "OpenAI und Broadcom arbeiten an einem LLM-optimierten Inference-Chip",
@@ -99,7 +106,10 @@
       "source": {
         "name": "OpenAI News",
         "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-06-3.svg"
     }
   ],
   "item_count": 3,
@@ -119,5 +129,7 @@
       "name": "OpenAI News",
       "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip"
     }
-  ]
+  ],
+  "mood": "calm",
+  "issue": 26
 }

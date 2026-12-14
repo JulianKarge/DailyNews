@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-16",
+  "date": "2026-09-16",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 16.09.2026",
+  "title": "Daily AI News, Mittwoch, 16.09.2026",
+  "issue": 98,
+  "dek": "Erstmals nutzt laut Bitkom die Mehrheit der Unternehmen KI, Mistral liefert die Modelle für Mozillas Smart Window, und Gemini in Workspace greift auf QuickBooks, HubSpot und Salesforce zu.",
+  "summary": "KI ist im deutschen Mittelstand angekommen, und die Werkzeuge rücken näher an die Programme, die Betriebe ohnehin nutzen. Gleichzeitig zeigt die Bitkom-Umfrage, dass viele Firmen die Regeln als Last empfinden.",
+  "mood": "happy",
+  "ball_take": "Mehr als die Hälfte der Firmen ist dabei. Wer noch wartet, sitzt jetzt in der Minderheit.",
+  "fact": {
+    "value": "57 %",
+    "label": "der Unternehmen in Deutschland nutzen KI, laut Bitkom-Umfrage unter 603 Firmen ab 20 Beschäftigten."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Bitkom",
+    "Umfrage",
+    "KI-Nutzung",
+    "AI Act",
+    "Mistral",
+    "Mozilla",
+    "Firefox",
+    "Datenschutz",
+    "Google",
+    "Gemini",
+    "QuickBooks",
+    "HubSpot",
+    "Salesforce"
+  ],
+  "hero": {
+    "topic": "Erstmals nutzt laut Bitkom die Mehrheit der Unternehmen KI, Mistral liefert die Modelle für Mozillas Smart Window, und Gemini in Workspace greift auf QuickBooks, HubSpot und Salesforce zu.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-16.svg",
+    "image_alt": "Titelbild der KI-News vom 16.09.2026: der KIFlowstate-Ball, gut gelaunt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-16.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-16.html",
+  "items": [
+    {
+      "title": "Bitkom: Erstmals nutzt die Mehrheit der Unternehmen KI",
+      "summary": "Laut Bitkom nutzen 57 Prozent der Unternehmen in Deutschland KI, nach 36 Prozent im Vorjahr. Weitere 38 Prozent planen es oder diskutieren darüber, nur 4 Prozent halten das Thema für irrelevant. Befragt wurden 603 Firmen ab 20 Beschäftigten, die Erhebung lief von Kalenderwoche 28 bis 33.",
+      "why_it_matters": "Der Vergleichsmaßstab verschiebt sich: Wer noch nichts ausprobiert hat, liegt jetzt hinter der Mehrheit. Zugleich meinen 66 Prozent der Firmen, dass der AI Act mehr Nachteile als Vorteile bringt. Prüfen Sie daher früh, welche Anwendungen bei Ihnen unter die Regeln fallen, und fangen Sie mit risikoarmen Aufgaben wie Textentwürfen oder Terminplanung an.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-09-14",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-16-1.svg",
+      "source": {
+        "name": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI"
+      },
+      "sources": [
+        {
+          "name": "Bitkom",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI"
+        }
+      ],
+      "tags": [
+        "Bitkom",
+        "Umfrage",
+        "KI-Nutzung",
+        "AI Act"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Mistral treibt Mozillas Browser-Assistenten Smart Window an",
+      "summary": "Mistral und Mozilla arbeiten zusammen: Der KI-Assistent Smart Window in Firefox, der sich noch in der Beta befindet, läuft jetzt auf Mistral-Modellen. Er hilft bei komplexen Suchen und nutzt offene Tabs. Gespräche werden standardmäßig nicht auf Mozillas Servern gespeichert, Partner wie Mistral haben null Datenspeicherung zugesagt.",
+      "why_it_matters": "Für Betriebe, die Wert auf europäische Anbieter legen, ist das ein Hinweis, dass Mistral auch im Alltag der Endnutzer ankommt. Zunächst läuft es in Frankreich und Nordamerika, Deutschland und Großbritannien sollen im Laufe des Jahres folgen. Für den Firmeneinsatz gibt der Beitrag keine Preise oder Vertragsbedingungen an.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-16-2.svg",
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-x-mozilla/"
+      },
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-x-mozilla/"
+        }
+      ],
+      "tags": [
+        "Mistral",
+        "Mozilla",
+        "Firefox",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Gemini in Workspace greift auf QuickBooks, HubSpot, Salesforce und weitere Werkzeuge zu",
+      "summary": "Google hat Gemini in Workspace über MCP-Anbindungen, eine Art Standardschnittstelle für KI-Werkzeuge, mit Asana, Atlassian Rovo, HubSpot, Mailchimp, QuickBooks, Monday und Salesforce verbunden. Nutzer können Informationen aus diesen Programmen abrufen, ohne die aktuelle App zu verlassen, etwa in Sheets, Gmail oder Drive.",
+      "why_it_matters": "Wer Kundendaten in HubSpot oder Buchungen in QuickBooks führt, kann sie künftig in einer Gemini-Anfrage nutzen. Die Funktion ist standardmäßig an, Administratoren können einzelne Anbindungen aber freigeben oder sperren. Prüfen Sie in der Admin-Konsole, welche Verbindungen Sie zulassen wollen, bevor Geschäftsdaten über Gemini laufen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-15",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-16-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "QuickBooks",
+        "HubSpot",
+        "Salesforce"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bitkom",
+      "url": "https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI"
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-x-mozilla/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html"
+    }
+  ]
+}

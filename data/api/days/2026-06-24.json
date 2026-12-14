@@ -43,7 +43,8 @@
   "hero": {
     "topic": "Team-Agenten, Dokumentenintelligenz, Forschungsassistenz und Guardrails",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 24.06.2026"
+    "image_alt": "Titelbild der KI-News vom 24.06.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-24.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-24.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-24.html",
@@ -70,7 +71,10 @@
         "Team Workflows",
         "Automation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-24-1.svg"
     },
     {
       "title": "Mistral stellt OCR 4 für Enterprise-Dokumentenintelligenz vor",
@@ -94,7 +98,10 @@
         "Multilingual",
         "Self-hosting"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-24-2.svg"
     },
     {
       "title": "OpenAI zeigt GPT-5 Pro als Werkzeug für ein ungelöstes Immunologie-Problem",
@@ -117,7 +124,10 @@
         "Life Sciences",
         "Immunology"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-24-3.svg"
     },
     {
       "title": "Qwen veröffentlicht Qwen3Guard für Echtzeit-Sicherheitsklassifikation",
@@ -140,7 +150,10 @@
         "Open Models",
         "Moderation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-24-4.svg"
     },
     {
       "title": "OpenAI unterstützt gemeinsame Standards für fortgeschrittene AI-Systeme",
@@ -163,7 +176,10 @@
         "Governance",
         "Evaluation"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-24-5.svg"
     },
     {
       "title": "Hugging Face zeigt Moon Bot als Slack-nativen Coding-Agenten",
@@ -187,7 +203,10 @@
         "Developer Workflow",
         "Team Workflows"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-24-6.svg"
     }
   ],
   "item_count": 6,
@@ -223,5 +242,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-24.md",
     "html_url": "pages/2026-06-24.html"
-  }
+  },
+  "mood": "calm",
+  "issue": 14
 }

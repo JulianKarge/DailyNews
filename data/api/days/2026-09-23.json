@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-23",
+  "date": "2026-09-23",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 23.09.2026",
+  "title": "Daily AI News, Mittwoch, 23.09.2026",
+  "issue": 105,
+  "dek": "Google Meet schaltet am 29. September neue Einstellungen für Notizen mit Gemini frei, der Mail-Import aus jedem IMAP-Konto wird einfacher, und Admin-Rollen lassen sich zeitlich begrenzen.",
+  "summary": "Heute stehen Einstellungen im Vordergrund, die in der Admin-Konsole liegen und ein paar Minuten Aufmerksamkeit verdienen. Besonders das Datum 29. September sollten Sie sich merken.",
+  "mood": "alert",
+  "ball_take": "Am 29. September ändert sich bei Meet, was Gemini mitschreibt. Schauen Sie vorher in die Einstellungen.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Meet",
+    "Gemini",
+    "Datenschutz",
+    "Admin",
+    "Workspace",
+    "IMAP",
+    "Migration",
+    "Admin-Konsole",
+    "Zugriffsrechte"
+  ],
+  "hero": {
+    "topic": "Google Meet schaltet am 29. September neue Einstellungen für Notizen mit Gemini frei, der Mail-Import aus jedem IMAP-Konto wird einfacher, und Admin-Rollen lassen sich zeitlich begrenzen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-23.svg",
+    "image_alt": "Titelbild der KI-News vom 23.09.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-23.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-23.html",
+  "items": [
+    {
+      "title": "Meet: Neue Einstellungen für Notizen mit Gemini gelten ab 29. September",
+      "summary": "Google führt für die Funktion Notizen für mich in Google Meet eine dritte Option ein: automatische Notizen nur in Meetings mit mindestens drei Personen. Administratoren können sie als Standard setzen, Nutzer eigene Einstellungen vornehmen. Bei Business Standard und Plus ist die Option laut Google zu Beginn an, bei Enterprise Standard und Plus, Frontline Plus und Google AI Pro for Education aus.",
+      "why_it_matters": "Wenn Gemini mitschreibt, werden Gespräche zu Text. Bei Kundenterminen oder Personalgesprächen sollte das bewusst entschieden werden. Prüfen Sie vor dem 29. September die Voreinstellung in der Admin-Konsole, besonders in Business-Tarifen, und sagen Sie Ihrem Team, welche Einstellung es für eigene Termine wählen soll.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-09-22",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-23-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/new-google-meet-take-notes-for-me-settings-for-admins-and-end-users-take-effect-September-29th.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/new-google-meet-take-notes-for-me-settings-for-admins-and-end-users-take-effect-September-29th.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Meet",
+        "Gemini",
+        "Datenschutz",
+        "Admin"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Workspace importiert E-Mails aus jedem IMAP-Konto",
+      "summary": "Google hat einen vereinfachten Import früherer E-Mails aus IMAP-Postfächern allgemein verfügbar gemacht. Administratoren verbinden den IMAP-Server und tragen Adresse und Kennwort ein. Genannt werden Anbieter wie Hostinger, Zoho, Yahoo und iCloud. Der Import läuft im Hintergrund, aber pro Nutzer einzeln.",
+      "why_it_matters": "Kleine Firmen, die von einem einfachen Mail-Hosting zu Workspace wechseln, bekommen ihre alten Nachrichten ohne Zusatzwerkzeug mit. Voraussetzung sind die bestätigte Domain und die Mail-Aktivierung. Planen Sie bei mehreren Postfächern etwas Zeit ein, denn pro Konto läuft ein eigener Import.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-23-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-emails-from-any-IMAP-server-to-Google-Workspace.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-emails-from-any-IMAP-server-to-Google-Workspace.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace",
+        "IMAP",
+        "Migration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Admin-Rollen in Google Workspace lassen sich zeitlich befristen",
+      "summary": "Super-Administratoren können in der Admin-Konsole Nutzern, Gruppen oder Dienstkonten eine Administrator-Rolle für einen festen Zeitraum geben, etwa 30 Tage oder bis zu einem Datum. Danach wird der Zugriff automatisch entzogen. Der Hauptadministrator ist ausgenommen und behält dauerhafte Rechte.",
+      "why_it_matters": "Wer eine externe IT-Betreuung oder eine Urlaubsvertretung kurz Rechte gibt, muss sie später nicht mehr von Hand entziehen. Das senkt das Risiko vergessener Zugänge. Prüfen Sie bei dieser Gelegenheit, welche Konten heute dauerhaft Admin-Rechte haben, und stellen Sie die auf Zeit um, wo es passt.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-09-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-23-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/assign-temporary-administrator-roles-in-the-Google-Admin-console.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/assign-temporary-administrator-roles-in-the-Google-Admin-console.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace",
+        "Admin-Konsole",
+        "Zugriffsrechte"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/new-google-meet-take-notes-for-me-settings-for-admins-and-end-users-take-effect-September-29th.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-emails-from-any-IMAP-server-to-Google-Workspace.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/assign-temporary-administrator-roles-in-the-Google-Admin-console.html"
+    }
+  ]
+}

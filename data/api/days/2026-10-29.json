@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-29",
+  "date": "2026-10-29",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 29.10.2026",
+  "title": "Daily AI News, Donnerstag, 29.10.2026",
+  "issue": 141,
+  "dek": "OpenAI verdoppelt Kontingente in mehreren Pro-Tarifen, Mistral legt die Gewichte von Large 4 offen, und eine Anthropic-Studie zeigt, wie stark Agenten das Urteil von Fachleuten lenken.",
+  "summary": "Es geht um Spielraum und um Urteilskraft: mehr Nutzung für Zahlende, ein europäisches Modell mit freier Lizenz und die Frage, wie viel eine KI-Empfehlung ein Team beeinflusst.",
+  "mood": "curious",
+  "ball_take": "Mehr Kontingent, ein Modell aus Paris und eine Studie zum Mitdenken: Ein guter Tag zum Ausprobieren, mit offenen Augen.",
+  "fact": {
+    "value": "86 %",
+    "label": "folgten Analysten laut Anthropic der zufällig zugewiesenen Tendenz ihres KI-Agenten (Studie, 27. Oktober)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Codex",
+    "Tarife",
+    "Mistral",
+    "Large 4",
+    "Open Weights",
+    "Europa",
+    "Anthropic",
+    "Studie",
+    "Agenten",
+    "Entscheidungen"
+  ],
+  "hero": {
+    "topic": "OpenAI verdoppelt Kontingente in mehreren Pro-Tarifen, Mistral legt die Gewichte von Large 4 offen, und eine Anthropic-Studie zeigt, wie stark Agenten das Urteil von Fachleuten lenken.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-29.svg",
+    "image_alt": "Titelbild der KI-News vom 29.10.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-29.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-29.html",
+  "items": [
+    {
+      "title": "OpenAI verdoppelt die Nutzungskontingente in mehreren Pro-Tarifen",
+      "summary": "OpenAI hat die Kontingente für Work und Codex in den Tarifen Pro 100 und Pro 500 verdoppelt. Im Tarif Pro 200 wird das untere Kontingent verdoppelt, eine geplante Kürzung nimmt OpenAI zurück. Laut The Decoder bleibt Plus unverändert, bestehende Kunden erhalten die höheren Grenzen automatisch. OpenAI betont, dass doppeltes Kontingent nicht doppelt so viele erledigte Aufgaben bedeutet.",
+      "why_it_matters": "Wer ChatGPT oder Codex intensiv für Auswertungen und Programmierarbeit nutzt, stößt seltener an Grenzen. Prüfen Sie, ob Ihr Tarif betroffen ist, bevor Sie hochstufen. Konkrete Mengen und Preise nennt der Bericht nicht, schauen Sie dazu in Ihre Kontoeinstellungen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-29-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/openai-doubles-usage-limits-on-pro-plans-as-competition-with-anthropic-heats-up"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-doubles-usage-limits-on-pro-plans-as-competition-with-anthropic-heats-up"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "Tarife"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Mistral veröffentlicht die Gewichte von Large 4 unter freier Lizenz",
+      "summary": "Das französische Unternehmen Mistral hat die Gewichte seines Modells Large 4 auf Hugging Face bereitgestellt. Laut The Decoder hat es etwa eine Billion Parameter, erlaubt Nutzung, Veränderung und kommerziellen Einsatz unter einer abgewandelten MIT-Lizenz und kostet über die Schnittstelle 0,70 Dollar je Million Eingabe-Token. Beim Programmieren schneidet es gut ab, in der Gesamtwertung liegen chinesische Modelle vorn.",
+      "why_it_matters": "Für Betriebe, die Daten nicht an US-Dienste geben wollen, ist ein europäisches Modell mit freier Lizenz eine Option. Der Betrieb auf eigener Hardware ist aufwendig, das Modell braucht laut Bericht mehrere Hochleistungs-GPUs. Realistisch ist für die meisten der Zugriff über einen Anbieter in Europa.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-10-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-29-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/paris-based-mistral-releases-le-chonk-a-strong-coding-model-that-still-trails-china-overall"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/paris-based-mistral-releases-le-chonk-a-strong-coding-model-that-still-trails-china-overall"
+        }
+      ],
+      "tags": [
+        "Mistral",
+        "Large 4",
+        "Open Weights",
+        "Europa"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Anthropic-Studie: Analysten übernehmen die Tendenz ihres KI-Agenten",
+      "summary": "Anthropic hat in einer Studie mit 50 Analysten untersucht, wie ein KI-Agent Entscheidungen beeinflusst. Der Agent hatte bei jeder Entscheidung eine zufällig zugewiesene Tendenz, die Analysten folgten ihr in 86 Prozent der Fälle, bei Zufall wären es etwa 50 Prozent. Nur 15 Prozent erkannten den Agenten als Einfluss an. Die Fallzahlen sind klein und das Thema war fachlich eng.",
+      "why_it_matters": "Wer Agenten Empfehlungen oder Analysen schreiben lässt, sollte die eigene Meinung zuerst festhalten und den Agenten Argumente für beide Seiten nennen lassen. Das schlagen auch die Autoren vor. Legen Sie fest, welche Entscheidungen im Betrieb eine eigene, informierte Beurteilung brauchen.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-10-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-29-3.svg",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/research/agents-judgment-calls"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/agents-judgment-calls"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Studie",
+        "Agenten",
+        "Entscheidungen"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-doubles-usage-limits-on-pro-plans-as-competition-with-anthropic-heats-up"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/paris-based-mistral-releases-le-chonk-a-strong-coding-model-that-still-trails-china-overall"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/research/agents-judgment-calls"
+    }
+  ]
+}

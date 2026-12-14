@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-05",
+  "date": "2026-09-05",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 05.09.2026",
+  "title": "Daily AI News, Samstag, 05.09.2026",
+  "issue": 87,
+  "dek": "Gemini merkt sich Ihre Vorgaben in Drive, Chat, Gmail, Sheets und Slides, Workspace Studio automatisiert mehr Handgriffe, und Google Vids macht aus Dokumenten Videozusammenfassungen.",
+  "summary": "Google baut Gemini in Workspace diese Woche vor allem im Kleinen aus: persönliche Vorgaben, neue Automatisierungsschritte und Videos aus Berichten. Alles lässt sich ohne Programmierkenntnisse nutzen.",
+  "mood": "curious",
+  "ball_take": "Einmal sagen, wie Sie es mögen, und Gemini merkt es sich. Das klingt nach einer Gewohnheit, die sich lohnt.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Gemini",
+    "Workspace",
+    "Personalisierung",
+    "Workspace Studio",
+    "Automatisierung",
+    "Drive",
+    "Gmail",
+    "Vids",
+    "Video",
+    "Schulung"
+  ],
+  "hero": {
+    "topic": "Gemini merkt sich Ihre Vorgaben in Drive, Chat, Gmail, Sheets und Slides, Workspace Studio automatisiert mehr Handgriffe, und Google Vids macht aus Dokumenten Videozusammenfassungen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-05.svg",
+    "image_alt": "Titelbild der KI-News vom 05.09.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-05.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-05.html",
+  "items": [
+    {
+      "title": "Gemini in Workspace merkt sich Ihre Vorgaben in weiteren Apps",
+      "summary": "Google hat die dauerhaften eigenen Anweisungen für Gemini, die es bisher nur in Google Docs gab, auf weitere Bereiche ausgedehnt: Ask Gemini in Drive und in Chat sowie die Gemini-Seitenleiste in Slides, Sheets und Gmail. Gespeicherte Anweisungen prägen Stil, Ton und Format der Antworten. Verwalten lassen sie sich in den Einstellungen zur Personalisierung.",
+      "why_it_matters": "Wer Gemini täglich nutzt, spart sich, in jeder Unterhaltung wieder zu schreiben, dass Antworten kurz, in Sie-Form und ohne Aufzählungen sein sollen. Für ein Team lohnt es sich, ein paar bewährte Anweisungen abzustimmen. Administratoren haben keinen Schalter dafür, jede Person stellt es selbst ein.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-02",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-05-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/custom-instructions-for-gemini-in-Workspace-now-available-in-more-apps.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/custom-instructions-for-gemini-in-Workspace-now-available-in-more-apps.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Workspace",
+        "Personalisierung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Workspace Studio bekommt Schritte für Drive-, Gmail- und Chat-Aktionen",
+      "summary": "Google hat vier neue Schritte für Abläufe in Workspace Studio vorgestellt: Dateien oder Ordner in Drive kopieren, verschieben, in Gmail auf eine Mail antworten und in einem Chat-Bereich antworten. Administratoren können einzelne Schritte abschalten und verlangen, dass Nutzer bestätigen, wenn Daten nach außen gehen könnten.",
+      "why_it_matters": "Damit lassen sich kleine Routinen ohne Programmierung bauen, etwa Anhänge nach Eingang in den passenden Kundenordner legen. Die Schritte sind standardmäßig an, wenn Gemini-Schritte erlaubt sind. Prüfen Sie in der Admin-Konsole, was für Ihre Firma gelten soll, bevor Mitarbeitende automatisch Mails beantworten lassen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-02",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-05-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/automate-drive-gmail-and-google-chat-actions-with-new-steps-in-Workspace-Studio.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/automate-drive-gmail-and-google-chat-actions-with-new-steps-in-Workspace-Studio.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace Studio",
+        "Automatisierung",
+        "Drive",
+        "Gmail"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Vids erzeugt aus Docs, PDFs und Word-Dateien Videozusammenfassungen",
+      "summary": "Google Vids kann Google Docs, PDFs und Word-Dateien in kurze Videos verwandeln. Die KI schreibt dazu Skript und Sprechertext und ergänzt Bilder. Gedacht ist das für Schulungsunterlagen, Besprechungsnotizen und lange Berichte. Es gibt keine Einstellung für Administratoren.",
+      "why_it_matters": "Für Einarbeitung, Sicherheitsunterweisungen oder Quartalsberichte kann ein erster Videoentwurf in Minuten entstehen, statt dass jemand eine Präsentation baut. Die Texte sollten Sie trotzdem gegenlesen, weil die KI das Skript selbst formuliert. Verfügbar ist die Funktion in den Business-, Enterprise- und weiteren Tarifen mit Vids.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-02",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-05-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/turn-google-docs-pdfs-and-word-files-into-video-summaries-in-Google-Vids.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/turn-google-docs-pdfs-and-word-files-into-video-summaries-in-Google-Vids.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Vids",
+        "Video",
+        "Schulung"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/custom-instructions-for-gemini-in-Workspace-now-available-in-more-apps.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/automate-drive-gmail-and-google-chat-actions-with-new-steps-in-Workspace-Studio.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/turn-google-docs-pdfs-and-word-files-into-video-summaries-in-Google-Vids.html"
+    }
+  ]
+}

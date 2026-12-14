@@ -46,7 +46,8 @@
   "hero": {
     "topic": "AI wird greifbarer: Cyber-Abwehr, persistente Agenten, echter Automatisierungsnutzen, multimodale Suche und strengere Coding-Agenten-Tests",
     "accent": "#0ea5e9",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 04.09.2026"
+    "image_alt": "Titelbild der KI-News vom 04.09.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-04.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-04.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-04.html",
@@ -77,7 +78,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-04-1.svg"
     },
     {
       "title": "xAI verkauft Grok Bot jetzt als Kollegen, der dauerhaft mitläuft",
@@ -101,7 +105,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-04-2.svg"
     },
     {
       "title": "Cohere zählt 696.000 AI-Tools und findet erstaunlich wenig echte Automatisierung",
@@ -126,7 +133,10 @@
       "source": {
         "name": "Cohere Blog",
         "url": "https://cohere.com/blog/automations-early-footprint"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-04-3.svg"
     },
     {
       "title": "Hugging Face zeigt, warum RAG nicht nur Text verstehen darf",
@@ -151,7 +161,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/Hcompany/neomme"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-04-4.svg"
     },
     {
       "title": "Ein Coding-Agent kann Tests bestehen und trotzdem im Review scheitern",
@@ -176,7 +189,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2609.04167v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-04-5.svg"
     }
   ],
   "sources": [
@@ -204,5 +220,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2609.04167v1"
     }
-  ]
+  ],
+  "mood": "skeptical",
+  "issue": 86
 }

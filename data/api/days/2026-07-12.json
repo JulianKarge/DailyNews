@@ -33,7 +33,8 @@
   "hero": {
     "topic": "OpenAI-Infrastruktur, Sora-Creator-Features, Claude Cowork und Meta Muse",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 12.07.2026"
+    "image_alt": "Titelbild der KI-News vom 12.07.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-12.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-12.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-12.html",
@@ -64,7 +65,10 @@
       "source": {
         "name": "THE DECODER / S&P Global",
         "url": "https://the-decoder.com/sp-global-sees-openai-as-a-key-credit-risk-for-oracle-and-cuts-its-credit-rating/"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-12-1.svg"
     },
     {
       "title": "Sora bekommt Cameos und Video-Stitching – Creator-Workflows werden serienfähiger",
@@ -88,7 +92,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/openai-adds-character-cameos-and-video-stitching-to-its-sora-generator/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-12-2.svg"
     },
     {
       "title": "Claude Cowork zeigt, wo AI im Büro wirklich landet: in der Arbeit rund um die Arbeit",
@@ -112,7 +119,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/claude-coworks-biggest-use-case-is-the-mundane-office-work-nobody-wants-to-own-anthropic-says/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-12-3.svg"
     },
     {
       "title": "Meta erklärt Muse Image und Muse Video als Bausteine für präzisere Medien-KI",
@@ -136,7 +146,10 @@
       "source": {
         "name": "Meta AI Blog",
         "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-12-4.svg"
     }
   ],
   "item_count": 4,
@@ -164,5 +177,7 @@
       "name": "Meta AI Blog",
       "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
     }
-  ]
+  ],
+  "mood": "calm",
+  "issue": 32
 }

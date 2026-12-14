@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-02",
+  "date": "2026-08-02",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 02.08.2026",
+  "title": "Daily AI News, Sonntag, 02.08.2026",
+  "issue": 53,
+  "dek": "Ein Münchner Urteil gegen den KI-Musikgenerator Suno, die Bundesnetzagentur als neue KI-Aufsicht und eine Warnung vor falschen IT-Fachkräften aus Nordkorea.",
+  "summary": "Heute geht es um Verantwortung: Gerichte und Behörden sagen klarer, wer für KI-Ergebnisse geradesteht und wer beim Einkauf von Leistungen genau hinschauen muss.",
+  "mood": "alert",
+  "ball_take": "Heute zählt Hinschauen: bei KI-Musik, bei Aufsichtsbehörden und bei Bewerbern, die sich nur per Text melden.",
+  "fact": {
+    "value": "6 Songs",
+    "label": "Um sechs bekannte Lieder ging es im Münchner Urteil gegen Suno, laut Pressemitteilung des Landgerichts München I."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Urheberrecht",
+    "Suno",
+    "GEMA",
+    "Gericht",
+    "Bundesnetzagentur",
+    "KI-Verordnung",
+    "Aufsicht",
+    "KI-MIG",
+    "Nordkorea",
+    "Betrug",
+    "Freelancer",
+    "Auswärtiges Amt"
+  ],
+  "hero": {
+    "topic": "Ein Münchner Urteil gegen den KI-Musikgenerator Suno, die Bundesnetzagentur als neue KI-Aufsicht und eine Warnung vor falschen IT-Fachkräften aus Nordkorea.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-02.svg",
+    "image_alt": "Titelbild der KI-News vom 02.08.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-02.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-02.html",
+  "items": [
+    {
+      "title": "Landgericht München verurteilt KI-Musikgenerator Suno",
+      "summary": "Das Landgericht München I hat der Verwertungsgesellschaft GEMA im Streit mit dem KI-Musikdienst Suno weitgehend recht gegeben. Das Gericht sah sechs bekannte Lieder in den Modellen gespeichert und wertete die erzeugten Songs als Urheberrechtsverletzung. Verantwortlich ist laut Urteil der Anbieter, nicht die Nutzer. Das Urteil ist noch nicht rechtskräftig.",
+      "why_it_matters": "Wer KI-Musik für Werbevideos, Podcasts oder Social Media nutzt, sollte die Lizenzbedingungen des Dienstes genau lesen. Das Urteil nimmt zwar den Anbieter in die Pflicht, ein Restrisiko bei veröffentlichten Stücken bleibt aber. Im Zweifel greifen Sie auf lizenzfreie Musik mit klarem Nachweis zurück und heben die Belege für Ihre Quelle auf.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-07-31",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-02-1.svg",
+      "source": {
+        "name": "Landgericht München I, Pressemitteilung",
+        "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/muenchen-1/presse/2026/16.php"
+      },
+      "sources": [
+        {
+          "name": "Landgericht München I, Pressemitteilung",
+          "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/muenchen-1/presse/2026/16.php"
+        }
+      ],
+      "tags": [
+        "Urheberrecht",
+        "Suno",
+        "GEMA",
+        "Gericht"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Bundesnetzagentur wird zentrale Aufsicht für die KI-Verordnung",
+      "summary": "Die Bundesnetzagentur übernimmt in Deutschland die Rolle der Marktüberwachungsbehörde, der Anlaufstelle und der Beschwerdestelle für die europäische KI-Verordnung. Grundlage ist das neue Gesetz zur Marktüberwachung und Innovationsförderung von KI. Die Behörde richtet einen KI Service Desk ein, der bei der Einordnung von KI-Systemen und bei Fragen zu Pflichten helfen soll.",
+      "why_it_matters": "Jetzt ist klar, an wen Sie sich bei Fragen zur KI-Verordnung wenden können und wer kontrolliert. Besonders im Blick stehen Personalverwaltung, kritische Infrastruktur und Bildung sowie die Transparenzpflichten. Nutzen Sie den Service Desk, um Ihre eingesetzten KI-Werkzeuge einzuordnen, bevor Fragen von außen kommen.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-07-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-02-2.svg",
+      "source": {
+        "name": "Bundesnetzagentur, Pressemitteilung",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260729_KI_VO.html"
+      },
+      "sources": [
+        {
+          "name": "Bundesnetzagentur, Pressemitteilung",
+          "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260729_KI_VO.html"
+        }
+      ],
+      "tags": [
+        "Bundesnetzagentur",
+        "KI-Verordnung",
+        "Aufsicht",
+        "KI-MIG"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Elf Staaten warnen vor falschen IT-Fachkräften aus Nordkorea",
+      "summary": "Das Auswärtige Amt hat gemeinsam mit zehn weiteren Staaten eine Warnung veröffentlicht. Nordkoreanische IT-Fachkräfte bewerben sich mit falscher Identität über Freelancer- und Jobplattformen auf Fernarbeit und setzen dabei zunehmend KI ein, um ihre Herkunft zu verbergen. Neben Einnahmen für das Regime drohen Datenabfluss und Spionage. Auch Zahlungen an solche Personen können gegen Recht verstoßen.",
+      "why_it_matters": "Wer externe Entwickler oder Texter über Online-Plattformen einkauft, sollte die Identität prüfen und ein Gespräch per Video verlangen. Warnzeichen sind abweichende Kontoinhaber, Zahlungswünsche in Kryptowährung und Bewerber, die Videokontakt meiden. Geben Sie neuen externen Kräften zunächst nur eng begrenzten Zugriff auf Ihre Systeme.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-07-31",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-02-3.svg",
+      "source": {
+        "name": "Auswärtiges Amt, Pressemitteilung",
+        "url": "https://www.auswaertiges-amt.de/de/newsroom/2780756-2780756"
+      },
+      "sources": [
+        {
+          "name": "Auswärtiges Amt, Pressemitteilung",
+          "url": "https://www.auswaertiges-amt.de/de/newsroom/2780756-2780756"
+        }
+      ],
+      "tags": [
+        "Nordkorea",
+        "Betrug",
+        "Freelancer",
+        "Auswärtiges Amt"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Landgericht München I, Pressemitteilung",
+      "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/muenchen-1/presse/2026/16.php"
+    },
+    {
+      "name": "Bundesnetzagentur, Pressemitteilung",
+      "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260729_KI_VO.html"
+    },
+    {
+      "name": "Auswärtiges Amt, Pressemitteilung",
+      "url": "https://www.auswaertiges-amt.de/de/newsroom/2780756-2780756"
+    }
+  ]
+}

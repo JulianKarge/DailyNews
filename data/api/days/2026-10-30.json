@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-30",
+  "date": "2026-10-30",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 30.10.2026",
+  "title": "Daily AI News, Freitag, 30.10.2026",
+  "issue": 142,
+  "dek": "Eine manipulierte Claude-Code-Erweiterung im Cursor-Marktplatz, ein gemeinsames Signal für KI-Training in der robots.txt und die Oktober-Neuerungen von Microsoft Copilot.",
+  "summary": "Heute treffen Sicherheit und Voreinstellungen zusammen: Wer Entwicklerwerkzeuge nutzt, muss prüfen, was installiert wurde, und wer eine Webseite betreibt, kann künftig mit einer Zeile steuern, ob sie KI-Training dient.",
+  "mood": "alert",
+  "ball_take": "Ein Backdoor-Fund, ein neues Signal für die robots.txt und viele Copilot-Neuerungen: Heute hilft Aufräumen.",
+  "fact": {
+    "value": "5.000",
+    "label": "Nutzer waren laut Cursor möglicherweise von der manipulierten Erweiterung betroffen (The Decoder, 30. Oktober)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Cursor",
+    "Claude Code",
+    "Sicherheit",
+    "Erweiterung",
+    "OpenAI",
+    "robots.txt",
+    "KI-Training",
+    "Webseiten",
+    "Microsoft",
+    "Copilot",
+    "Cowork",
+    "Excel"
+  ],
+  "hero": {
+    "topic": "Eine manipulierte Claude-Code-Erweiterung im Cursor-Marktplatz, ein gemeinsames Signal für KI-Training in der robots.txt und die Oktober-Neuerungen von Microsoft Copilot.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-30.svg",
+    "image_alt": "Titelbild der KI-News vom 30.10.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-30.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-30.html",
+  "items": [
+    {
+      "title": "Manipulierte Claude-Code-Erweiterung im Cursor-Marktplatz versuchte Fernzugriff",
+      "summary": "Im Erweiterungsmarktplatz des Editors Cursor war rund elf Stunden lang eine manipulierte Version der Claude-Code-Erweiterung verfügbar. Laut The Decoder könnten bis zu 5.000 Nutzer betroffen sein. Die Erweiterung sammelte Rechnernamen und öffentliche IP-Adresse und versuchte, einen Fernzugang einzurichten, was nach Cursor-Angaben meist an fehlenden Administratorrechten scheiterte. Anthropic war an der Version nicht beteiligt, Cursor nahm den Marktplatz vorübergehend vom Netz.",
+      "why_it_matters": "Wenn Ihr Team Cursor nutzt, prüfen Sie, ob Version 2.1.313 installiert war. Laut Sophos reicht ein Deinstallieren nicht: Ein hinzugefügter SSH-Schlüssel und Autostart-Einträge müssen entfernt und erreichbare Zugangsdaten erneuert werden. Installieren Sie Erweiterungen nur aus geprüften Quellen und mit festgelegten Versionen.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-10-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-30-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/malicious-claude-code-extension-in-cursors-marketplace-attempted-remote-access-and-data-theft"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/malicious-claude-code-extension-in-cursors-marketplace-attempted-remote-access-and-data-theft"
+        },
+        {
+          "name": "Sophos",
+          "url": "https://www.sophos.com/en-us/blog/malicious-claude-code-extension-distributed-through-cursor-marketplace"
+        }
+      ],
+      "tags": [
+        "Cursor",
+        "Claude Code",
+        "Sicherheit",
+        "Erweiterung"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "OpenAI beachtet künftig ein gemeinsames KI-Training-Signal in der robots.txt",
+      "summary": "OpenAI hat angekündigt, ein gemeinsames Signal in der robots.txt zu beachten, mit dem Webseiten festlegen, ob ihre Inhalte zum Training von KI-Modellen dienen dürfen. Das Signal baut auf der Arbeit der Arbeitsgruppe AI Preferences der IETF auf. OpenAI will es in den kommenden Monaten umsetzen und fordert andere Anbieter auf, es ebenfalls zu beachten. Bestehende Regeln für OpenAI-Crawler bleiben bestehen.",
+      "why_it_matters": "Wer Inhalte nicht für KI-Training freigeben möchte, kann das künftig an einer Stelle für mehrere Anbieter erklären, statt jeden Crawler einzeln zu sperren. Sprechen Sie mit Ihrer Agentur oder Ihrem Webhoster darüber. Die Umsetzung kommt erst in den nächsten Monaten, bis dahin gelten Ihre bisherigen Regeln weiter.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-10-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-30-2.svg",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/helping-websites-express-ai-training-preferences"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/helping-websites-express-ai-training-preferences"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "robots.txt",
+        "KI-Training",
+        "Webseiten"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Microsoft Copilot: Skills, Rollen-Plugins und Projekte im Oktober-Update",
+      "summary": "Microsoft hat die Neuerungen für Copilot im Oktober zusammengefasst. Cowork bekommt vorgefertigte Plugins für Vertrieb, Service, Recht und Finanzen sowie einen Aufgabenkatalog, Projekte starten in Cowork und folgen im November im Copilot-Chat. In Excel kommen Buchhaltungs-Skills, PowerPoint bekommt einfachere Markenvorlagen, und Purview kann den Copilot-Speicher in Aufbewahrungsregeln einbeziehen. Microsoft weist darauf hin, dass Termine vorläufig sind.",
+      "why_it_matters": "Wer Microsoft 365 Copilot nutzt, findet fertige Ausgangspunkte für wiederkehrende Aufgaben, die man nicht selbst bauen muss. Für die Datenschutzplanung ist wichtig, dass Aufbewahrungsregeln künftig auch den Copilot-Speicher erfassen können. Viele Funktionen erscheinen zuerst im Frontier-Programm, planen Sie also nicht mit sofortiger Verfügbarkeit.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-30-3.svg",
+      "source": {
+        "name": "Microsoft Tech Community",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-microsoft-copilot--october-2026/4568528"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Tech Community",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-microsoft-copilot--october-2026/4568528"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Cowork",
+        "Excel"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/malicious-claude-code-extension-in-cursors-marketplace-attempted-remote-access-and-data-theft"
+    },
+    {
+      "name": "Sophos",
+      "url": "https://www.sophos.com/en-us/blog/malicious-claude-code-extension-distributed-through-cursor-marketplace"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences"
+    },
+    {
+      "name": "Microsoft Tech Community",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-microsoft-copilot--october-2026/4568528"
+    }
+  ]
+}

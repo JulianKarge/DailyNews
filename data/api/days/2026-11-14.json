@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-14",
+  "date": "2026-11-14",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 14.11.2026",
+  "title": "Daily AI News, Samstag, 14.11.2026",
+  "issue": 157,
+  "dek": "ElevenLabs verbessert die Spracherkennung deutlich auch auf Deutsch, und ChatGPT Wallet lässt Agenten in den USA mit Freigabe einkaufen.",
+  "summary": "Ein ruhiger Samstag mit zwei Werkzeugen rund um Sprache und Zahlung: Spracherkennung wird genauer, und KI-Agenten lernen, in Online-Shops zu bezahlen. Beides zeigt, wohin sich Kundenkontakt und Verkauf bewegen.",
+  "mood": "calm",
+  "ball_take": "Ein ruhiger Tag: Ich höre besser zu, und Agenten dürfen mit Fingerabdruck einkaufen. Das Tempo bleibt trotzdem hoch.",
+  "fact": {
+    "value": "42 %",
+    "label": "weniger Wortfehler bei Deutsch als Scribe v2, laut ElevenLabs im FLEURS-Test."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "ElevenLabs",
+    "Spracherkennung",
+    "Deutsch",
+    "Datenschutz",
+    "OpenAI",
+    "ChatGPT",
+    "Wallet",
+    "Online-Handel"
+  ],
+  "hero": {
+    "topic": "ElevenLabs verbessert die Spracherkennung deutlich auch auf Deutsch, und ChatGPT Wallet lässt Agenten in den USA mit Freigabe einkaufen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-14.svg",
+    "image_alt": "Titelbild der KI-News vom 14.11.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-14.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-14.html",
+  "items": [
+    {
+      "title": "ElevenLabs Scribe v3: genauere Spracherkennung, auf Deutsch deutlich besser",
+      "summary": "ElevenLabs hat Scribe v3 für Aufnahmen und Scribe v3 Live für Gespräche in Echtzeit vorgestellt. Laut dem Unternehmen macht Scribe v3 über 102 Sprachen hinweg 27 Prozent weniger Wortfehler als der Vorgänger, bei Deutsch 42 Prozent weniger. Die Live-Version erkennt erstmals in Echtzeit, wer spricht, und wartet besser ab, bis jemand ausgesprochen hat.",
+      "why_it_matters": "Wer Telefonate, Besprechungen oder Sprachnachrichten automatisch mitschreiben lassen will, bekommt genauere Texte, etwa für Protokolle oder Telefonassistenten. Die Modelle laufen standardmäßig in den USA. Für Daten in der EU gibt es isolierte EU-Umgebungen für Unternehmenskunden und einen Modus ohne Datenspeicherung, den Sie bei personenbezogenen Gesprächen nutzen sollten.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-10",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-14-1.svg",
+      "source": {
+        "name": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/scribe-v3"
+      },
+      "sources": [
+        {
+          "name": "ElevenLabs",
+          "url": "https://elevenlabs.io/blog/scribe-v3"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/elevenlabs-senkt-mit-scribe-v3-und-v3-live-die-fehlerrate-bei-der-spracherkennung/"
+        }
+      ],
+      "tags": [
+        "ElevenLabs",
+        "Spracherkennung",
+        "Deutsch",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "ChatGPT Wallet: KI-Agenten bezahlen in den USA mit biometrischer Freigabe",
+      "summary": "OpenAI hat ChatGPT Wallet vorgestellt. Der Agent kann damit Einkäufe im Namen des Nutzers erledigen, jede Zahlung wird per Gesichtserkennung oder Fingerabdruck freigegeben. Händler sehen keine echten Kartendaten, sondern ein Zahlungstoken. Zum Start gibt es die Funktion nur für ChatGPT-Pro-Abonnenten in den USA mit einer dort ausgestellten Karte.",
+      "why_it_matters": "Für deutsche Händler ist es noch kein Thema, aber ein Hinweis, was kommt: Agenten besuchen Shops und kaufen selbst ein. OpenAI bittet Händler, ihre Seiten nicht versehentlich für Agenten zu sperren und Zahlungs- und Risikosysteme darauf einzustellen. Wer online verkauft, sollte beobachten, wann solche Funktionen nach Europa kommen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-13",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-14-2.svg",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Wallet",
+        "Online-Handel"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/scribe-v3"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/elevenlabs-senkt-mit-scribe-v3-und-v3-live-die-fehlerrate-bei-der-spracherkennung/"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+    }
+  ]
+}

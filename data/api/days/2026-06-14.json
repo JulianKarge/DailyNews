@@ -26,7 +26,8 @@
   "hero": {
     "topic": "Data Agents, Agent Skills & Computer Vision",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 14.06.2026"
+    "image_alt": "Titelbild der KI-News vom 14.06.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-14.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-14.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-14.html",
@@ -60,7 +61,10 @@
         "Data Agents",
         "Benchmarks"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-14-1.svg"
     },
     {
       "title": "Microsofts SkillOpt zeigt, wie optimierte Markdown-Anleitungen Agenten messbar verbessern können",
@@ -87,7 +91,10 @@
         "Workflow Automation",
         "Research"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-14-2.svg"
     },
     {
       "title": "„Count Anything“ zielt auf universelles Objektzählen in Bildern",
@@ -118,7 +125,10 @@
         "Benchmarks",
         "Automation"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-14-3.svg"
     }
   ],
   "sources": [
@@ -154,5 +164,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-14.md",
     "html_page": "pages/2026-06-14.html"
-  }
+  },
+  "mood": "skeptical",
+  "issue": 4
 }

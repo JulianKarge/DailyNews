@@ -48,7 +48,8 @@
   "hero": {
     "topic": "AI wird operativer: proaktive Assistenten, Robotik, Agenten-SDKs, lokale Entscheidungen, Ergebnisprüfung, Governance und Finanz-Workflows",
     "accent": "#2563eb",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 04.10.2026"
+    "image_alt": "Titelbild der KI-News vom 04.10.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-04.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-04.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-04.html",
@@ -75,7 +76,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/introducing-dots"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-04-1.svg"
     },
     {
       "title": "Google bringt Robotern ein besseres Raumgefühl bei",
@@ -99,7 +103,10 @@
       "source": {
         "name": "Google",
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-04-2.svg"
     },
     {
       "title": "Googles Agent Development Kit kommt in Kotlin an",
@@ -123,7 +130,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/announcing-adk-for-kotlin-10-building-production-ready-ai-agents-in-kotlin-android-and-beyond/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-04-3.svg"
     },
     {
       "title": "llama.cpp bekommt Decision Models, und lokale AI wird ein Stück weniger nur Chat",
@@ -147,7 +157,10 @@
       "source": {
         "name": "Hugging Face / ggml-org",
         "url": "https://huggingface.co/blog/ggml-org/decision-models-in-llamacpp"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-04-4.svg"
     },
     {
       "title": "Microsofts ThinkingBox fragt, ob der Agent wirklich fertig war",
@@ -171,7 +184,10 @@
       "source": {
         "name": "Hugging Face / Microsoft",
         "url": "https://huggingface.co/blog/microsoft/thinkingbox"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-04-5.svg"
     },
     {
       "title": "Barclays skaliert Claude in die Bankarbeit hinein",
@@ -195,7 +211,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/barclays-scales-claude"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-04-6.svg"
     },
     {
       "title": "OpenAI zeigt an Chatham, wo Codex im Finanz-Alltag landen soll",
@@ -220,7 +239,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/chatham-financial"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-04-7.svg"
     }
   ],
   "sources": [
@@ -252,5 +274,7 @@
       "label": "OpenAI",
       "url": "https://openai.com/index/chatham-financial"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 116
 }

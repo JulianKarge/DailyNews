@@ -56,7 +56,8 @@
   "hero": {
     "topic": "AI rückt in echte Arbeitsketten: Modellwahl, Team-Agenten, Sicherheit, Chipdesign, Voice-Benchmarks, Retrieval und Computer-Use-Agenten",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 01.10.2026"
+    "image_alt": "Titelbild der KI-News vom 01.10.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-01.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-01.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-01.html",
@@ -83,7 +84,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/google-gemini-4-argon-closes-the-gap-with-openai-and-anthropic-but-doesnt-take-a-clear-lead/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-01-1.svg"
     },
     {
       "title": "Claude Sonnet 5.5 wird schneller und billiger für Alltagsarbeit",
@@ -111,7 +115,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/claude-sonnet-5-5"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-01-2.svg"
     },
     {
       "title": "xAI verkauft Team Bots als Kollegen, nicht als Chatfenster",
@@ -135,7 +142,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-01-3.svg"
     },
     {
       "title": "OpenAI zeigt, wie Modellwissen abgegriffen werden soll",
@@ -159,7 +169,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-01-4.svg"
     },
     {
       "title": "GPT-Synopsys bringt Frontier-Modelle näher an Chipdesign",
@@ -183,7 +196,10 @@
       "source": {
         "name": "Synopsys",
         "url": "https://news.synopsys.com/2026-09-30-OpenAI-and-Synopsys-Announce-GPT-Synopsys-Frontier-Intelligence-to-Revolutionize-Chip-Design"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-01-5.svg"
     },
     {
       "title": "Hugging Face macht Stimmen vergleichbarer",
@@ -207,7 +223,10 @@
       "source": {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/open-tts-leaderboard"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-01-6.svg"
     },
     {
       "title": "Cohere schiebt Retrieval aus der Bastelzone Richtung Produktbetrieb",
@@ -231,7 +250,10 @@
       "source": {
         "name": "Cohere Blog",
         "url": "https://cohere.com/blog/embed-5"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-01-7.svg"
     },
     {
       "title": "Holo4 will Agenten aus der Ein-Tool-Ecke holen",
@@ -256,7 +278,10 @@
       "source": {
         "name": "Hugging Face / H Company",
         "url": "https://huggingface.co/blog/Hcompany/holo4"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-01-8.svg"
     }
   ],
   "sources": [
@@ -296,5 +321,7 @@
       "label": "Hugging Face / H Company",
       "url": "https://huggingface.co/blog/Hcompany/holo4"
     }
-  ]
+  ],
+  "mood": "skeptical",
+  "issue": 113
 }

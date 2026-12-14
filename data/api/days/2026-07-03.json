@@ -43,7 +43,8 @@
   "hero": {
     "topic": "Open-Weight-Durchbruch in Finanzanalyse, Fable-5-Safeguards, ScarfBench und neue Agenten-/Modell-Signale",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 03.07.2026"
+    "image_alt": "Titelbild der KI-News vom 03.07.2026: der KIFlowstate-Ball, wachsam",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-03.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-03.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-03.html",
@@ -69,7 +70,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/gpt-and-claude-failed-bridgewaters-finance-tests-because-the-right-answers-were-never-public/"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-03-1.svg"
     },
     {
       "title": "Anthropic ergänzt Fable 5 um detailliertere Cyber-Safeguards und Jailbreak-Bewertung",
@@ -97,7 +101,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-03-2.svg"
     },
     {
       "title": "IBM Research und Hugging Face stellen ScarfBench für Enterprise-Java-Agenten vor",
@@ -121,7 +128,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/ibm-research/scarfbench"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-03-3.svg"
     },
     {
       "title": "OpenAI nutzt Core-Dump-Analyse zur Fehlersuche in AI-Infrastruktur",
@@ -144,7 +154,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-03-4.svg"
     },
     {
       "title": "OpenAI beschreibt, wie Agenten längere Arbeitsaufgaben übernehmen",
@@ -167,7 +180,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/how-agents-are-transforming-work"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-03-5.svg"
     },
     {
       "title": "OpenAI previewt GPT-5.6 Sol mit Fokus auf Coding, Science und Cybersecurity",
@@ -191,7 +207,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/previewing-gpt-5-6-sol"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-03-6.svg"
     }
   ],
   "item_count": 6,
@@ -231,5 +250,7 @@
   "legacy": {
     "markdown_url": "news/2026-07-03.md",
     "html_url": "pages/2026-07-03.html"
-  }
+  },
+  "mood": "alert",
+  "issue": 23
 }

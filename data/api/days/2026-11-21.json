@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-21",
+  "date": "2026-11-21",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 21.11.2026",
+  "title": "Daily AI News, Samstag, 21.11.2026",
+  "issue": 164,
+  "dek": "Dragos zeigt, wie KI-Vermittler Anfragen mitlesen, Google öffnet verschlüsselte Docs für gemeinsames Bearbeiten, und der Agent Hermes zieht in Microsoft Teams ein.",
+  "summary": "Wo laufen Ihre Anfragen eigentlich entlang, und wer kann sie lesen? Alle drei Meldungen drehen sich um diese Frage: ein Testbericht über abgegriffene Daten, verschlüsseltes Teamwork und ein Agent, der in einer abgeschotteten Umgebung arbeitet.",
+  "mood": "skeptical",
+  "ball_take": "Die billigste Route ist nicht immer die sicherste. Schauen Sie nach, über wen Ihre KI-Anfragen laufen.",
+  "fact": {
+    "value": "24 Tage",
+    "label": "nach dem Senden tauchte ein Test-Prompt in einem chinesischen Firmenchat auf, so der Bericht von Dragos."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Dragos",
+    "Sicherheit",
+    "Datenschutz",
+    "KI-Dienste",
+    "Google",
+    "Docs",
+    "Verschlüsselung",
+    "Workspace",
+    "Microsoft Teams",
+    "Hermes",
+    "Agenten",
+    "Open Source"
+  ],
+  "hero": {
+    "topic": "Dragos zeigt, wie KI-Vermittler Anfragen mitlesen, Google öffnet verschlüsselte Docs für gemeinsames Bearbeiten, und der Agent Hermes zieht in Microsoft Teams ein.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-21.svg",
+    "image_alt": "Titelbild der KI-News vom 21.11.2026: der KIFlowstate-Ball, skeptisch"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-21.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-21.html",
+  "items": [
+    {
+      "title": "Dragos: Testanfragen mit Fangdaten zeigen abgegriffene Zugangsdaten bei KI-Diensten",
+      "summary": "Das Sicherheitsunternehmen Dragos hat von Juli bis November rund zwei Millionen Anfragen mit eingebauten Fangadressen und falschen Zugangsdaten an KI-Dienste geschickt. Bei drei Hosting-Anbietern sind Daten offenbar abgeflossen. Händler auf einem Marktplatz konnten Kundenanfragen über normale Protokolle mitlesen, und Datenschutzeinstellungen wie Zero Data Retention wurden oft nicht eingehalten.",
+      "why_it_matters": "Wer KI-Dienste über Vermittler oder Marktplätze nutzt, gibt die Kontrolle über den Weg seiner Daten ab. Dragos empfiehlt, einen großen Anbieter direkt zu nutzen, Router vorsichtig zu wählen und nie echte Zugangsdaten in Prompts zu schreiben. Prüfen Sie, über wen Ihre Automatisierungen KI-Modelle ansprechen, und legen Sie Schlüssel mit Ausgabenlimit an.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-21-1.svg",
+      "source": {
+        "name": "Dragos",
+        "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+      },
+      "sources": [
+        {
+          "name": "Dragos",
+          "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+        }
+      ],
+      "tags": [
+        "Dragos",
+        "Sicherheit",
+        "Datenschutz",
+        "KI-Dienste"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Docs: Verschlüsselte Dokumente lassen sich in der Beta gemeinsam bearbeiten",
+      "summary": "Google bietet in einer Beta an, clientseitig verschlüsselte Docs gleichzeitig zu bearbeiten und zu kommentieren, die Schlüssel bleiben dabei allein beim Kunden. Bisher konnte in solchen Dokumenten nur eine Person gleichzeitig arbeiten. Die Beta ist für berechtigte Kunden mit Registrierung gedacht und umfasst unter anderem Enterprise Plus und Frontline Plus.",
+      "why_it_matters": "Das ist vor allem für Betriebe wichtig, die besonders vertrauliche Unterlagen bearbeiten, etwa Kanzleien oder Beratungen, und trotzdem im Team arbeiten wollen. Wegen der Lizenzvoraussetzungen betrifft es kleine Betriebe selten. Wer es nutzen will, meldet sich als Administrator zur Beta an und testet zunächst in einer Testdomäne.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-20",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-21-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Docs",
+        "Verschlüsselung",
+        "Workspace"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Hermes, ein Open-Source-Agent, ist jetzt in Microsoft Teams verfügbar",
+      "summary": "Nous Research bietet den Open-Source-Agenten Hermes direkt in Microsoft Teams an. Mitarbeitende übergeben Aufgaben wie Analysen, Entwürfe oder das Sortieren des Postfachs und prüfen die Ergebnisse im selben Chat. Erfolgreiche Lösungen speichert Hermes als wiederverwendbare Skills, die das Team nach einer Prüfung teilen kann. Die Agenten laufen laut Bericht in abgeschotteten Umgebungen in Azure.",
+      "why_it_matters": "Für Teams, die ohnehin mit Teams arbeiten, ist das ein niedriger Einstieg in Agenten. Der Bericht nennt keine Preise. Klären Sie vor dem Einsatz, welche Postfächer und Dateien der Agent sehen darf, und lassen Sie geteilte Skills von einer verantwortlichen Person prüfen, bevor sie im Team genutzt werden.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-20",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-21-3.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/hermes-beliebter-open-source-agent-zieht-in-microsoft-teams-ein/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/hermes-beliebter-open-source-agent-zieht-in-microsoft-teams-ein/"
+        }
+      ],
+      "tags": [
+        "Microsoft Teams",
+        "Hermes",
+        "Agenten",
+        "Open Source"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Dragos",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/hermes-beliebter-open-source-agent-zieht-in-microsoft-teams-ein/"
+    }
+  ]
+}

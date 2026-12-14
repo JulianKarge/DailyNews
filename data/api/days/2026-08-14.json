@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-14",
+  "date": "2026-08-14",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 14.08.2026",
+  "title": "Daily AI News, Freitag, 14.08.2026",
+  "issue": 65,
+  "dek": "Google macht das sichtbare Wasserzeichen auf KI-Medien in Gemini abschaltbar, und Google Kalender bekommt Admin-Regeln gegen Einladungen von Unbekannten.",
+  "summary": "Beide Neuerungen verschieben Verantwortung auf die Einstellungen: Wer KI-Bilder veröffentlicht, entscheidet jetzt selbst über die sichtbare Kennzeichnung, und wer Kalender verwaltet, kann Spam-Einladungen gezielter begrenzen.",
+  "mood": "alert",
+  "ball_take": "Ein Schalter für das Wasserzeichen heißt nicht, dass die Kennzeichnungspflicht verschwindet, im Zweifel lieber anlassen.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Gemini",
+    "Wasserzeichen",
+    "Kennzeichnung",
+    "Kalender",
+    "Workspace",
+    "Phishing"
+  ],
+  "hero": {
+    "topic": "Google macht das sichtbare Wasserzeichen auf KI-Medien in Gemini abschaltbar, und Google Kalender bekommt Admin-Regeln gegen Einladungen von Unbekannten.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-14.svg",
+    "image_alt": "Titelbild der KI-News vom 14.08.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-14.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-14.html",
+  "items": [
+    {
+      "title": "Google macht das sichtbare KI-Wasserzeichen in Gemini abschaltbar",
+      "summary": "Google lässt Nutzer das sichtbare Wasserzeichen auf KI-Bildern, Videos und Musik aus Gemini und Flow ausschalten. Die Option findet sich unter Einstellungen und Medien-Wasserzeichen und betrifft die Modelle Nano Banana, Omni und Lyria. Die unsichtbare Markierung SynthID und die C2PA-Metadaten bleiben nach Angaben von Google in jedem Fall in den Dateien. Der Start erfolgt in den nächsten Tagen, die Suche soll folgen.",
+      "why_it_matters": "Wer KI-Bilder für Werbung oder die Website nutzt, kann das Zeichen entfernen, muss aber selbst prüfen, ob eine Kennzeichnung nötig ist. Seit dem 2. August gelten in der EU Transparenzpflichten für Deepfakes und bestimmte KI-Inhalte. Wirkt ein Bild echt, etwa ein fotorealistisches Produktfoto, lassen Sie die sichtbare Kennzeichnung besser an oder setzen einen eigenen Hinweis.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-08-14",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-14-1.svg",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/14/google-will-now-allow-users-to-remove-visible-watermark-from-its-ai-generations/"
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/08/14/google-will-now-allow-users-to-remove-visible-watermark-from-its-ai-generations/"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Wasserzeichen",
+        "Kennzeichnung"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Kalender: Admins steuern, welche Einladungen Nutzer sehen",
+      "summary": "Administratoren in Google Workspace können jetzt festlegen, welche Optionen zum Hinzufügen von Einladungen im Kalender angezeigt werden. Bisher ließ sich nur ein Standard für neue Nutzer setzen, jetzt gilt die Regel auch für bestehende Konten und pro Organisationseinheit. Ziel ist es, Risiken durch Einladungen unbekannter Absender zu begrenzen. Standard bleibt Von allen, der Start läuft gestaffelt über bis zu 15 Tage.",
+      "why_it_matters": "Gefälschte Kalendereinladungen sind ein beliebter Weg für Spam und Phishing, weil sie ohne Zutun im Kalender landen. Wer Workspace verwaltet, kann die Einstellung prüfen und für Teams mit viel externem Kontakt, etwa Vertrieb oder Buchhaltung, strenger wählen. Sagen Sie Mitarbeitenden, dass unbekannte Einladungen mit Links nicht angeklickt werden sollten.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-08-14",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-14-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/new-admin-controls-for-adding-invitations-to-Google-Calendar.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/new-admin-controls-for-adding-invitations-to-Google-Calendar.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Kalender",
+        "Workspace",
+        "Phishing"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/08/14/google-will-now-allow-users-to-remove-visible-watermark-from-its-ai-generations/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/08/new-admin-controls-for-adding-invitations-to-Google-Calendar.html"
+    }
+  ]
+}

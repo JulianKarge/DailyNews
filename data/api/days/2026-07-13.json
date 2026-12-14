@@ -43,7 +43,8 @@
   "hero": {
     "topic": "Claude Code Browser, Meta Muse Consent, AgenticSTS Memory, Soofi S und LinkedIn AI-Slop",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 13.07.2026"
+    "image_alt": "Titelbild der KI-News vom 13.07.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-13.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-13.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-13.html",
@@ -74,7 +75,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/claude-code-now-has-a-built-in-browser-that-lets-the-ai-read-click-and-type-on-external-websites/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-13-1.svg"
     },
     {
       "title": "Meta stoppt eine Muse-Funktion nach Kritik an AI-Bildern ohne Einwilligung",
@@ -103,7 +107,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/meta-kills-muse-image-feature-that-let-anyone-generate-ai-photos-of-instagram-users-without-consent/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-13-2.svg"
     },
     {
       "title": "AgenticSTS zeigt: Gute Agenten brauchen weniger Chat-Protokoll und mehr Gedächtnis",
@@ -135,7 +142,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/ai-agents-win-at-slay-the-spire-2-after-researchers-replace-growing-chat-logs-with-structured-memory/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-13-3.svg"
     },
     {
       "title": "Soofi S zeigt: offene europäische Modelle werden praktischer – und deutscher",
@@ -168,7 +178,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/german-ai-consortium-releases-soofi-s-an-open-30b-model-that-tops-benchmarks-in-both-english-and-german/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-13-4.svg"
     },
     {
       "title": "LinkedIn wird zum Stresstest für AI-Content: Pangram findet besonders viel Langform-Slop",
@@ -196,7 +209,10 @@
       "source": {
         "name": "Pangram",
         "url": "https://www.pangram.com/blog/ai-in-your-feed"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-13-5.svg"
     }
   ],
   "item_count": 5,
@@ -252,5 +268,7 @@
       "name": "THE DECODER",
       "url": "https://the-decoder.com/linkedin-is-the-undisputed-king-of-long-form-ai-slop-according-to-a-study-spanning-five-platforms/"
     }
-  ]
+  ],
+  "mood": "curious",
+  "issue": 33
 }

@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-04",
+  "date": "2026-08-04",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 04.08.2026",
+  "title": "Daily AI News, Dienstag, 04.08.2026",
+  "issue": 55,
+  "dek": "Die Kennzeichnungspflicht für KI-Inhalte gilt seit dem 2. August, ein Forscher zeigt einen sich selbst vermehrenden Trick gegen Copilot in Word, und Mistral veröffentlicht einen kleinen offenen Prüfer für Inhalte.",
+  "summary": "Heute geht es um Regeln und Schutz: Was Unternehmen jetzt kennzeichnen müssen, wie versteckte Anweisungen in Word-Dateien Copilot lenken können und wie sich Chatbot-Antworten mit einem kleinen Filtermodell prüfen lassen. Alle drei Themen lassen sich ohne großen Aufwand im eigenen Betrieb prüfen.",
+  "mood": "alert",
+  "ball_take": "Ein Kennzeichnungs-Check und ein Blick auf fremde Word-Dateien: zwei kleine Aufgaben, die heute wirklich auf die Liste gehören.",
+  "fact": {
+    "value": "15 Mio. €",
+    "label": "Obergrenze des Bußgelds bei Verstößen gegen die Transparenzpflicht, oder 3 Prozent Jahresumsatz, nennt die Computerwoche."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "KI-Verordnung",
+    "Artikel 50",
+    "Kennzeichnung",
+    "Deepfakes",
+    "Chatbots",
+    "Microsoft",
+    "Copilot",
+    "Word",
+    "Prompt Injection",
+    "Sicherheit",
+    "Mistral",
+    "Shieldstral",
+    "Open Weights",
+    "Inhaltsfilter"
+  ],
+  "hero": {
+    "topic": "Die Kennzeichnungspflicht für KI-Inhalte gilt seit dem 2. August, ein Forscher zeigt einen sich selbst vermehrenden Trick gegen Copilot in Word, und Mistral veröffentlicht einen kleinen offenen Prüfer für Inhalte.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-04.svg",
+    "image_alt": "Titelbild der KI-News vom 04.08.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-04.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-04.html",
+  "items": [
+    {
+      "title": "KI-Kennzeichnung: Seit 2. August gelten neue Pflichten für Unternehmen",
+      "summary": "Seit dem 2. August 2026 müssen bestimmte KI-Inhalte nach Artikel 50 der KI-Verordnung gekennzeichnet werden. Die Computerwoche fasst zusammen, was gilt: Realistische Deepfakes bei Bild, Video und Stimme brauchen einen Hinweis, Chatbots müssen sich als KI zu erkennen geben, und Texte zu Themen von öffentlichem Interesse brauchen einen Hinweis, wenn kein Mensch sie redaktionell verantwortet. Werbetexte, Produktbeschreibungen und Newsletter fallen in der Regel nicht darunter.",
+      "why_it_matters": "Prüfen Sie, wo in Ihrem Betrieb ein Chatbot mit Kunden spricht oder KI-Bilder, KI-Stimmen und Videos veröffentlicht werden, und ergänzen Sie dort einen klaren deutschen Hinweis. Legen Sie fest, wer KI-Texte vor der Veröffentlichung freigibt. Das Bußgeld ist hoch, praktisch gefährlicher sind laut Computerwoche aber Abmahnungen von Wettbewerbern.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-08-03",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-04-1.svg",
+      "source": {
+        "name": "Computerwoche",
+        "url": "https://www.computerwoche.de/article/4204445/ki-kennzeichnungspflicht-das-gilt-jetzt.html"
+      },
+      "sources": [
+        {
+          "name": "Computerwoche",
+          "url": "https://www.computerwoche.de/article/4204445/ki-kennzeichnungspflicht-das-gilt-jetzt.html"
+        }
+      ],
+      "tags": [
+        "KI-Verordnung",
+        "Artikel 50",
+        "Kennzeichnung",
+        "Deepfakes",
+        "Chatbots"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Versteckte Anweisungen machen Copilot in Word zum Überträger",
+      "summary": "Der Sicherheitsforscher Håkon Måløy hat gezeigt, dass sich Microsoft Copilot in Word mit unsichtbarem Text lenken lässt: weiße Schrift auf weißem Grund, winzig klein. Copilot liest diese Zeilen, führt sie aus und kopiert sie in neue Dokumente, die wiederum andere anstecken können. Laut The Decoder bestätigte Microsoft das Verhalten Ende März, zwei Korrekturversuche reichten nicht aus.",
+      "why_it_matters": "Behandeln Sie Dateien von außen, etwa Angebote, Marktberichte oder Vorlagen, mit Vorsicht, bevor Copilot sie als Quelle nutzt. Prüfen Sie von Copilot erstellte oder bearbeitete Dokumente, bevor Sie sie weitergeben, vor allem Zahlen in Berichten. Wer Copilot nicht braucht, kann ihn in den Word-Optionen oder im Admin-Center abschalten.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-08-01",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-04-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/a-security-researcher-built-a-self-spreading-worm-that-hides-inside-word-docs-and-hijacks-microsoft-copilot/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/a-security-researcher-built-a-self-spreading-worm-that-hides-inside-word-docs-and-hijacks-microsoft-copilot/"
+        },
+        {
+          "name": "Malwarebytes",
+          "url": "https://www.malwarebytes.com/blog/ai/2026/07/hidden-microsoft-copilot-ai-worm"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Word",
+        "Prompt Injection",
+        "Sicherheit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Mistral veröffentlicht Shieldstral, einen kleinen offenen Inhaltsprüfer",
+      "summary": "Mistral hat Shieldstral vorgestellt, ein Modell mit 3 Milliarden Parametern, das Texte und Bilder auf Verstöße gegen selbst formulierte Regeln prüft. Die Regeln werden beim Einsatz als normale Fragen in Klartext angegeben, ein Nachtrainieren ist nicht nötig. Das Modell läuft laut Mistral auf einer einzelnen Grafikkarte mit 16 Gigabyte und steht unter der Apache-2.0-Lizenz offen bereit.",
+      "why_it_matters": "Für die meisten Betriebe ist das nichts zum Sofort-Installieren, aber es zeigt eine Richtung: Prüfer für Chatbot-Antworten oder hochgeladene Bilder lassen sich bald selbst betreiben, ohne dass Kundendaten das Haus verlassen. Fragen Sie Ihren IT-Dienstleister, ob solche Filter für Ihren Kunden-Chatbot sinnvoll sind. Die Leistungszahlen stammen von Mistral selbst.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-08-04",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-04-3.svg",
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/shieldstral"
+      },
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/shieldstral"
+        }
+      ],
+      "tags": [
+        "Mistral",
+        "Shieldstral",
+        "Open Weights",
+        "Inhaltsfilter"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Computerwoche",
+      "url": "https://www.computerwoche.de/article/4204445/ki-kennzeichnungspflicht-das-gilt-jetzt.html"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/a-security-researcher-built-a-self-spreading-worm-that-hides-inside-word-docs-and-hijacks-microsoft-copilot/"
+    },
+    {
+      "name": "Malwarebytes",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/07/hidden-microsoft-copilot-ai-worm"
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/shieldstral"
+    }
+  ]
+}

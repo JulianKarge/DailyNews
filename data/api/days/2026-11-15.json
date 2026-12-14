@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-15",
+  "date": "2026-11-15",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 15.11.2026",
+  "title": "Daily AI News, Sonntag, 15.11.2026",
+  "issue": 158,
+  "dek": "Google bietet mit der Gemini Decisions API ein günstiges Modell für Ja-Nein-Entscheidungen, und OpenAI stellt mit Daybreak KI-Agenten für Sicherheitstests vor.",
+  "summary": "Am Sonntag stehen zwei Angebote für Entwickler im Mittelpunkt, die auch Betriebe mit eigener Software betreffen: schnelle Entscheidungen zum Preis von Cent-Beträgen und automatisierte Sicherheitsprüfungen von Webanwendungen.",
+  "mood": "curious",
+  "ball_take": "Entscheiden und Prüfen lassen sich auslagern. Die Freigabe behalten Sie lieber selbst.",
+  "fact": {
+    "value": "0,10 $",
+    "label": "pro Million Eingabe-Token kostet die Gemini Decisions API, Ausgabe-Token sind laut Google kostenlos."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Gemini",
+    "API",
+    "Automatisierung",
+    "OpenAI",
+    "Daybreak",
+    "Sicherheit",
+    "Pentest"
+  ],
+  "hero": {
+    "topic": "Google bietet mit der Gemini Decisions API ein günstiges Modell für Ja-Nein-Entscheidungen, und OpenAI stellt mit Daybreak KI-Agenten für Sicherheitstests vor.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-15.svg",
+    "image_alt": "Titelbild der KI-News vom 15.11.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-15.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-15.html",
+  "items": [
+    {
+      "title": "Gemini Decisions API: Google bietet Modell für schnelle Ja-Nein-Entscheidungen",
+      "summary": "Google hat die Gemini Decisions API vorgestellt. Statt Text zu schreiben, bewertet das Modell vorgegebene Antworten wie Ja oder Nein oder Auswahlfragen und gibt zu jeder einen Sicherheitswert zwischen null und eins aus. Bis zu 1.000 Fragen lassen sich in einem Durchgang stellen, auch zu Bildern, Audio und PDFs. Die Eingabe kostet 0,10 Dollar pro Million Token.",
+      "why_it_matters": "Das passt zu Aufgaben wie dem Sortieren eingehender Anfragen, dem Prüfen von Belegen oder dem Vorfiltern von Bewerbungen. Der Sicherheitswert hilft, unsichere Fälle an einen Menschen weiterzugeben. Wenn Sie Automatisierungen mit n8n oder Make betreiben, lohnt ein Test im kostenlosen Kontingent von Google AI Studio. Bei Entscheidungen über Personen gelten besondere Datenschutzregeln.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-11-11",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-15-1.svg",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "API",
+        "Automatisierung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI stellt Daybreak vor: KI-Agenten testen Webanwendungen auf Schwachstellen",
+      "summary": "OpenAI hat unter dem Namen Daybreak zwei Sicherheitsprodukte vorgestellt. Daybreak Red Team prüft Webanwendungen mit KI-Agenten auf Schwachstellen und kann Funde aus Code-Scannern bestätigen. Daybreak Defense Factory sucht im Firmencode nach Lücken und schlägt Korrekturen samt Test vor, die Entwickler freigeben. Red Team ist im frühen Zugang.",
+      "why_it_matters": "Für kleine Betriebe sind diese Werkzeuge vorerst eher ein Signal als ein Kauf. Wer eine eigene Webanwendung oder einen Onlineshop betreibt, kann daraus aber ableiten, dass Sicherheitstests häufiger und günstiger werden. Fragen Sie Ihre Agentur oder Ihren IT-Dienstleister, wie oft Ihre Anwendung geprüft wird und ob solche Tests künftig mit einfließen.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-13",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-15-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/openai-steigt-mit-daybreak-ins-cybersecurity-geschaeft-ein/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/openai-steigt-mit-daybreak-ins-cybersecurity-geschaeft-ein/"
+        },
+        {
+          "name": "OpenAI Daybreak Red Team",
+          "url": "https://openai.com/daybreak/red-team/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Daybreak",
+        "Sicherheit",
+        "Pentest"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/openai-steigt-mit-daybreak-ins-cybersecurity-geschaeft-ein/"
+    },
+    {
+      "name": "OpenAI Daybreak Red Team",
+      "url": "https://openai.com/daybreak/red-team/"
+    }
+  ]
+}

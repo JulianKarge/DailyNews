@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-28",
+  "date": "2026-11-28",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 28.11.2026",
+  "title": "Daily AI News, Samstag, 28.11.2026",
+  "issue": 171,
+  "dek": "Ein Zahlungs-Skimmer steckte vor dem Black Friday in fünf Onlineshops, und die Datenschutzkonferenz will Bonitätsprüfungen erst nach der Wahl der Zahlungsart erlauben.",
+  "summary": "Beide Meldungen betreffen den Bezahlvorgang im Onlineshop: einmal ein Angriff auf die Eingabefelder, einmal eine Auslegung der Datenschützer, wann Kunden überhaupt geprüft werden dürfen. Der Checkout verdient diese Woche einen genauen Blick.",
+  "mood": "alert",
+  "ball_take": "Zwei Mal Kasse im Netz: Erst die fremden Skripte prüfen, dann die Bonitätsabfrage.",
+  "fact": {
+    "value": "5",
+    "label": "So viele Onlineshops hatten laut InfoHawk und Dr. Web einen Kartendaten-Skimmer vor dem Black Friday."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Onlineshop",
+    "Skimming",
+    "Zahlungsdaten",
+    "Black Friday",
+    "Datenschutz",
+    "DSK",
+    "Bonitätsprüfung",
+    "DSGVO"
+  ],
+  "hero": {
+    "topic": "Ein Zahlungs-Skimmer steckte vor dem Black Friday in fünf Onlineshops, und die Datenschutzkonferenz will Bonitätsprüfungen erst nach der Wahl der Zahlungsart erlauben.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-28.svg",
+    "image_alt": "Titelbild der KI-News vom 28.11.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-28.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-28.html",
+  "items": [
+    {
+      "title": "Kreditkarten-Skimmer saß vor dem Black Friday in fünf Onlineshops",
+      "summary": "Die Betrugsabwehr-Firma InfoHawk hat in der Woche vor dem Black Friday ein eingeschleustes Skript in den Shops von Lascana, Samsonite, American Tourister, Revolve und FWRD entdeckt. Es griff Karten- und Kontaktdaten beim Eintippen ab, noch bevor Zahlungsprüfungen laufen, und schickte sie über eine WebRTC-Verbindung hinaus, die gewöhnliche Anfragen umgeht. Eingangstore waren ein verändertes Marketing-Pixel, eine Cookie-Banner-Einstellung und eine manipulierte Datei in einem Content-Delivery-Netz. Das Skript wurde am 24. oder 25. November entfernt.",
+      "why_it_matters": "Wer einen Onlineshop betreibt, sollte alle Skripte von Drittanbietern auflisten: Marketing-Pixel, Cookie-Banner, Dateien aus Content-Delivery-Netzen. Prüfen Sie den Bezahlbereich auf unnötige Verbindungen und lassen Sie Kartenfelder möglichst im abgesicherten Rahmen des Zahlungsanbieters anzeigen. Bei einem Datenabfluss gilt in der Regel die Meldefrist von 72 Stunden an die Datenschutzbehörde.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-28-1.svg",
+      "source": {
+        "name": "Dr. Web",
+        "url": "https://www.drweb.de/kreditkarten-skimmer-webrtc-online-shops/"
+      },
+      "sources": [
+        {
+          "name": "Dr. Web",
+          "url": "https://www.drweb.de/kreditkarten-skimmer-webrtc-online-shops/"
+        }
+      ],
+      "tags": [
+        "Onlineshop",
+        "Skimming",
+        "Zahlungsdaten",
+        "Black Friday",
+        "Datenschutz"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Datenschützer: Bonitätsprüfung erst nach der Wahl der Zahlungsart",
+      "summary": "Die Datenschutzkonferenz von Bund und Ländern hat am 26. November beschlossen, dass eine Bonitätsprüfung vor der Anzeige der Zahlungsarten grundsätzlich unzulässig ist. Erst wenn Kunden eine Zahlungsart mit Ausfallrisiko wie Rechnung, Lastschrift oder Ratenzahlung wählen, darf geprüft werden, und das muss transparent geschehen. Die Auslegung betrifft Händler, Marktplätze, Geschäfte und Auskunfteien. Eine Einwilligung, die in den Geschäftsbedingungen versteckt ist, genügt in der Regel nicht. Der Beschluss ist kein Gesetz und kein Urteil, ein Rechtsanwalt widerspricht ihm öffentlich.",
+      "why_it_matters": "Prüfen Sie, ob Ihr Shopsystem oder Ihr Zahlungsanbieter schon beim Start der Bestellung eine Bonitätsabfrage auslöst. Falls ja, klären Sie mit dem Anbieter und Ihrem Datenschutzbeauftragten, ob sich der Zeitpunkt nach hinten verschieben lässt. Eine Übergangsfrist nennt der Bericht nicht, und der Beschluss gilt zunächst als Auslegung der Aufsichtsbehörden.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-11-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-28-2.svg",
+      "source": {
+        "name": "PPC Land",
+        "url": "https://ppc.land/german-regulators-say-credit-checks-must-wait-until-shoppers-pick-how-to-pay/"
+      },
+      "sources": [
+        {
+          "name": "PPC Land",
+          "url": "https://ppc.land/german-regulators-say-credit-checks-must-wait-until-shoppers-pick-how-to-pay/"
+        },
+        {
+          "name": "Datenschutzkonferenz, Pressemitteilungen",
+          "url": "https://www.datenschutzkonferenz-online.de/pressemitteilungen.html"
+        }
+      ],
+      "tags": [
+        "Datenschutz",
+        "DSK",
+        "Bonitätsprüfung",
+        "Onlineshop",
+        "DSGVO"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Dr. Web",
+      "url": "https://www.drweb.de/kreditkarten-skimmer-webrtc-online-shops/"
+    },
+    {
+      "name": "PPC Land",
+      "url": "https://ppc.land/german-regulators-say-credit-checks-must-wait-until-shoppers-pick-how-to-pay/"
+    },
+    {
+      "name": "Datenschutzkonferenz, Pressemitteilungen",
+      "url": "https://www.datenschutzkonferenz-online.de/pressemitteilungen.html"
+    }
+  ]
+}

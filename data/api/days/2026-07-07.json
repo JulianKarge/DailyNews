@@ -25,7 +25,8 @@
   "hero": {
     "topic": "LeRobot 0.6 und Claude Code in Cybersecurity-Prüfungen",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 07.07.2026"
+    "image_alt": "Titelbild der KI-News vom 07.07.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-07.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-07.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-07.html",
@@ -52,7 +53,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/lerobot-release-v060"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-07-1.svg"
     },
     {
       "title": "Anthropic zeigt Claude Code als Cybersecurity-Werkzeug in der Verwaltung",
@@ -76,7 +80,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/alberta-government-claude-cybersecurity"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-07-2.svg"
     }
   ],
   "item_count": 2,
@@ -92,5 +99,7 @@
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news/alberta-government-claude-cybersecurity"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 27
 }

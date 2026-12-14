@@ -48,7 +48,8 @@
   "hero": {
     "topic": "Agenten werden operativer: Cloud-Ausführung, Voice-AI, Missbrauchsschutz, 3D-Lernwelten, Creator-Workflows und mobile App-Agenten",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 11.09.2026"
+    "image_alt": "Titelbild der KI-News vom 11.09.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-11.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-11.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-11.html",
@@ -83,7 +84,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/introducing-the-agents-api"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-11-1.svg"
     },
     {
       "title": "GPT-Live-1 macht Voice-AI weniger Walkie-Talkie",
@@ -111,7 +115,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-11-2.svg"
     },
     {
       "title": "Anthropic zeigt, wie Missbrauch von AI professioneller wird",
@@ -139,7 +146,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/threat-intelligence-report-september-2026"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-11-3.svg"
     },
     {
       "title": "SIMA 2 lernt in 3D-Welten mit Menschen statt nur aus Text",
@@ -167,7 +177,10 @@
       "source": {
         "name": "Google DeepMind",
         "url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-11-4.svg"
     },
     {
       "title": "Hugging Face baut AUTOMATIC1111 als Workflow statt als Bastelkiste nach",
@@ -191,7 +204,10 @@
       "source": {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/gradio-workflow-1111"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-11-5.svg"
     },
     {
       "title": "Google bringt Agenten näher ans Android-Gerät",
@@ -216,7 +232,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/announcing-adk-for-kotlin-10-building-production-ready-ai-agents-in-kotlin-android-and-beyond/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-11-6.svg"
     }
   ],
   "sources": [
@@ -264,5 +283,7 @@
       "name": "Google Developers Blog",
       "url": "https://developers.googleblog.com/en/announcing-adk-for-kotlin-10-building-production-ready-ai-agents-in-kotlin-android-and-beyond/"
     }
-  ]
+  ],
+  "mood": "curious",
+  "issue": 93
 }

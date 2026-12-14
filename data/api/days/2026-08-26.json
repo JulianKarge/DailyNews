@@ -58,7 +58,8 @@
   "hero": {
     "topic": "AI-Inferenz, Agentenmodelle, Branchen-Workflows, Admin-Kontrollen, AI-Code-Sicherheit, offene Modelle und souveräne AI",
     "accent": "#0ea5e9",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 26.08.2026"
+    "image_alt": "Titelbild der KI-News vom 26.08.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-26.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-26.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-26.html",
@@ -90,7 +91,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-26-1.svg"
     },
     {
       "title": "DeepSeek-V4-Pro rückt Agentenarbeit näher an normale Apps und APIs",
@@ -119,7 +123,10 @@
       "source": {
         "name": "DeepSeek API Docs",
         "url": "https://api-docs.deepseek.com/zh-cn/updates/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-26-2.svg"
     },
     {
       "title": "Google verpackt Gemini-Agenten jetzt als Branchenlösung für Kanzleien und Banken",
@@ -148,7 +155,10 @@
       "source": {
         "name": "Google Cloud / Gemini Enterprise for Legal",
         "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-for-legal?hl=en"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-26-3.svg"
     },
     {
       "title": "OpenAI gibt Admins ein Werkzeug, um ChatGPT Work und Codex nicht blind laufen zu lassen",
@@ -177,7 +187,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-26-4.svg"
     },
     {
       "title": "Sicherer Code per Prompt? Ein neues Paper macht die kalte Dusche",
@@ -202,7 +215,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2608.24857v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-26-5.svg"
     },
     {
       "title": "IBM Granite 4.2 setzt offene Modelle stärker auf Tool-Nutzung und Agentenbetrieb",
@@ -227,7 +243,10 @@
       "source": {
         "name": "Hugging Face / IBM Granite",
         "url": "https://huggingface.co/blog/ibm-granite/granite-4-2"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-26-6.svg"
     },
     {
       "title": "Ein 4-Bit-Modell zeigt, dass kleiner nicht automatisch schlechter heißen muss",
@@ -252,7 +271,10 @@
       "source": {
         "name": "Hugging Face / Multiverse Computing",
         "url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-26-7.svg"
     },
     {
       "title": "Cohere rahmt souveräne AI als Einkaufsfrage, nicht nur als Politikparole",
@@ -277,7 +299,10 @@
       "source": {
         "name": "Cohere Blog",
         "url": "https://cohere.com/blog/state-of-sovereign-ai-adoption-2026"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-26-8.svg"
     }
   ],
   "sources": [
@@ -325,5 +350,7 @@
       "name": "Cohere Blog",
       "url": "https://cohere.com/blog/state-of-sovereign-ai-adoption-2026"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 77
 }

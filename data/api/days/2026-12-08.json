@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-08",
+  "date": "2026-12-08",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 08.12.2026",
+  "title": "Daily AI News, Dienstag, 08.12.2026",
+  "issue": 181,
+  "dek": "Canva startet den KI-Assistenten Cora, Google Meet erkennt Notizen und Transkripte in 25 Sprachen, und Claude Tag in Slack ist allgemein verfügbar.",
+  "summary": "Alle drei Meldungen bringen KI näher an das, was Teams ohnehin täglich tun: Designs bauen, Besprechungen festhalten, Aufgaben im Chat verteilen.",
+  "mood": "curious",
+  "ball_take": "Drei neue Kollegen im Team-Alltag: Design, Protokoll und Slack-Helfer. Erst ein Pilot, dann der Rest.",
+  "fact": {
+    "value": "8 auf 25",
+    "label": "Zahl der gesprochenen Sprachen, in denen Meet Notizen und Transkripte unterstützt (Google Workspace Updates)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Canva",
+    "Cora",
+    "Design",
+    "Marketing",
+    "Agenten",
+    "Google",
+    "Meet",
+    "Transkript",
+    "Gemini",
+    "Sprachen",
+    "Anthropic",
+    "Claude",
+    "Slack",
+    "Team"
+  ],
+  "hero": {
+    "topic": "Canva startet den KI-Assistenten Cora, Google Meet erkennt Notizen und Transkripte in 25 Sprachen, und Claude Tag in Slack ist allgemein verfügbar.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-08.svg",
+    "image_alt": "Titelbild der KI-News vom 08.12.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-08.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-08.html",
+  "items": [
+    {
+      "title": "Canva startet den KI-Assistenten Cora für ganze Designprojekte",
+      "summary": "Canva hat den Assistenten Cora vorgestellt, der ganze Designprojekte in einem Gespräch erledigt. Aus einem Produktfoto kann er etwa Flyer, fünf Instagram-Posts, eine Landingpage und Werbe-Mails bauen, die sich im normalen Editor weiter bearbeiten lassen. Cora zieht Informationen aus verbundenen Diensten wie Gmail, Slack, Salesforce und Notion und kann mehrere Aufträge parallel bearbeiten. Es gibt drei Stufen: Standard, Premium und Ultra. Der Rollout begann am 8. Dezember, weitere Nutzer folgen in den kommenden Wochen.",
+      "why_it_matters": "Für kleine Betriebe mit wenig Zeit fürs Marketing ist das ein Test wert. Preise und Kontingente nennt der Bericht nicht, schauen Sie also in Ihr Canva-Abo. Wer Dienste wie Gmail verbindet, gibt Cora Zugriff auf Inhalte: Wählen Sie bewusst, was Sie freigeben, und prüfen Sie generierte Texte und Bilder, bevor sie veröffentlicht werden.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-08",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-08-1.svg",
+      "source": {
+        "name": "Digital Trends",
+        "url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"
+      },
+      "sources": [
+        {
+          "name": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"
+        }
+      ],
+      "tags": [
+        "Canva",
+        "Cora",
+        "Design",
+        "Marketing",
+        "Agenten"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Meet: Notizen und Transkripte jetzt in 25 Sprachen",
+      "summary": "Google hat die Funktionen Notizen für mich, Besprechungstranskripte und Untertitel in Aufzeichnungen von bisher 8 auf 25 gesprochene Sprachen erweitert. Zu den bisherigen gehören Englisch, Französisch, Deutsch, Italienisch, Japanisch, Koreanisch, Portugiesisch und Spanisch. Neu sind unter anderem Niederländisch, Polnisch, Tschechisch, Dänisch, Schwedisch, Türkisch und Ukrainisch. Der Rollout begann am 8. Dezember, sichtbar kann es bis zu 15 Tage dauern.",
+      "why_it_matters": "Wer Besprechungen mit Partnern in den neuen Sprachen führt, kann sie jetzt festhalten. Pro Besprechung gilt eine gesprochene Sprache, und die automatischen Ergebnisse folgen der Sprache des Gastgebers. In den neuen Sprachen entstehen nur Notizen in Standardlänge. Admins können die Funktion pro Domain, Organisationseinheit oder Gruppe schalten und Voreinstellungen festlegen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-08",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-08-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Meet",
+        "Transkript",
+        "Gemini",
+        "Sprachen"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude Tag in Slack ist für Team- und Enterprise-Tarife allgemein verfügbar",
+      "summary": "Anthropic hat Claude Tag in Slack nach der Betaphase allgemein verfügbar gemacht, für Team- und Enterprise-Tarife. Ein Inhaber der Claude-Organisation richtet es ein, und Claude wird in Kanäle hinzugefügt. Kollegen erwähnen @Claude in einem Thread und geben so Arbeit ab. Claude legt eine Checkliste im Thread an, hält sie aktuell und teilt das Ergebnis dort.",
+      "why_it_matters": "Wer Slack nutzt, kann Claude mit einem Pilotkanal ausprobieren, zum Beispiel für Recherchen oder Entwürfe. Klären Sie vorher, welche Kanäle und Daten Claude sehen darf, denn es arbeitet dort, wo es hinzugefügt wird. Die Details der Admin-Einstellungen nennt der Eintrag nicht, sie stehen in der verlinkten Anleitung von Anthropic.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-08",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-08-3.svg",
+      "source": {
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+      },
+      "sources": [
+        {
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Slack",
+        "Team",
+        "Agenten"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html"
+    },
+    {
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+    }
+  ]
+}

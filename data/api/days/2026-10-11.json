@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-11",
+  "date": "2026-10-11",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 11.10.2026",
+  "title": "Daily AI News, Sonntag, 11.10.2026",
+  "issue": 123,
+  "dek": "Eine McKinsey-Studie zeigt, dass Österreichs Firmen reifer im Umgang mit KI werden, aber ihren Nutzen kaum messen, und Dänemark will realistische Fälschungen von Gesicht und Stimme verbieten.",
+  "summary": "Beide Meldungen aus dem deutschsprachigen und europäischen Umfeld fragen, wie sich KI sauber einordnen lässt: im eigenen Betrieb über Zahlen und für alle über klare Regeln gegen Fälschungen.",
+  "mood": "calm",
+  "ball_take": "Wer den Nutzen nicht misst, rät nur: Ein einfacher Vorher-nachher-Vergleich ist schon ein Anfang.",
+  "fact": {
+    "value": "70 %",
+    "label": "Anteil der österreichischen Unternehmen ohne konkrete Messung des KI-Erfolgs, laut McKinsey-Studie."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "McKinsey",
+    "Österreich",
+    "Studie",
+    "Erfolgsmessung",
+    "Dänemark",
+    "Deepfakes",
+    "Persönlichkeitsrecht",
+    "Gesetzentwurf"
+  ],
+  "hero": {
+    "topic": "Eine McKinsey-Studie zeigt, dass Österreichs Firmen reifer im Umgang mit KI werden, aber ihren Nutzen kaum messen, und Dänemark will realistische Fälschungen von Gesicht und Stimme verbieten.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-11.svg",
+    "image_alt": "Titelbild der KI-News vom 11.10.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-11.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-11.html",
+  "items": [
+    {
+      "title": "McKinsey: Österreichs Firmen steigern KI-Reife, Nutzen bleibt oft unklar",
+      "summary": "McKinsey hat am 9. Oktober gemeinsam mit der Task Force KI der Industriellenvereinigung die Studie State of AI in Austria 2026 vorgestellt. Die durchschnittliche KI-Reife stieg binnen eines Jahres von 30 auf 36 von 100 Punkten. Befragt wurden 135 Führungskräfte aus 54 Unternehmen. Sieben von zehn Unternehmen messen den Erfolg ihrer KI-Projekte nicht konkret.",
+      "why_it_matters": "Die Stichprobe ist klein, das Ergebnis aber ein guter Anstoß. Legen Sie vor jedem KI-Projekt fest, woran Sie den Erfolg messen, zum Beispiel gesparte Stunden pro Woche. Behalten Sie auch die Kosten im Blick: 70 Prozent der Befragten kennen ihren monatlichen Verbrauch an Token nicht, den Abrechnungseinheiten der Modelle.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-10-09",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-11-1.svg",
+      "source": {
+        "name": "news.at",
+        "url": "https://www.news.at/wirtschaft/osterreichs-firmen-steigern-ki-reife-aber-nutzen-oft-unklar"
+      },
+      "sources": [
+        {
+          "name": "news.at",
+          "url": "https://www.news.at/wirtschaft/osterreichs-firmen-steigern-ki-reife-aber-nutzen-oft-unklar"
+        }
+      ],
+      "tags": [
+        "McKinsey",
+        "Österreich",
+        "Studie",
+        "Erfolgsmessung"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Dänemark will realistische digitale Nachahmungen von Gesicht und Stimme verbieten",
+      "summary": "Das dänische Kulturministerium hat am 8. Oktober einen Gesetzentwurf vorgestellt. Danach soll es verboten sein, realistische, digital erzeugte Darstellungen einer Person samt Aussehen und Stimme ohne Einwilligung zu teilen. Ausnahmen gelten für Karikatur, Parodie und Satire. Plattformen sollen manipulierte Inhalte schnell entfernen. Ein Inkrafttreten zum Jahreswechsel ist die Hoffnung der Ministerin.",
+      "why_it_matters": "Der Entwurf gilt nur in Dänemark, zeigt aber die Richtung in Europa. Wer Stimmen oder Gesichter für Werbung oder Schulungsvideos per KI erzeugt, sollte schon jetzt eine schriftliche Einwilligung der abgebildeten Personen einholen. Das schützt auch vor Betrugsmaschen, bei denen Stimmen von Vorgesetzten nachgeahmt werden.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-10-08",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-11-2.svg",
+      "source": {
+        "name": "Kulturministerium Dänemark",
+        "url": "https://kum.dk/aktuelt/nyheder/kulturminister-vil-daemme-op-for-delinger-af-digitale-efterligninger-fra-aarsskiftet"
+      },
+      "sources": [
+        {
+          "name": "Kulturministerium Dänemark",
+          "url": "https://kum.dk/aktuelt/nyheder/kulturminister-vil-daemme-op-for-delinger-af-digitale-efterligninger-fra-aarsskiftet"
+        }
+      ],
+      "tags": [
+        "Dänemark",
+        "Deepfakes",
+        "Persönlichkeitsrecht",
+        "Gesetzentwurf"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "news.at",
+      "url": "https://www.news.at/wirtschaft/osterreichs-firmen-steigern-ki-reife-aber-nutzen-oft-unklar"
+    },
+    {
+      "name": "Kulturministerium Dänemark",
+      "url": "https://kum.dk/aktuelt/nyheder/kulturminister-vil-daemme-op-for-delinger-af-digitale-efterligninger-fra-aarsskiftet"
+    }
+  ]
+}

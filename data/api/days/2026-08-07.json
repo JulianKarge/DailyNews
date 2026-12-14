@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-07",
+  "date": "2026-08-07",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 07.08.2026",
+  "title": "Daily AI News, Freitag, 07.08.2026",
+  "issue": 58,
+  "dek": "Claude Code startet ab 14. August im Auto-Modus, Google Workspace Studio füllt Gemini-Notizbücher automatisch, und eine Angriffswelle über npm-Pakete zwingt Entwickler zum Aufräumen.",
+  "summary": "Zwei Werkzeuge nehmen Arbeit ab, ein Angriff erinnert daran, was dabei auf dem Spiel steht: Automatisierung spart Zeit, aber Berechtigungen und Zugangsdaten müssen sitzen. Wer Entwickler oder Agenturen beschäftigt, sollte heute nachfragen.",
+  "mood": "curious",
+  "ball_take": "Weniger Rückfragen und mehr Automatik: schön, solange die Schlüssel sicher in der Schublade liegen.",
+  "fact": {
+    "value": "97 %",
+    "label": "der Berechtigungsfragen in Claude Code bestätigen Nutzer laut Anthropic ohne Änderung."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Anthropic",
+    "Claude Code",
+    "Auto-Modus",
+    "Berechtigungen",
+    "Google",
+    "Workspace Studio",
+    "Gemini",
+    "Automatisierung",
+    "npm",
+    "Lieferkette",
+    "Microsoft",
+    "Zugangsdaten",
+    "Entwicklung"
+  ],
+  "hero": {
+    "topic": "Claude Code startet ab 14. August im Auto-Modus, Google Workspace Studio füllt Gemini-Notizbücher automatisch, und eine Angriffswelle über npm-Pakete zwingt Entwickler zum Aufräumen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-07.svg",
+    "image_alt": "Titelbild der KI-News vom 07.08.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-07.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-07.html",
+  "items": [
+    {
+      "title": "Claude Code startet ab 14. August standardmäßig im Auto-Modus",
+      "summary": "Anthropic stellt für neue Claude-Code-Sitzungen in den Tarifen Pro, Max, Ultra und Team ab dem 14. August den Auto-Modus als Standard ein. Ein Prüfmodell bewertet jede Aktion und blockiert unumkehrbare, zerstörerische oder von außerhalb der Umgebung ausgehende Schritte, statt jedes Mal nachzufragen. Wer schon einen eigenen Standard gesetzt hat, behält ihn, Administratoren können den Modus abschalten.",
+      "why_it_matters": "Wer Claude Code im Betrieb oder über einen Dienstleister nutzt, bekommt weniger Rückfragen, aber auch weniger Kontrolle im Einzelfall. Legen Sie fest, ob der Modus für Produktivsysteme gelten soll, und lassen Sie Administratoren notfalls den Standard festschreiben. Anthropic rät bei riskanten Änderungen weiter zur manuellen Prüfung. Die genannten Quoten stammen vom Anbieter.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-07",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-07-1.svg",
+      "source": {
+        "name": "Claude Blog",
+        "url": "https://claude.com/blog/auto-mode-default-in-claude-code"
+      },
+      "sources": [
+        {
+          "name": "Claude Blog",
+          "url": "https://claude.com/blog/auto-mode-default-in-claude-code"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude Code",
+        "Auto-Modus",
+        "Berechtigungen"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Workspace Studio kann Gemini-Notizbücher automatisch mit Quellen füllen",
+      "summary": "Google hat für Workspace Studio einen neuen Schritt angekündigt, der Quellen automatisch zu Gemini-Notizbüchern hinzufügt. Als Quellen sind Text, Links zu Drive-Dateien sowie YouTube- und Web-Adressen möglich, der Schritt lässt sich in wiederkehrende Abläufe einbauen. Das Update gibt es für Business-Starter, Standard und Plus sowie für Enterprise-Editionen und wird seit dem 6. August schrittweise ausgerollt.",
+      "why_it_matters": "Wer ein Notizbuch zu Wettbewerbern, Förderprogrammen oder Branchennews pflegt, kann es künftig automatisch aktuell halten, statt Links von Hand einzufügen. Der Schritt ist standardmäßig an, wenn Gemini-Schritte in Ihrer Domain erlaubt sind. Prüfen Sie im Admin-Bereich, ob Sie das wollen, bevor Mitarbeitende Drive-Dateien in Abläufe einbinden.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-07",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-07-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/automatically-add-sources-to-your-Gemini-Notebooks-in-Workspace-Studio.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/automatically-add-sources-to-your-Gemini-Notebooks-in-Workspace-Studio.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace Studio",
+        "Gemini",
+        "Automatisierung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "ChainDrop: Über 400 npm-Pakete mit Passwort-Dieb verseucht",
+      "summary": "Microsofts Bedrohungsforscher melden eine Angriffswelle auf mehr als 400 Pakete der Entwicklerplattform npm. Die Schadsoftware läuft schon bei der Installation, sammelt Zugangsdaten für npm, GitHub und Cloud-Konten und verbreitet sich mit gestohlenen Schlüsseln selbst weiter. SecurityWeek nennt mehr als 2.200 vergiftete Versionen, auch Konfigurationsdateien von Claude und VS Code werden verändert.",
+      "why_it_matters": "Betroffen sind vor allem Firmen mit eigenen Webprojekten, Shops oder Agenturen, die mit Node.js arbeiten. Fragen Sie Ihren Entwickler, ob betroffene Versionen installiert wurden, und lassen Sie im Verdachtsfall Zugangsdaten erneuern und Build-Rechner neu aufsetzen. Microsoft empfiehlt außerdem, Paketversionen festzuschreiben und frisch veröffentlichte Versionen nicht sofort zu übernehmen.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-08-04",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-07-3.svg",
+      "source": {
+        "name": "Microsoft Security Blog",
+        "url": "https://microsoft.com/en-us/security/blog/2026/08/04/chaindrop-supply-chain-compromise-anatomy-self-propagating-worm"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Security Blog",
+          "url": "https://microsoft.com/en-us/security/blog/2026/08/04/chaindrop-supply-chain-compromise-anatomy-self-propagating-worm"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/over-400-npm-packages-infected-in-chaindrop-supply-chain-attack/"
+        }
+      ],
+      "tags": [
+        "npm",
+        "Lieferkette",
+        "Microsoft",
+        "Zugangsdaten",
+        "Entwicklung"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude Blog",
+      "url": "https://claude.com/blog/auto-mode-default-in-claude-code"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/08/automatically-add-sources-to-your-Gemini-Notebooks-in-Workspace-Studio.html"
+    },
+    {
+      "name": "Microsoft Security Blog",
+      "url": "https://microsoft.com/en-us/security/blog/2026/08/04/chaindrop-supply-chain-compromise-anatomy-self-propagating-worm"
+    },
+    {
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/over-400-npm-packages-infected-in-chaindrop-supply-chain-attack/"
+    }
+  ]
+}

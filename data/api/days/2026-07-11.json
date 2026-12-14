@@ -31,7 +31,8 @@
   "hero": {
     "topic": "Orca World-Model, OpenAI bei Deutsche Telekom und GitHub Copilot Code Review",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Samstag, 11.07.2026"
+    "image_alt": "Titelbild der KI-News vom 11.07.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-11.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-11.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-11.html",
@@ -62,7 +63,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2606.30534"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-11-1.svg"
     },
     {
       "title": "Deutsche Telekom nutzt OpenAI tiefer für Service, Workflows und Netzbetrieb",
@@ -86,7 +90,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/deutsche-telekom"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-11-2.svg"
     },
     {
       "title": "GitHub zeigt: Mehr Agenten-Werkzeuge können Code-Reviews erst einmal schlechter machen",
@@ -110,7 +117,10 @@
       "source": {
         "name": "GitHub Blog",
         "url": "https://github.blog/ai-and-ml/github-copilot/better-tools-made-copilot-code-review-worse-heres-how-we-actually-improved-it/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-11-3.svg"
     }
   ],
   "item_count": 3,
@@ -134,5 +144,7 @@
       "name": "GitHub Blog",
       "url": "https://github.blog/ai-and-ml/github-copilot/better-tools-made-copilot-code-review-worse-heres-how-we-actually-improved-it/"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 31
 }

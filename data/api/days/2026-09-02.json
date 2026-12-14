@@ -58,7 +58,8 @@
   "hero": {
     "topic": "AI wird operativer: Coding, Video, Office-Bilder, Sicherheit, Gesundheitsdaten, Browser-Inferenz und Agenten-Checks",
     "accent": "#14b8a6",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 02.09.2026"
+    "image_alt": "Titelbild der KI-News vom 02.09.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-02.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-02.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-02.html",
@@ -90,7 +91,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-02-1.svg"
     },
     {
       "title": "Gemini schaut Videos jetzt gezielter an, statt jedes Bild stur abzuklappern",
@@ -123,7 +127,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-02-2.svg"
     },
     {
       "title": "Google bringt Nano Banana in den Workspace-Alltag",
@@ -148,7 +155,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/products-and-platforms/products/workspace/google-pics/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-02-3.svg"
     },
     {
       "title": "OpenAI setzt bei Astra die Cybersecurity-Latte sichtbar höher",
@@ -177,7 +187,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/path-to-astra"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-02-4.svg"
     },
     {
       "title": "ChatGPT rückt näher an Klinikdaten, und damit an echte Verantwortung",
@@ -206,7 +219,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-02-5.svg"
     },
     {
       "title": "Hugging Face will lokale AI im Browser weniger zäh machen",
@@ -231,7 +247,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/webgpu-kernels"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-02-6.svg"
     },
     {
       "title": "Ein neues Benchmark fragt, ob Agenten ihre eigenen Bauteile verstehen",
@@ -256,7 +275,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2609.01600v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-02-7.svg"
     }
   ],
   "sources": [
@@ -304,5 +326,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2609.01600v1"
     }
-  ]
+  ],
+  "mood": "skeptical",
+  "issue": 84
 }

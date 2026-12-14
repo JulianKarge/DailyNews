@@ -36,7 +36,8 @@
   "hero": {
     "topic": "Enterprise-Produktivität, AI Safety und Medical AI",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 19.06.2026"
+    "image_alt": "Titelbild der KI-News vom 19.06.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-19.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-19.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-19.html",
@@ -71,7 +72,10 @@
         "Enterprise AI",
         "Productivity"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-19-1.svg"
     },
     {
       "title": "OpenAI erweitert ChatGPT Enterprise um Usage Analytics und Spend Controls",
@@ -99,7 +103,10 @@
         "Governance",
         "Enterprise AI"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-19-2.svg"
     },
     {
       "title": "OpenAI zeigt Beneficial-RL-Ansatz für robustere Modellverhalten",
@@ -131,7 +138,10 @@
         "Evaluation",
         "Research"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-19-3.svg"
     },
     {
       "title": "OpenAI beschreibt bessere Gesundheitsantworten in GPT-5.5 Instant",
@@ -159,7 +169,10 @@
         "Evaluation",
         "Safety"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-19-4.svg"
     },
     {
       "title": "OpenAI-Forschung unterstützt Diagnosen bei seltenen Kinderkrankheiten",
@@ -187,7 +200,10 @@
         "Research",
         "Diagnostics"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-19-5.svg"
     }
   ],
   "item_count": 5,
@@ -239,5 +255,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-19.md",
     "html_url": "pages/2026-06-19.html"
-  }
+  },
+  "mood": "calm",
+  "issue": 9
 }

@@ -36,7 +36,8 @@
   "hero": {
     "topic": "Coding-Automationen, Agenten-Evaluation und sichere Research-Workflows",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 21.06.2026"
+    "image_alt": "Titelbild der KI-News vom 21.06.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-21.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-21.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-21.html",
@@ -71,7 +72,10 @@
         "Developer Tools",
         "Remote Workflows"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-21-1.svg"
     },
     {
       "title": "GitHub beschreibt internen Analytics-Agenten für natürliche Datenfragen",
@@ -95,7 +99,10 @@
         "Enterprise AI",
         "Automation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-21-2.svg"
     },
     {
       "title": "Hugging Face zeigt Benchmarking offener Modelle auf eigenen Tools",
@@ -119,7 +126,10 @@
         "Tool Use",
         "Benchmarks"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-21-3.svg"
     },
     {
       "title": "MosaicLeaks untersucht Datenlecks bei Deep-Research-Agenten",
@@ -143,7 +153,10 @@
         "Enterprise AI",
         "Hugging Face"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-21-4.svg"
     },
     {
       "title": "GitHub erklärt Kontext-Handling und Model Routing in Copilot",
@@ -167,7 +180,10 @@
         "Developer Tools",
         "Cost Control"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-21-5.svg"
     }
   ],
   "item_count": 5,
@@ -207,5 +223,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-21.md",
     "html_url": "pages/2026-06-21.html"
-  }
+  },
+  "mood": "curious",
+  "issue": 11
 }

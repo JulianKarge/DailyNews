@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-17",
+  "date": "2026-10-17",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 17.10.2026",
+  "title": "Daily AI News, Samstag, 17.10.2026",
+  "issue": 129,
+  "dek": "Meta will in neuen Geschäftsbedingungen Inhalte von Unternehmensseiten automatisiert auslesen dürfen, und die Kultusministerkonferenz ergänzt KI-Kompetenzen im Rahmen für digitale Bildung.",
+  "summary": "Zwei Meldungen, die Betriebe indirekt betreffen: eine Änderung der Spielregeln bei Meta für alle mit Business-Konto und ein Bildungsrahmen, der festlegt, was künftige Beschäftigte über KI können sollen.",
+  "mood": "alert",
+  "ball_take": "Meta-Konto im Betrieb? Dann lohnt sich vor dem 30. Oktober ein Blick in die neuen Bedingungen.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Meta",
+    "Geschäftsbedingungen",
+    "robots.txt",
+    "Business-Konto",
+    "KMK",
+    "Schule",
+    "KI-Kompetenz",
+    "Ausbildung"
+  ],
+  "hero": {
+    "topic": "Meta will in neuen Geschäftsbedingungen Inhalte von Unternehmensseiten automatisiert auslesen dürfen, und die Kultusministerkonferenz ergänzt KI-Kompetenzen im Rahmen für digitale Bildung.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-17.svg",
+    "image_alt": "Titelbild der KI-News vom 17.10.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-17.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-17.html",
+  "items": [
+    {
+      "title": "Meta-Geschäftsbedingungen erlauben breites automatisiertes Auslesen von Websites",
+      "summary": "Nieman Lab berichtete am 17. Oktober über neue Geschäftsbedingungen von Meta für Unternehmenskonten, die ab dem 30. Oktober gelten. Meta darf danach Inhalte von Webseiten, die zu Produkten oder Diensten eines Kontos gehören, automatisiert erfassen. Das Wort Training wurde gestrichen, Rechtsexperten halten die Formulierung aber weiter für sehr weit. Eine Ablehnung ist vorher nicht vorgesehen.",
+      "why_it_matters": "Wenn Ihr Betrieb ein Facebook- oder Instagram-Geschäftskonto hat, gelten die Bedingungen ab dem 30. Oktober auch für Sie. Lesen Sie sie, prüfen Sie die robots.txt Ihrer Website, mit der Sie Crawlern Regeln geben, und klären Sie, welche Inhalte Meta nutzen soll. Meta sagt, robots.txt bleibe maßgeblich, rechtlich durchsetzbar ist das aber nicht.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-10-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-17-1.svg",
+      "source": {
+        "name": "Nieman Lab",
+        "url": "https://www.niemanlab.org/2026/10/legal-experts-warn-metas-new-terms-still-grant-broad-scraping-permissions-despite-language-changes/"
+      },
+      "sources": [
+        {
+          "name": "Nieman Lab",
+          "url": "https://www.niemanlab.org/2026/10/legal-experts-warn-metas-new-terms-still-grant-broad-scraping-permissions-despite-language-changes/"
+        }
+      ],
+      "tags": [
+        "Meta",
+        "Geschäftsbedingungen",
+        "robots.txt",
+        "Business-Konto"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Kultusministerkonferenz ergänzt KI-Kompetenzen im Rahmen für digitale Bildung",
+      "summary": "Die Bildungsministerkonferenz hat am 16. Oktober den KMK-Kompetenzrahmen Bildung in der digitalen Welt um KI-Inhalte ergänzt. Schülerinnen und Schüler sollen zum Beispiel KI-Inhalte kritisch bewerten, offenlegen, wenn sie KI genutzt haben, und Deepfakes erkennen. Der Rahmen orientiert sich an KI-Kompetenzvorgaben von OECD und EU-Kommission. Lehrkräfte erhalten Materialien.",
+      "why_it_matters": "Künftige Auszubildende bringen damit andere Grundkenntnisse mit. Für Ihren Betrieb heißt das: Sie können beim Vorstellungsgespräch nach Erfahrung mit KI fragen und Auszubildende gezielt einbinden. Für Ihr bestehendes Team gilt unabhängig davon die Schulungspflicht nach der EU-KI-Verordnung, die auch kleine Betriebe betrifft, die KI einsetzen.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-10-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-17-2.svg",
+      "source": {
+        "name": "Kultusministerkonferenz",
+        "url": "https://www.kmk.org/aktuelles/pressearchiv/mitteilung/was-schuelerinnen-und-schueler-im-umgang-mit-ki-koennen-sollen.html"
+      },
+      "sources": [
+        {
+          "name": "Kultusministerkonferenz",
+          "url": "https://www.kmk.org/aktuelles/pressearchiv/mitteilung/was-schuelerinnen-und-schueler-im-umgang-mit-ki-koennen-sollen.html"
+        }
+      ],
+      "tags": [
+        "KMK",
+        "Schule",
+        "KI-Kompetenz",
+        "Ausbildung"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Nieman Lab",
+      "url": "https://www.niemanlab.org/2026/10/legal-experts-warn-metas-new-terms-still-grant-broad-scraping-permissions-despite-language-changes/"
+    },
+    {
+      "name": "Kultusministerkonferenz",
+      "url": "https://www.kmk.org/aktuelles/pressearchiv/mitteilung/was-schuelerinnen-und-schueler-im-umgang-mit-ki-koennen-sollen.html"
+    }
+  ]
+}

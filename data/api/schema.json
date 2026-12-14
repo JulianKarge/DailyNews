@@ -2,12 +2,22 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://juliankarge.github.io/DailyNews/data/api/schema.json",
   "title": "KIFlowState Daily AI News API",
+  "description": "index.json is an 'index', latest.json and days/DATE.json are a 'day'. Days written before 2026-12-14 are in the old format: they have no ball_take, no fact and no published dates, their mood and item categories are inferred by the build, and a few of them lack summary, generated_at or sources. Consumers must treat mood, ball_take, fact, category, category_label, image, published, backfilled and issue as optional.",
   "type": "object",
   "oneOf": [
     { "$ref": "#/$defs/index" },
     { "$ref": "#/$defs/day" }
   ],
   "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "mood": {
+      "description": "Sets the expression of the ball mascot and the scene of the cover. happy: good news for users. curious: something new to try. amazed: a big step. skeptical: a claim to take with care. alert: a deadline, rule, price rise or risk. calm: a quiet day.",
+      "enum": ["happy", "curious", "amazed", "skeptical", "alert", "calm"]
+    },
+    "category": {
+      "description": "tools: features, plans and prices of products. rules: law, regulation, data protection. study: surveys, studies, numbers. models: new models and agents. security: incidents, fraud, risks. practice: how companies use it, funding, training.",
+      "enum": ["tools", "rules", "study", "models", "security", "practice"]
+    },
     "source": {
       "type": "object",
       "required": ["name", "url"],
@@ -23,7 +33,22 @@
       "properties": {
         "topic": { "type": "string" },
         "accent": { "type": "string" },
-        "image_alt": { "type": "string" }
+        "image": {
+          "description": "Derived. Cover of the day, 1200 x 630, https://juliankarge.github.io/DailyNews/covers/DATE.svg",
+          "type": "string",
+          "format": "uri"
+        },
+        "image_alt": { "description": "Derived. Alternative text for the cover.", "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "fact": {
+      "description": "Editorial, optional. One number taken from one of the day's cited sources.",
+      "type": "object",
+      "required": ["value", "label"],
+      "properties": {
+        "value": { "type": "string", "minLength": 1, "maxLength": 12 },
+        "label": { "type": "string", "minLength": 30, "maxLength": 140 }
       },
       "additionalProperties": false
     },
@@ -34,32 +59,81 @@
         "title": { "type": "string" },
         "summary": { "type": "string" },
         "why_it_matters": { "type": "string" },
-        "source": { "$ref": "#/$defs/source" },
+        "category": { "$ref": "#/$defs/category" },
+        "category_label": {
+          "description": "Derived. German label of the category.",
+          "enum": ["Werkzeuge", "Regeln und Recht", "Studien und Zahlen", "Modelle und Agenten", "Sicherheit", "Praxis"]
+        },
+        "published": {
+          "description": "Editorial. Date the main source was published. Not after the day and at most 5 days before it. Missing on old days.",
+          "$ref": "#/$defs/date"
+        },
+        "image": {
+          "description": "Derived. Picture of the item, 800 x 450, https://juliankarge.github.io/DailyNews/covers/DATE-N.svg with N from 1.",
+          "type": "string",
+          "format": "uri"
+        },
+        "source": { "description": "Derived. The main source, same as sources[0].", "$ref": "#/$defs/source" },
         "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
         "tags": { "type": "array", "items": { "type": "string" } },
         "confidence": { "enum": ["high", "medium", "low"] }
       },
       "additionalProperties": false
     },
-    "daySummary": {
+    "dayCore": {
+      "description": "Fields shared by an index entry and a full day.",
       "type": "object",
-      "required": ["id", "date", "weekday", "date_label", "title", "dek", "language", "status", "tags", "hero", "canonical_url", "web_url", "item_count", "source_count"],
+      "required": ["id", "date", "weekday", "date_label", "title", "dek", "language", "status", "tags", "hero", "canonical_url", "web_url"],
       "properties": {
         "id": { "type": "string" },
-        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "date": { "$ref": "#/$defs/date" },
         "weekday": { "type": "string" },
         "date_label": { "type": "string" },
         "title": { "type": "string" },
+        "issue": {
+          "description": "Derived. Running issue number, 1 is the oldest day in the feed. Recomputed when a day is inserted in the past.",
+          "type": "integer",
+          "minimum": 1
+        },
         "dek": { "type": "string" },
+        "summary": { "type": "string" },
+        "mood": { "$ref": "#/$defs/mood" },
+        "ball_take": {
+          "description": "Editorial. The mascot's one-line take on the day, 40 to 160 characters, shown as 'Kurz gesagt'. Missing on old days.",
+          "type": "string"
+        },
+        "backfilled": {
+          "description": "True on a day that was written after the fact. In a day file the key is only present when true; index entries always carry it.",
+          "type": "boolean"
+        },
         "language": { "const": "de" },
         "status": { "enum": ["published", "draft"] },
+        "generated_at": { "type": "string" },
         "tags": { "type": "array", "items": { "type": "string" } },
         "hero": { "$ref": "#/$defs/hero" },
         "canonical_url": { "type": "string", "format": "uri" },
-        "web_url": { "type": "string", "format": "uri" },
-        "item_count": { "type": "integer", "minimum": 0 },
-        "source_count": { "type": "integer", "minimum": 0 }
+        "web_url": { "type": "string", "format": "uri" }
       }
+    },
+    "daySummary": {
+      "description": "One entry of index.json. After a rebuild every entry has image, mood, issue, backfilled and categories; ball_take only on days in the current format.",
+      "allOf": [
+        { "$ref": "#/$defs/dayCore" },
+        {
+          "type": "object",
+          "required": ["item_count", "source_count"],
+          "properties": {
+            "item_count": { "type": "integer", "minimum": 0 },
+            "source_count": { "type": "integer", "minimum": 0 },
+            "image": { "description": "Same as hero.image.", "type": "string", "format": "uri" },
+            "categories": {
+              "description": "The categories of the day's items, in item order, each once.",
+              "type": "array",
+              "items": { "$ref": "#/$defs/category" }
+            }
+          }
+        }
+      ]
     },
     "index": {
       "type": "object",
@@ -70,29 +144,80 @@
         "title": { "type": "string" },
         "description": { "type": "string" },
         "language": { "const": "de" },
-        "updated_at": { "type": "string" },
+        "updated_at": { "description": "Time of the last build that changed the feed.", "type": "string" },
         "count": { "type": "integer", "minimum": 0 },
-        "latest_date": { "type": "string" },
+        "latest_date": { "$ref": "#/$defs/date" },
         "base_url": { "type": "string", "format": "uri" },
-        "days": { "type": "array", "items": { "$ref": "#/$defs/daySummary" } }
+        "days": {
+          "description": "Newest day first.",
+          "type": "array",
+          "items": { "$ref": "#/$defs/daySummary" }
+        }
       }
     },
     "day": {
+      "description": "A full day. Days in the current format always have issue, summary, mood, ball_take, generated_at, sources, hero.image and, on every item, category, category_label, published and image.",
       "allOf": [
-        { "$ref": "#/$defs/daySummary" },
+        { "$ref": "#/$defs/dayCore" },
         {
           "type": "object",
-          "required": ["schema_version", "summary", "generated_at", "items", "sources"],
+          "required": ["schema_version", "items"],
           "properties": {
             "schema_version": { "const": "1.0" },
-            "summary": { "type": "string" },
-            "generated_at": { "type": "string" },
-            "items": { "type": "array", "items": { "$ref": "#/$defs/item" } },
-            "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+            "fact": { "$ref": "#/$defs/fact" },
+            "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/item" } },
+            "sources": {
+              "description": "Derived. Every source of the day, each once. Four old days (2026-10-01, -03, -04, -12) use 'label' instead of 'name' here; the sources inside items always use 'name'.",
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  { "$ref": "#/$defs/source" },
+                  {
+                    "type": "object",
+                    "required": ["label", "url"],
+                    "properties": { "label": { "type": "string" }, "url": { "type": "string", "format": "uri" } }
+                  }
+                ]
+              }
+            },
             "legacy": { "type": "object" }
           }
         }
       ]
+    },
+    "editorDay": {
+      "description": "What an editor writes into data/api/days/DATE.json before the build. Exactly these fields; scripts/build_feed.py adds everything else and enforces the rules (lengths, plain text, freshness, no repeats).",
+      "type": "object",
+      "required": ["dek", "summary", "mood", "ball_take", "items"],
+      "properties": {
+        "dek": { "type": "string", "minLength": 60, "maxLength": 320 },
+        "summary": { "type": "string", "minLength": 60, "maxLength": 500 },
+        "mood": { "$ref": "#/$defs/mood" },
+        "ball_take": { "type": "string", "minLength": 40, "maxLength": 160 },
+        "fact": { "$ref": "#/$defs/fact" },
+        "backfilled": { "const": true },
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["title", "summary", "why_it_matters", "category", "published", "sources", "tags", "confidence"],
+            "properties": {
+              "title": { "type": "string", "minLength": 20, "maxLength": 100 },
+              "summary": { "type": "string", "minLength": 150, "maxLength": 600 },
+              "why_it_matters": { "type": "string", "minLength": 150, "maxLength": 600 },
+              "category": { "$ref": "#/$defs/category" },
+              "published": { "$ref": "#/$defs/date" },
+              "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/source" } },
+              "tags": { "type": "array", "minItems": 2, "maxItems": 6, "items": { "type": "string" } },
+              "confidence": { "enum": ["high", "medium"] }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
     }
   }
 }

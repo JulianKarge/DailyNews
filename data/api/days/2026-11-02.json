@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-02",
+  "date": "2026-11-02",
+  "weekday": "Montag",
+  "date_label": "Montag, 02.11.2026",
+  "title": "Daily AI News, Montag, 02.11.2026",
+  "issue": 145,
+  "dek": "Zum Digital-Gipfel meldet Bitkom, dass fast alle Unternehmen KI aus Deutschland bevorzugen, und die Bundesregierung nennt ihre KI-Ziele für 2030, darunter 55 Prozent KI-Einsatz im Mittelstand.",
+  "summary": "Beide Meldungen kommen vom Digital-Gipfel in Berlin und beschreiben, wohin Politik und Wirtschaft beim Thema KI wollen. Zwischen Wunsch und Alltag liegt allerdings noch ein Stück: Die Umfrage misst Präferenzen, die Ziele sind keine Pflichten.",
+  "mood": "calm",
+  "ball_take": "Viel Wunsch nach KI aus Deutschland, viele Ziele für 2030: Für Ihren Betrieb zählt, was heute im Vertrag steht.",
+  "fact": {
+    "value": "96 %",
+    "label": "der Unternehmen würden laut Bitkom bevorzugt KI von deutschen Anbietern nutzen (Befragung, 2. November)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Bitkom",
+    "Umfrage",
+    "Digitale Souveränität",
+    "KI-Anbieter",
+    "Bundesregierung",
+    "Digital-Gipfel",
+    "KI-Strategie",
+    "Mittelstand"
+  ],
+  "hero": {
+    "topic": "Zum Digital-Gipfel meldet Bitkom, dass fast alle Unternehmen KI aus Deutschland bevorzugen, und die Bundesregierung nennt ihre KI-Ziele für 2030, darunter 55 Prozent KI-Einsatz im Mittelstand.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-02.svg",
+    "image_alt": "Titelbild der KI-News vom 02.11.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-02.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-02.html",
+  "items": [
+    {
+      "title": "Bitkom: 96 Prozent der Unternehmen wollen am liebsten KI aus Deutschland",
+      "summary": "Zum Digital-Gipfel hat der Branchenverband Bitkom zwei repräsentative Umfragen mit 603 und 602 Unternehmen ab 20 Beschäftigten vorgestellt. 96 Prozent würden bevorzugt KI-Anwendungen deutscher Anbieter nutzen, für 87 Prozent spielt das Herkunftsland eine Rolle. Die Vorliebe für US-Anbieter fiel von 51 auf 41 Prozent, die für chinesische von 18 auf 12 Prozent. Allerdings würden 64 Prozent keine höheren Preise oder weniger Funktionen für deutsche KI akzeptieren.",
+      "why_it_matters": "Das Stimmungsbild zeigt, dass Herkunft und Datenhaltung beim Einkauf von KI zunehmend zählen, die Zahlungsbereitschaft ist aber begrenzt. Fragen Sie Anbieter nach Standort der Verarbeitung und Auftragsverarbeitungsvertrag, bevor Sie sich festlegen. Wählen Sie europäische Angebote, wenn sie für Ihre Aufgabe gleichwertig sind, und prüfen Sie nicht nur das Herkunftsland des Anbieters.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-11-02",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-02-1.svg",
+      "source": {
+        "name": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Digital-Gipfel-Unternehmen-wollen-KI-aus-Deutschland"
+      },
+      "sources": [
+        {
+          "name": "Bitkom",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/Digital-Gipfel-Unternehmen-wollen-KI-aus-Deutschland"
+        }
+      ],
+      "tags": [
+        "Bitkom",
+        "Umfrage",
+        "Digitale Souveränität",
+        "KI-Anbieter"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Bundesregierung nennt KI-Ziele für 2030: 55 Prozent im Mittelstand",
+      "summary": "Die KI-Taskforce der Bundesregierung hat am 2. November zum Digital-Gipfel ihren Bericht Deutschland als KI-Nation 2030 veröffentlicht. Bis 2030 sollen mindestens 80 Prozent der Großunternehmen und 55 Prozent der kleinen und mittleren Unternehmen KI einsetzen. Mehr als zehn Prozent der Wirtschaftsleistung sollen KI-basiert entstehen, 90 Prozent der Bundesbehörden sollen mindestens eine KI-Anwendung nutzen. Der Bericht bündelt 18 Maßnahmen mehrerer Ministerien.",
+      "why_it_matters": "Für den Mittelstand sind die Zahlen ein Richtwert, keine Pflicht und kein Förderversprechen. Entscheidend wird, welche Programme aus den 18 Maßnahmen konkret für Kompetenzen, Infrastruktur und Anwendungen entstehen. Verfolgen Sie die Förderangebote Ihres Landes und Ihrer Kammer, denn dort werden Schulungen und Pilotprojekte meist zuerst ausgeschrieben.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-11-02",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-02-2.svg",
+      "source": {
+        "name": "Bundesregierung",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/digital-gipfel-2026-2457634"
+      },
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/digital-gipfel-2026-2457634"
+        }
+      ],
+      "tags": [
+        "Bundesregierung",
+        "Digital-Gipfel",
+        "KI-Strategie",
+        "Mittelstand"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bitkom",
+      "url": "https://www.bitkom.org/Presse/Presseinformation/Digital-Gipfel-Unternehmen-wollen-KI-aus-Deutschland"
+    },
+    {
+      "name": "Bundesregierung",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/digital-gipfel-2026-2457634"
+    }
+  ]
+}

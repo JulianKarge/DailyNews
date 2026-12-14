@@ -41,7 +41,8 @@
   "hero": {
     "topic": "GPT-5.6-Preise, Grok Voice, ChatGPT für Forschung, LFM2.5-Encoder und Agenten-Evaluierung",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 30.07.2026"
+    "image_alt": "Titelbild der KI-News vom 30.07.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-30.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-30.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-30.html",
@@ -76,7 +77,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-30-1.svg"
     },
     {
       "title": "xAI schiebt Grok vom Textfenster in Stimme und App-Bau",
@@ -104,7 +108,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-30-2.svg"
     },
     {
       "title": "OpenAI gibt 100.000 Forschenden Zugang zu den stärksten ChatGPT-Modellen",
@@ -132,7 +139,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-30-3.svg"
     },
     {
       "title": "Lange Kontexte auf CPUs klingen langweilig, bis die Cloud-Rechnung kommt",
@@ -156,7 +166,10 @@
       "source": {
         "name": "Hugging Face / Liquid AI",
         "url": "https://huggingface.co/blog/LiquidAI/lfm2-5-encoders"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-30-4.svg"
     },
     {
       "title": "Neue Agenten-Studie fragt nüchtern: Können AI-Agenten wirklich AI-Forschung machen?",
@@ -180,7 +193,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2607.27191v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-30-5.svg"
     }
   ],
   "sources": [
@@ -216,5 +232,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2607.27191v1"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 50
 }

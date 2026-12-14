@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-12",
+  "date": "2026-09-12",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 12.09.2026",
+  "title": "Daily AI News, Samstag, 12.09.2026",
+  "issue": 94,
+  "dek": "Bitkom zeigt, welche KI-Anbieter deutsche Firmen nutzen, Google erleichtert den Umzug von Microsoft zu Workspace, und Gemini bekommt eine Desktop-App für Windows.",
+  "summary": "Ein Samstag zwischen Zahlen und Werkzeugen: Die Bitkom-Umfrage räumt mit dem Eindruck auf, chinesische Modelle spielten im Mittelstand eine Rolle. Google legt zugleich nach, wenn es um Wechsel und Alltag am Arbeitsplatz geht.",
+  "mood": "curious",
+  "ball_take": "ChatGPT vorn, Copilot dahinter, China kaum sichtbar: Die Zahlen sind klarer als so manche Debatte.",
+  "fact": {
+    "value": "76 %",
+    "label": "der KI nutzenden Firmen setzen ChatGPT ein, laut Bitkom-Umfrage unter 603 Unternehmen."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Bitkom",
+    "Umfrage",
+    "ChatGPT",
+    "Copilot",
+    "Gemini",
+    "Google",
+    "Workspace",
+    "Microsoft",
+    "Migration",
+    "Windows",
+    "Desktop-App"
+  ],
+  "hero": {
+    "topic": "Bitkom zeigt, welche KI-Anbieter deutsche Firmen nutzen, Google erleichtert den Umzug von Microsoft zu Workspace, und Gemini bekommt eine Desktop-App für Windows.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-12.svg",
+    "image_alt": "Titelbild der KI-News vom 12.09.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-12.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-12.html",
+  "items": [
+    {
+      "title": "Bitkom: ChatGPT, Copilot und Gemini dominieren, chinesische KI kaum genutzt",
+      "summary": "Laut einer Umfrage von Bitkom Research unter 603 Unternehmen mit mindestens 20 Beschäftigten nutzen unter den KI-Anwendern 76 Prozent ChatGPT, 35 Prozent Microsoft Copilot und 28 Prozent Gemini. Claude kommt auf 3 Prozent, DeepSeek auf 2 Prozent, Qwen auf 1 Prozent. Perplexity und Mistral nannte niemand.",
+      "why_it_matters": "Wer ein KI-Werkzeug für den Betrieb auswählt, bewegt sich damit in guter Gesellschaft, wenn er zu den großen drei greift, und kann auf Erfahrungen von Branchenkollegen zurückgreifen. Die Zahlen gelten nur für Firmen ab 20 Beschäftigten und erlauben Mehrfachnennungen. Kleine Unterschiede im niedrigen einstelligen Bereich sollten Sie nicht überbewerten.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-09-09",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-12-1.svg",
+      "source": {
+        "name": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/KI-aus-China-fuer-deutsche-Wirtschaft-kein-Thema"
+      },
+      "sources": [
+        {
+          "name": "Bitkom",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/KI-aus-China-fuer-deutsche-Wirtschaft-kein-Thema"
+        }
+      ],
+      "tags": [
+        "Bitkom",
+        "Umfrage",
+        "ChatGPT",
+        "Copilot",
+        "Gemini"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Workspace importiert Team und Daten aus Microsoft direkt bei der Einrichtung",
+      "summary": "Google hat eine vereinfachte Datenübernahme aus Microsoft für die Einrichtung von Workspace allgemein verfügbar gemacht. Übernommen werden E-Mails, OneDrive-Dateien, Kalendertermine, Kontakte und Aufgaben. Automatisch lassen sich bis zu 10 Microsoft-Nutzer importieren, für mehr verweist Google auf die Hilfeseite.",
+      "why_it_matters": "Für kleine Firmen, die von Microsoft 365 zu Google wechseln wollen, sinkt der Aufwand beim Umzug deutlich. Voraussetzung sind die abgeschlossene Domain-Bestätigung und die Umstellung der Mail-Weiterleitung. Die Hilfeseite bezeichnet die Funktion noch als Beta, planen Sie also einen Testlauf mit einem Postfach ein.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-11",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-12-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-team-and-data-from-Microsoft-to-Google-Workspace-during-setup.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-team-and-data-from-Microsoft-to-Google-Workspace-during-setup.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace",
+        "Microsoft",
+        "Migration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Gemini-App für Windows 10 und 11 ist verfügbar",
+      "summary": "Google hat eine Gemini-Desktop-App für Windows veröffentlicht. Mit Alt plus Leertaste öffnet sich Gemini über der aktuellen Arbeit. Die App kann Zusammenfassungen aus Gmail und Drive entwerfen und Bilder mit Nano Banana erzeugen. Heruntergeladen wird sie über gemini.google/desktop.",
+      "why_it_matters": "Wer ohnehin mit Workspace arbeitet, bekommt schnelle Hilfe, ohne den Browser zu wechseln. Die App ist für Organisationen mit aktiviertem Gemini standardmäßig an und folgt den Einstellungen für generative KI in der Admin-Konsole. Wenn Sie keine Daten aus Gmail und Drive über Gemini laufen lassen wollen, sollten Sie die Einstellung vorher prüfen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-11",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-12-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/the-gemini-desktop-app-is-now-available-for-Windows.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/the-gemini-desktop-app-is-now-available-for-Windows.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Windows",
+        "Desktop-App"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bitkom",
+      "url": "https://www.bitkom.org/Presse/Presseinformation/KI-aus-China-fuer-deutsche-Wirtschaft-kein-Thema"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-team-and-data-from-Microsoft-to-Google-Workspace-during-setup.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/the-gemini-desktop-app-is-now-available-for-Windows.html"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-09",
+  "date": "2026-11-09",
+  "weekday": "Montag",
+  "date_label": "Montag, 09.11.2026",
+  "title": "Daily AI News, Montag, 09.11.2026",
+  "issue": 152,
+  "dek": "OpenAI verkauft ChatGPT Enterprise jetzt auch über den AWS Marketplace, und Anthropic bringt mit Claude Fable 5.2 ein schnelleres Spitzenmodell zu 8 und 40 Dollar je Million Token.",
+  "summary": "Beide Meldungen betreffen den Einkauf von KI: wo man sie bucht und was sie pro Token kostet. Für kleine Betriebe sind die Preise und Wege der Anbieter ein Maßstab, auch wenn sie nicht selbst direkt Enterprise-Kunden werden.",
+  "mood": "calm",
+  "ball_take": "Neue Einkaufswege und ein neues Spitzenmodell: Vergleichen Sie Preis und Aufgabe, bevor Sie umsteigen.",
+  "fact": {
+    "value": "30 %",
+    "label": "schneller als Fable 5.1 liefert Claude Fable 5.2 laut Anthropic seine Ausgaben (Ankündigung vom 9. November)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT Enterprise",
+    "AWS",
+    "Einkauf",
+    "Anthropic",
+    "Claude Fable 5.2",
+    "Preise",
+    "Modelle"
+  ],
+  "hero": {
+    "topic": "OpenAI verkauft ChatGPT Enterprise jetzt auch über den AWS Marketplace, und Anthropic bringt mit Claude Fable 5.2 ein schnelleres Spitzenmodell zu 8 und 40 Dollar je Million Token.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-09.svg",
+    "image_alt": "Titelbild der KI-News vom 09.11.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-09.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-09.html",
+  "items": [
+    {
+      "title": "ChatGPT Enterprise lässt sich jetzt über den AWS Marketplace kaufen",
+      "summary": "OpenAI bietet ChatGPT Enterprise über den AWS Marketplace an, abgerechnet wird über Amazon. Laut PPC Land gibt es keinen öffentlichen Preis, Käufer fragen ein privates Angebot an. Berechtigte Ausgaben können auf bestehende AWS-Verpflichtungen angerechnet werden. Das Paket umfasst Chat, ChatGPT Work, Codex und Dots, OpenAI ist Auftragsverarbeiter und nennt AWS als Unterauftragnehmer. Welche Regionen Daten verarbeiten, nennt das Angebot nicht.",
+      "why_it_matters": "Wer ohnehin Verträge mit AWS hat, kann KI so über bestehende Budgets und Einkaufswege beziehen. Für den Datenschutz ist wichtig, dass die Region der Verarbeitung offen ist: Fragen Sie nach, wo Daten verarbeitet werden, und lassen Sie die Unterauftragnehmer in den Vertrag zur Auftragsverarbeitung aufnehmen. Für kleine Betriebe ohne Enterprise-Bedarf ändert sich nichts.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-09",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-09-1.svg",
+      "source": {
+        "name": "PPC Land",
+        "url": "https://ppc.land/aws-customers-can-now-buy-chatgpt-enterprise-against-cloud-commitments/"
+      },
+      "sources": [
+        {
+          "name": "PPC Land",
+          "url": "https://ppc.land/aws-customers-can-now-buy-chatgpt-enterprise-against-cloud-commitments/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT Enterprise",
+        "AWS",
+        "Einkauf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Anthropic stellt Claude Fable 5.2 vor, 30 Prozent schneller",
+      "summary": "Anthropic hat Claude Fable 5.2 und Claude Mythos 5.2 angekündigt. Fable 5.2 kostet über die Schnittstelle 8 Dollar je Million Eingabe-Token und 40 Dollar je Million Ausgabe-Token, liefert Ausgaben bis zu 30 Prozent schneller als Fable 5.1 und steht auf allen Plattformen bereit, auch bei Amazon, Google Cloud und Microsoft Azure. Ein optionaler Schnellmodus kostet das Doppelte. Mythos 5.2 ist nur für geprüfte Organisationen in Cybersicherheit und Biomedizin freigegeben.",
+      "why_it_matters": "Wer Claude über die Schnittstelle in eigene Abläufe einbindet, kann das neue Modell testen, achtet aber besser auf die Kosten: Ein Mehrpreis lohnt nur, wenn die Qualität bei Ihren Aufgaben messbar steigt. Für Abonnenten gibt es laut Anthropic für begrenzte Zeit zusätzliche Nutzung. Prüfen Sie vor dem Umstieg ein paar typische Aufgaben mit dem alten und dem neuen Modell.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-11-09",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-09-2.svg",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude Fable 5.2",
+        "Preise",
+        "Modelle"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "PPC Land",
+      "url": "https://ppc.land/aws-customers-can-now-buy-chatgpt-enterprise-against-cloud-commitments/"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2"
+    }
+  ]
+}

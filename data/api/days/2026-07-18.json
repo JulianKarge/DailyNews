@@ -39,7 +39,8 @@
   "hero": {
     "topic": "Kimi K3, Grok 4.5, AI-ROI und Security-Agent-Kosten",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Samstag, 18.07.2026"
+    "image_alt": "Titelbild der KI-News vom 18.07.2026: der KIFlowstate-Ball, wachsam",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-18.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-18.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-18.html",
@@ -67,7 +68,10 @@
       "source": {
         "name": "Moonshot AI / Kimi",
         "url": "https://www.kimi.com/blog/kimi-k3"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-18-1.svg"
     },
     {
       "title": "Grok 4.5 will weniger Chatbot sein und mehr Arbeitsmaschine",
@@ -96,7 +100,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news/grok-4-5"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-18-2.svg"
     },
     {
       "title": "OpenAI erinnert Unternehmen daran, dass AI keine Magiekasse ist",
@@ -125,7 +132,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/a-scorecard-for-the-ai-age"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-18-3.svg"
     },
     {
       "title": "Security-Agenten brauchen nicht nur Trefferquote, sondern ein Preisschild",
@@ -150,7 +160,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2607.15263v1"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-18-4.svg"
     }
   ],
   "sources": [
@@ -179,5 +192,7 @@
       "url": "https://arxiv.org/abs/2607.15263v1"
     }
   ],
-  "updated_at": "2026-07-18T11:28:38Z"
+  "updated_at": "2026-07-18T11:28:38Z",
+  "mood": "alert",
+  "issue": 38
 }

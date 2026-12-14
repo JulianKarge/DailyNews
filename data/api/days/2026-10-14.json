@@ -43,7 +43,8 @@
   "hero": {
     "topic": "AI wird greifbarer: Frontier-Modelle im Coding-Alltag, längere Video-Workflows, private On-Device-Agenten, Agenten-Training und EU-Produktivität",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 14.10.2026"
+    "image_alt": "Titelbild der KI-News vom 14.10.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-14.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-14.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-14.html",
@@ -74,7 +75,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-14-1.svg"
     },
     {
       "title": "AI-Video rutscht von der Demo in längere Creator-Formate",
@@ -98,7 +102,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/higgsfield-longer-videos-voice"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-14-2.svg"
     },
     {
       "title": "Private Agenten auf dem Gerät werden wieder ein ernstes Thema",
@@ -122,7 +129,10 @@
       "source": {
         "name": "Hugging Face / LiquidAI",
         "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-14-3.svg"
     },
     {
       "title": "Lange Agentenläufe brauchen Trainingsumgebungen, nicht nur größere Modelle",
@@ -146,7 +156,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2610.18868v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-14-4.svg"
     },
     {
       "title": "OpenAI rückt agentische AI als EU-Wirtschaftsthema nach vorn",
@@ -170,7 +183,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-14-5.svg"
     }
   ],
   "sources": [
@@ -198,5 +214,7 @@
       "name": "OpenAI News RSS",
       "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic"
     }
-  ]
+  ],
+  "mood": "curious",
+  "issue": 126
 }

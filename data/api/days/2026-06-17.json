@@ -41,7 +41,8 @@
   "hero": {
     "topic": "Modelle, Agenten & AI-Produktivität",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 17.06.2026"
+    "image_alt": "Titelbild der KI-News vom 17.06.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-17.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-17.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-17.html",
@@ -67,7 +68,10 @@
         "Model Releases",
         "Governance"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-17-1.svg"
     },
     {
       "title": "DeepSeek bewirbt V4 Preview mit stärkerem Reasoning und verbesserten Agentenfähigkeiten",
@@ -90,7 +94,10 @@
         "Agents",
         "API"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-17-2.svg"
     },
     {
       "title": "xAI bringt Grok in Microsoft PowerPoint",
@@ -113,7 +120,10 @@
         "Productivity",
         "Creator Tools"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-17-3.svg"
     },
     {
       "title": "xAI aktualisiert Grok Imagine mit schnellerer Videoerzeugung",
@@ -140,7 +150,10 @@
         "Creator Tools",
         "Generative AI"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-17-4.svg"
     },
     {
       "title": "Mistral positioniert Vibe for code als Coding-Agent für Terminal, IDE und Hintergrundaufgaben",
@@ -167,7 +180,10 @@
         "Automation",
         "Agents"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-17-5.svg"
     },
     {
       "title": "Qwen3Guard erweitert Qwen um Safety-Prüfung für laufende Token-Streams",
@@ -194,7 +210,10 @@
         "Open Models",
         "Moderation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-17-6.svg"
     },
     {
       "title": "Z.ai hebt GLM-5 als agentenorientiertes Basismodell hervor",
@@ -217,7 +236,10 @@
         "Agents",
         "Coding"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-17-7.svg"
     }
   ],
   "item_count": 7,
@@ -269,5 +291,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-17.md",
     "html_url": "pages/2026-06-17.html"
-  }
+  },
+  "mood": "calm",
+  "issue": 7
 }

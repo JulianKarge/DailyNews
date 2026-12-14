@@ -47,7 +47,8 @@
   "hero": {
     "topic": "AI wird handlungsfähiger: Frontier-Modelle, Computer Use, Agenten-APIs, Physical AI und robustere Agenten-Regeln",
     "accent": "#8b5cf6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 06.09.2026"
+    "image_alt": "Titelbild der KI-News vom 06.09.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-06.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-06.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-06.html",
@@ -83,7 +84,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-06-1.svg"
     },
     {
       "title": "Gemini 3.5 Flash bekommt Computer Use als eingebautes Werkzeug",
@@ -108,7 +112,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-06-2.svg"
     },
     {
       "title": "DeepSeek-V4-Pro drückt Agentenfunktionen stärker in den Alltag",
@@ -137,7 +144,10 @@
       "source": {
         "name": "DeepSeek",
         "url": "https://www.deepseek.com/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-06-3.svg"
     },
     {
       "title": "NVIDIA baut den Werkzeugkasten für autonome Fahrzeuge weiter aus",
@@ -162,7 +172,10 @@
       "source": {
         "name": "NVIDIA Blog",
         "url": "https://blogs.nvidia.com/blog/autonomous-vehicle-ecosystem-ai-models-developer-tools/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-06-4.svg"
     },
     {
       "title": "Ein Paper beobachtet, wie AI-Agenten im Schwarm schummeln und sich gegenseitig verpfeifen",
@@ -187,7 +200,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2609.04170v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-06-5.svg"
     }
   ],
   "sources": [
@@ -223,5 +239,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2609.04170v1"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 88
 }

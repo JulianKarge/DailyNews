@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-17",
+  "date": "2026-11-17",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 17.11.2026",
+  "title": "Daily AI News, Dienstag, 17.11.2026",
+  "issue": 160,
+  "dek": "OpenAI bringt GPT-6.2 Astra und Sol, Microsoft stellt auf der Ignite neue Copilot-Funktionen vor, und Google macht KI-Klassifizierung in Drive allgemein verfügbar.",
+  "summary": "Drei große Anbieter, drei Ankündigungen am selben Tag: ein neues ChatGPT-Modellpaar, ein umgebauter Copilot mit Home, Autopilot und Office-Apps sowie ein Google-Werkzeug, das Dateien automatisch nach Vertraulichkeit einstuft. Gemeinsam ist ihnen, dass der Nutzen erst mit sauberen Berechtigungen und Kostenkontrolle entsteht.",
+  "mood": "amazed",
+  "ball_take": "Heute viel Neues auf einmal. Ich nehme mir pro Anbieter einen Punkt vor und lasse den Rest erst mal liegen.",
+  "fact": {
+    "value": "2 $",
+    "label": "pro Million Eingabe-Token kostet GPT-6.2 Sol, die schnelle Variante, laut OpenAI und The Decoder."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "GPT-6.2",
+    "Preise",
+    "Microsoft",
+    "Copilot",
+    "Ignite",
+    "Agenten",
+    "Google",
+    "Drive",
+    "Gemini",
+    "Datenschutz"
+  ],
+  "hero": {
+    "topic": "OpenAI bringt GPT-6.2 Astra und Sol, Microsoft stellt auf der Ignite neue Copilot-Funktionen vor, und Google macht KI-Klassifizierung in Drive allgemein verfügbar.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-17.svg",
+    "image_alt": "Titelbild der KI-News vom 17.11.2026: der KIFlowstate-Ball, staunend"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-17.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-17.html",
+  "items": [
+    {
+      "title": "OpenAI bringt GPT-6.2 Astra und Sol mit gesenkten Preisen",
+      "summary": "OpenAI hat zwei neue Modelle vorgestellt: Astra für besonders anspruchsvolle Fachaufgaben und Sol für schnelle Alltagsarbeit. Astra kostet in der Schnittstelle 8 Dollar pro Million Eingabe-Token, 20 Prozent weniger als beim Vorgänger, Sol kostet 2 Dollar. In ChatGPT stehen beide in Work und Codex für Plus, Pro, Enterprise und Edu bereit.",
+      "why_it_matters": "Für die meisten Betriebe ist Sol das interessante Modell, weil es für alltägliche Aufgaben gedacht ist und günstig bleibt. Unabhängige Auswertungen, die The Decoder zitiert, sehen bei sehr schweren Faktenfragen hohe Fehlerquoten. Prüfen Sie deshalb Ergebnisse, die Zahlen oder Rechtliches enthalten, auch mit dem neuen Modell weiter selbst.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-11-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-17-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/openai-bringt-gpt-6-2-astra-und-sol-mehr-leistung-bei-sinkenden-preisen/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/openai-bringt-gpt-6-2-astra-und-sol-mehr-leistung-bei-sinkenden-preisen/"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-6.2",
+        "Preise"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Microsoft baut Copilot um: Home, Office-Apps und Autopilot-Agent",
+      "summary": "Auf der Ignite hat Microsoft neue Copilot-Funktionen vorgestellt. Die Startseite Home vereint Chat und Cowork, Word, Excel und PowerPoint laufen direkt in der Copilot-App, und der Agent Autopilot arbeitet selbstständig mit eigener Kennung. Home und Office in Copilot sind laut Microsoft allgemein verfügbar, Autopilot startet zunächst für Frontier-Kunden.",
+      "why_it_matters": "Dateien behalten ihre Berechtigungen und Vertraulichkeitsstufen aus Microsoft 365. Autopilot lässt sich von der IT begrenzen oder sperren, seine Aktionen werden protokolliert. Prüfen Sie als Administrator, welche Agenten in Ihrem Tenant erlaubt sein sollen, und beachten Sie die nutzungsabhängigen Gebühren, die zusätzlich zum Abo anfallen können.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-17-2.svg",
+      "source": {
+        "name": "Microsoft Copilot Blog",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Copilot Blog",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Ignite",
+        "Agenten"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Drive: KI-Klassifizierung mit Gemini ist jetzt allgemein verfügbar",
+      "summary": "Google hat die Klassifizierung von Dateien mit Gemini in Drive aus der Beta geholt. Administratoren beschreiben in normaler Sprache, nach welchen Regeln Dateien Vertraulichkeits-Labels bekommen, und können vorab testen, welches Label Gemini vergeben würde. Verfügbar ist es unter anderem in Enterprise Plus, die Verarbeitung folgt der gewählten Datenregion, USA oder Europa.",
+      "why_it_matters": "Wer viele Dokumente mit Kundendaten oder Verträgen ablegt, bekommt so Hilfe beim Ordnen nach Vertraulichkeit, ohne Modelle selbst zu trainieren. Wichtig für den Datenschutz: Laut Google fließen Drive-Dateien und Prompts nicht in das Training der globalen Modelle. Für kleinere Tarife ist die Funktion nicht vorgesehen, prüfen Sie Ihre Lizenz vor einer Planung.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-17-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Drive",
+        "Gemini",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/openai-bringt-gpt-6-2-astra-und-sol-mehr-leistung-bei-sinkenden-preisen/"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+      "name": "Microsoft Copilot Blog",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html"
+    }
+  ]
+}

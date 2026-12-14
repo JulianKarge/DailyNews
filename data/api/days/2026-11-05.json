@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-05",
+  "date": "2026-11-05",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 05.11.2026",
+  "title": "Daily AI News, Donnerstag, 05.11.2026",
+  "issue": 148,
+  "dek": "Google senkt den Preis für sein Videomodell Gemini Omni 1.2 Flash um 30 Prozent und verlängert die Clips auf 15 Sekunden, und Mistral baut Studio zur Plattform für Agenten, Workflows und Apps aus.",
+  "summary": "Beide Anbieter machen aus Einzelmodellen Werkzeuge für den Betrieb: Google bei Videos für Werbung und Social Media, Mistral bei Automatisierungen, die sich auch im eigenen Netz betreiben lassen.",
+  "mood": "curious",
+  "ball_take": "Kürzere Wege zu Video und zu Agenten im eigenen Netz: Heute lohnt sich ein Blick, was sich davon in Ihrem Betrieb rechnet.",
+  "fact": {
+    "value": "0,07 $",
+    "label": "pro Sekunde kostet 720p-Video mit Gemini Omni 1.2 Flash, 30 Prozent weniger als zuvor (Google, 5. November)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Gemini Omni",
+    "Video",
+    "Preise",
+    "Mistral",
+    "Studio",
+    "Agenten",
+    "Europa"
+  ],
+  "hero": {
+    "topic": "Google senkt den Preis für sein Videomodell Gemini Omni 1.2 Flash um 30 Prozent und verlängert die Clips auf 15 Sekunden, und Mistral baut Studio zur Plattform für Agenten, Workflows und Apps aus.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-05.svg",
+    "image_alt": "Titelbild der KI-News vom 05.11.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-05.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-05.html",
+  "items": [
+    {
+      "title": "Gemini Omni 1.2 Flash: 15-Sekunden-Videos und 30 Prozent weniger Preis",
+      "summary": "Google hat das Videomodell Gemini Omni 1.2 Flash vorgestellt. Es erzeugt und bearbeitet Videos bis 15 Sekunden statt bisher 10, die Dauer lässt sich in Ein-Sekunden-Schritten von 3 bis 15 Sekunden einstellen. Der Preis liegt bei 0,07 Dollar je Sekunde für 720p, 30 Prozent unter Omni 1.1. Das Modell steht über die Gemini-Schnittstelle und Google Cloud bereit, in Google Vids sind 15-Sekunden-Clips für Konten ohne Zusatzkosten nutzbar.",
+      "why_it_matters": "Kurze Produktclips oder Erklärvideos für Social Media lassen sich damit günstiger erzeugen, ein 15-Sekunden-Clip in 720p kostet rechnerisch gut einen Dollar. Die Ausgaben tragen ein unsichtbares SynthID-Wasserzeichen. Kennzeichnen Sie KI-erzeugte Videos in der Werbung deutlich und prüfen Sie Gesichter, Marken und Logos, bevor Sie etwas veröffentlichen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-05",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-05-1.svg",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini Omni",
+        "Video",
+        "Preise"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Mistral Studio bekommt verwaltete Agenten, Workflows und Apps",
+      "summary": "Mistral hat Studio um verwaltete Agenten, einen Workflow-Baukasten, gehostete Apps mit Anmeldung und Zugriffskontrolle sowie Auswertungen für Tests ergänzt. Laut den Versionshinweisen gelten die Neuerungen vom 5. November. Studio läuft bei Mistral, in der eigenen Cloud, im eigenen privaten Netz oder auf eigenen Servern. Die Agenten-Funktionen sind laut der Dokumentation in öffentlicher Vorschau.",
+      "why_it_matters": "Für Betriebe, die Daten nicht an US-Dienste geben wollen, ist ein europäischer Anbieter mit Betrieb im eigenen Netz interessant. Weil die Funktionen noch in Vorschau sind, können sich Schnittstellen ändern, und für den Einsatz braucht es Entwicklerwissen. Planen Sie eher einen Pilotversuch mit einem klar umrissenen Prozess als den Einsatz im Tagesgeschäft.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-05",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-05-2.svg",
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/build-with-studio/"
+      },
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/build-with-studio/"
+        },
+        {
+          "name": "Mistral Dokumentation",
+          "url": "https://docs.mistral.ai/studio/agents/overview"
+        }
+      ],
+      "tags": [
+        "Mistral",
+        "Studio",
+        "Agenten",
+        "Europa"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/build-with-studio/"
+    },
+    {
+      "name": "Mistral Dokumentation",
+      "url": "https://docs.mistral.ai/studio/agents/overview"
+    }
+  ]
+}

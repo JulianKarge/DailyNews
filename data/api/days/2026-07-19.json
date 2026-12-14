@@ -40,7 +40,8 @@
   "hero": {
     "topic": "Video-World-Models, Teen-Safety, Prompt-Betrieb und Such-Agenten",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 19.07.2026"
+    "image_alt": "Titelbild der KI-News vom 19.07.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-19.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-19.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-19.html",
@@ -72,7 +73,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/google-deepmind-argues-video-generators-already-contain-the-world-models-computer-vision-has-been-missing/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-19-1.svg"
     },
     {
       "title": "OpenAI will Teenager nicht aus AI aussperren, sondern mit Leitplanken hineinlassen",
@@ -101,7 +105,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/why-teens-deserve-access-safe-ai"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-19-2.svg"
     },
     {
       "title": "Mistral behandelt Prompts endlich wie etwas, das man nicht in Slack verlieren sollte",
@@ -126,7 +133,10 @@
       "source": {
         "name": "Mistral AI",
         "url": "https://mistral.ai/news/manage-prompts-and-skills-in-studio/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-19-3.svg"
     },
     {
       "title": "Agenten brauchen ein Gedächtnis dafür, wo sie schon gesucht haben",
@@ -151,7 +161,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2607.15257v1"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-19-4.svg"
     }
   ],
   "sources": [
@@ -180,5 +193,7 @@
       "url": "https://arxiv.org/abs/2607.15257v1"
     }
   ],
-  "updated_at": "2026-07-19T10:26:50Z"
+  "updated_at": "2026-07-19T10:26:50Z",
+  "mood": "curious",
+  "issue": 39
 }

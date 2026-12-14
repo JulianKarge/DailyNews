@@ -15,3 +15,11 @@ body { background: radial-gradient(circle at 20% 0%, rgba(59,130,246,.18), trans
 .digest-body a { color: var(--blue-dark); font-weight: 800; }
 .digest-body ul { padding-left: 1.2rem; }
 @media (max-width: 760px) { .day-hero { grid-template-columns: 1fr; } }
+
+/* Day pages written by scripts/build_feed.py since 2026-12-14: cover, ball take, fact, item pictures */
+.day-cover, .item-cover { display: block; width: 100%; max-width: 940px; height: auto; margin: 0 auto 20px; border-radius: 24px; border: 1px solid #D9E1F2; }
+.item-cover { max-width: 520px; margin: 28px 0 12px; border-radius: 16px; }
+.ball-take { margin: 16px 0 0; padding: 14px 18px; border-radius: 16px; background: #F4F7FF; border: 1px solid #D9E1F2; color: #0E1A33; }
+.fact { margin: 12px 0 0; color: #5A6478; }
+.fact strong { color: #3369F2; font-size: 1.4em; margin-right: 8px; }
+.category { margin: 0; color: #3369F2; font-weight: 800; font-size: 14px; }

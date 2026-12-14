@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-30",
+  "date": "2026-09-30",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 30.09.2026",
+  "title": "Daily AI News, Mittwoch, 30.09.2026",
+  "issue": 112,
+  "dek": "OpenAI schult Berater für kleine Betriebe in den USA und legt einen Bericht zur KI-Nutzung vor, Google führt Skills in Gemini ein, und die Docs-, Sheets- und Slides-Schnittstellen unterstützen Kommentare.",
+  "summary": "Kleine Firmen und ihre Werkzeuge stehen heute im Mittelpunkt: neue Daten zur Nutzung, wiederverwendbare Anweisungen für Gemini und mehr Automatisierung rund um Dokumente.",
+  "mood": "happy",
+  "ball_take": "Kleine Betriebe nutzen mehr KI-Agenten, als man denkt. Und Gemini bekommt wiederverwendbare Skills.",
+  "fact": {
+    "value": "2/3",
+    "label": "der Ausgabe-Token kleiner Firmen entfielen im August auf Agenten, im April war es ein Drittel (OpenAI-Bericht)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "Kleinunternehmen",
+    "Weiterbildung",
+    "ChatGPT",
+    "Google",
+    "Gemini",
+    "Skills",
+    "Gems",
+    "Workspace",
+    "Docs",
+    "API",
+    "Automatisierung"
+  ],
+  "hero": {
+    "topic": "OpenAI schult Berater für kleine Betriebe in den USA und legt einen Bericht zur KI-Nutzung vor, Google führt Skills in Gemini ein, und die Docs-, Sheets- und Slides-Schnittstellen unterstützen Kommentare.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-30.svg",
+    "image_alt": "Titelbild der KI-News vom 30.09.2026: der KIFlowstate-Ball, gut gelaunt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-30.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-30.html",
+  "items": [
+    {
+      "title": "OpenAI und US-Gründerzentren schulen Berater für kleine Betriebe",
+      "summary": "OpenAI arbeitet mit America's SBDC zusammen, dem US-Netzwerk der Beratungsstellen für kleine Unternehmen. In einer Pilotphase sollen rund 150 Berater geschult und mindestens 1.000 Betriebe in Workshops erreicht werden. Dazu legt OpenAI einen Bericht über die Nutzung durch kleine Firmen weltweit vor.",
+      "why_it_matters": "Das Programm gilt nur für die USA, die Daten im Bericht zeigen aber, wohin sich kleine Betriebe bewegen: In Finanzen, Lieferkette, Recht und Marketing nutzen sie Agenten deutlich häufiger als große Firmen. Prüfen Sie, ob Ihre Kammer oder ein Verband ähnliche Workshops anbietet, und nehmen Sie eine echte Alltagsaufgabe mit.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-09-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-30-1.svg",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Kleinunternehmen",
+        "Weiterbildung",
+        "ChatGPT"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google führt Skills in Gemini und Workspace ein, Gems werden abgelöst",
+      "summary": "Google stellt Skills vor: wiederverwendbare Anweisungen, die Gemini steuern, im Chat mehrere Skills kombinierbar machen und den offenen Standard SKILL.md nutzen. Skills werden in der Gemini-App und in Workspace getrennt angelegt. Gems sollen schrittweise durch Skills ersetzt werden, in Workspace Studio lassen sich keine neuen Ask-a-Gem-Schritte mehr anlegen.",
+      "why_it_matters": "Wenn Ihr Team Gems für wiederkehrende Aufgaben nutzt, sollten Sie diese Anweisungen sichern und für Skills neu aufbauen. Bestehende Ask-a-Gem-Abläufe laufen vorerst weiter, Administratoren sollen laut Google vor einer Umstellung mindestens 30 Tage vorab informiert werden. Workspace-Skills gelten nur für Nutzer ab 18 Jahren.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-30-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Skills",
+        "Gems",
+        "Workspace"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Docs-, Sheets- und Slides-API unterstützen Kommentare und Änderungsvorschläge",
+      "summary": "Google hat Kommentare in den Schnittstellen für Docs, Sheets und Slides freigegeben, und die Docs-API kann zusätzlich Änderungsvorschläge anlegen. Automatisierte Werkzeuge können Vorschläge machen, die ein Mensch prüft, statt direkt im Text zu ändern. Kommentare in den MCP-Servern bleiben in der Entwicklervorschau.",
+      "why_it_matters": "Für Agenturen und Betriebe mit eigenen Abläufen ist das ein sauberer Weg, KI Korrekturen vorschlagen zu lassen, ohne dass Originaltexte überschrieben werden. Das Rollout läuft in Stufen und kann bis zu 15 Tage dauern. Fragen Sie Ihren Entwickler, ob bestehende Automatisierungen davon profitieren.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-30-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/programmatic-comment-and-suggestion.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/programmatic-comment-and-suggestion.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Docs",
+        "API",
+        "Automatisierung"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/programmatic-comment-and-suggestion.html"
+    }
+  ]
+}

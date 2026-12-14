@@ -36,7 +36,8 @@
   "hero": {
     "topic": "AI-Security, Long-Running Agents, Gemini-API und Open-Source-Automation",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 23.06.2026"
+    "image_alt": "Titelbild der KI-News vom 23.06.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-23.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-23.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-23.html",
@@ -67,7 +68,10 @@
         "Open Source",
         "Coding Agents"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-23-1.svg"
     },
     {
       "title": "xAI führt /goal für länger laufende Grok-Build-Aufgaben ein",
@@ -91,7 +95,10 @@
         "Grok Build",
         "Long-running Tasks"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-23-2.svg"
     },
     {
       "title": "Google macht die Interactions API zum Standard für Gemini-Apps und Agenten",
@@ -119,7 +126,10 @@
         "Developer Tools",
         "API"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-23-3.svg"
     },
     {
       "title": "Hugging Face zeigt PR-Triage mit lokalen Modellen",
@@ -143,7 +153,10 @@
         "Agents",
         "Code Review"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-23-4.svg"
     },
     {
       "title": "Hugging Face automatisiert wöchentliche Hub-Releases mit Human-in-the-Loop",
@@ -167,7 +180,10 @@
         "Developer Workflow",
         "CI/CD"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-23-5.svg"
     }
   ],
   "item_count": 5,
@@ -207,5 +223,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-23.md",
     "html_url": "pages/2026-06-23.html"
-  }
+  },
+  "mood": "happy",
+  "issue": 13
 }

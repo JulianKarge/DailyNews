@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "weekday": "Montag",
+  "date_label": "Montag, 14.12.2026",
+  "title": "Daily AI News, Montag, 14.12.2026",
+  "issue": 187,
+  "dek": "n8n bringt seine KI-Agenten in Microsoft Teams und WhatsApp, Microsoft lässt Copilot über Konnektoren in andere Systeme schreiben, und der Bitkom legt einen Leitfaden für KI-Agenten in der Personalarbeit vor.",
+  "summary": "Heute geht es dreimal um KI-Agenten, die nicht mehr nur antworten, sondern in Ihren Werkzeugen handeln. Umso wichtiger wird die Frage, wer was freigibt und an welcher Stelle ein Mensch draufschaut.",
+  "mood": "curious",
+  "ball_take": "Agenten dürfen jetzt in Teams mitreden und in Firmendaten schreiben. Ich würde ihnen am Anfang trotzdem über die Schulter schauen.",
+  "fact": {
+    "value": "11 %",
+    "label": "der Unternehmen in Deutschland haben laut Bitkom bereits KI-Agenten im Einsatz."
+  },
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "n8n",
+    "Agenten",
+    "Microsoft Teams",
+    "WhatsApp",
+    "Microsoft",
+    "Copilot",
+    "Konnektoren",
+    "Administration",
+    "Bitkom",
+    "Personal",
+    "Leitfaden"
+  ],
+  "hero": {
+    "topic": "n8n bringt seine KI-Agenten in Microsoft Teams und WhatsApp, Microsoft lässt Copilot über Konnektoren in andere Systeme schreiben, und der Bitkom legt einen Leitfaden für KI-Agenten in der Personalarbeit vor.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-14.svg",
+    "image_alt": "Titelbild der KI-News vom 14.12.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-14.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-14.html",
+  "items": [
+    {
+      "title": "n8n bringt seine KI-Agenten in Microsoft Teams und WhatsApp",
+      "summary": "Der Automatisierungsanbieter n8n hat am 14. Dezember drei neue Kanäle für seine KI-Agenten vorgestellt: Microsoft Teams, WhatsApp und eine Schnittstelle für eigene Anwendungen. Ein Agent nutzt laut n8n in jedem Kanal dieselben Werkzeuge, dasselbe Wissen und dieselben Freigaberegeln. Die Agenten selbst führt n8n noch als Vorschau, die geführte Einrichtung für Teams ist in Version 3.6 als Beta enthalten.",
+      "why_it_matters": "Wenn Sie n8n schon nutzen, kann ein Agent dort arbeiten, wo Team und Kunden ohnehin schreiben. Planen Sie die Voraussetzungen ein: Für Teams brauchen Sie ein Azure-Abonnement und die Zustimmung Ihres Microsoft-Administrators, für WhatsApp ein Unternehmensportfolio bei Meta und eine Nummer, die noch nicht in WhatsApp genutzt wird. Betreiben Sie n8n selbst, muss es über eine öffentliche HTTPS-Adresse erreichbar sein. Was WhatsApp-Nachrichten kosten, legt Meta fest.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-14",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-14-1.svg",
+      "source": {
+        "name": "n8n Blog",
+        "url": "https://blog.n8n.io/agent-channels/"
+      },
+      "sources": [
+        {
+          "name": "n8n Blog",
+          "url": "https://blog.n8n.io/agent-channels/"
+        }
+      ],
+      "tags": [
+        "n8n",
+        "Agenten",
+        "Microsoft Teams",
+        "WhatsApp"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Copilot darf über Konnektoren jetzt auch in andere Systeme schreiben",
+      "summary": "Microsoft hat am 10. Dezember sein Konnektoren-Update für November veröffentlicht. Konnektoren verbinden Copilot mit anderer Software. Neu ist, dass Copilot darüber in Copilot Chat und Cowork Einträge anlegen, ändern und löschen kann. Jede Aktion prüfen Sie und geben sie frei, bevor sie ausgeführt wird. Dazu kommen 22 neue Konnektoren, 17 davon für den Rechtsbereich, und eine Salesforce-Anbindung als öffentliche Vorschau.",
+      "why_it_matters": "Damit wird aus dem Nachschlagen ein Eingreifen in Ihre Systeme. Klären Sie mit Ihrem Administrator, welche Konnektoren bei Ihnen überhaupt nutzbar sein sollen: Laut Microsoft lassen sich alle auf einmal sperren, dann einzeln einschalten und zunächst nur für eine kleine Gruppe ausrollen. Welche Lizenz nötig ist und ob alles schon in Europa bereitsteht, steht in dem Beitrag nicht.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-10",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-14-2.svg",
+      "source": {
+        "name": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Copilot Blog",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Konnektoren",
+        "Administration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Bitkom legt Leitfaden für KI-Agenten in der Personalarbeit vor",
+      "summary": "Der Digitalverband Bitkom hat am 11. Dezember den Leitfaden „KI-Agenten in der Personalarbeit“ veröffentlicht, er steht kostenlos zum Download bereit. Er behandelt Einsatzfelder von Recruiting und Bewerberauswahl über Weiterbildung und Mitarbeiterbetreuung bis zur Personalplanung. Laut Bitkom haben 11 Prozent der Unternehmen in Deutschland solche Agenten bereits im Einsatz, 57 Prozent planen das oder diskutieren darüber. In der Personalarbeit setzen bisher 5 Prozent der Unternehmen KI ein.",
+      "why_it_matters": "Der Bitkom nennt das Personalwesen einen sensiblen Bereich. Wenn Sie dort KI einsetzen wollen, etwa in der Bewerberauswahl oder der Mitarbeiterbetreuung, gibt Ihnen der Leitfaden eine Orientierung, bevor Sie ein Werkzeug auswählen. Die Zahlen zeigen auch: Wer jetzt erst prüft, ist nicht spät dran.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-12-11",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-14-3.svg",
+      "source": {
+        "name": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+      },
+      "sources": [
+        {
+          "name": "Bitkom",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+        }
+      ],
+      "tags": [
+        "Bitkom",
+        "Personal",
+        "Agenten",
+        "Leitfaden"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "n8n Blog",
+      "url": "https://blog.n8n.io/agent-channels/"
+    },
+    {
+      "name": "Microsoft Copilot Blog",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344"
+    },
+    {
+      "name": "Bitkom",
+      "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+    }
+  ]
+}

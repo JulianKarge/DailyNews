@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "weekday": "Montag",
+  "date_label": "Montag, 30.11.2026",
+  "title": "Daily AI News, Montag, 30.11.2026",
+  "issue": 173,
+  "dek": "Das BSI warnt vor KI-gesteuerten Angriffsprogrammen, und Google trennt in der Gemini-App Chat-Verlauf und KI-Training in zwei Einstellungen.",
+  "summary": "Angriffe werden billiger und schneller, und gleichzeitig bekommen Nutzer mehr Kontrolle über ihre Daten. Der gemeinsame Nenner ist der Grundschutz: wer die Basis im Griff hat, ist in beiden Fällen besser dran.",
+  "mood": "alert",
+  "ball_take": "Erst die Basis, dann die Feinheiten: Passwörter, Updates, und ein Haken weniger bei den Trainingsdaten.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "BSI",
+    "Cybersicherheit",
+    "KI-Agenten",
+    "Angriffe",
+    "Notfallplan",
+    "Google",
+    "Gemini",
+    "Datenschutz",
+    "KI-Training",
+    "Einstellungen"
+  ],
+  "hero": {
+    "topic": "Das BSI warnt vor KI-gesteuerten Angriffsprogrammen, und Google trennt in der Gemini-App Chat-Verlauf und KI-Training in zwei Einstellungen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-30.svg",
+    "image_alt": "Titelbild der KI-News vom 30.11.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-30.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-30.html",
+  "items": [
+    {
+      "title": "BSI warnt vor einer Lawine KI-gesteuerter Cyberangriffe",
+      "summary": "Das Bundesamt für Sicherheit in der Informationstechnik (BSI) sieht eine neue Verschärfung der Bedrohungslage durch sogenannte Agentic Offensive Frameworks wie Artex, CAIRN und PentAGI. Das sind Programme, die KI-Agenten für weitgehend automatisierte Angriffe steuern. Sie laufen auch mit frei verfügbaren Open-Weight-Modellen, Angreifer brauchen also keine führenden kommerziellen Modelle. Die Agenten passen ihr Vorgehen zum Beispiel an Fehlermeldungen an und probieren viele bekannte Techniken in Maschinengeschwindigkeit. Artex wurde laut BSI bei einem Angriff auf die EU-Kommission eingesetzt.",
+      "why_it_matters": "Das BSI rät Organisationen, denen noch grundlegende Sicherheitsmaßnahmen fehlen, zu einem Sofortprogramm. Vorrang haben die Bereitschaft für Sicherheitsvorfälle und das Absichern der einfachsten Angriffswege. Für einen kleinen Betrieb heißt das: Notfallplan aufschreiben und üben, Updates zeitnah einspielen und offene Zugänge schließen. Gegen automatisierte Angriffe helfen vor allem die Basics, nicht Spezialwerkzeuge.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-30-1.svg",
+      "source": {
+        "name": "IT-Daily",
+        "url": "https://www.it-daily.net/shortnews/bsi-ki-gesteuerte-cyberangriffe"
+      },
+      "sources": [
+        {
+          "name": "IT-Daily",
+          "url": "https://www.it-daily.net/shortnews/bsi-ki-gesteuerte-cyberangriffe"
+        }
+      ],
+      "tags": [
+        "BSI",
+        "Cybersicherheit",
+        "KI-Agenten",
+        "Angriffe",
+        "Notfallplan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Gemini trennt Chat-Verlauf und KI-Training in zwei Einstellungen",
+      "summary": "Google teilt die Datenschutzeinstellung Aktivitäten speichern in der Gemini-App in zwei unabhängige Optionen. Die erste legt fest, wie lange Unterhaltungen aufbewahrt werden, die zweite, ob Unterhaltungen samt Medienanhängen zum Training interner KI-Modelle genutzt werden dürfen. Nutzer können also den Verlauf behalten und das Training ablehnen. Die Standarddauer beträgt zwei Monate, wenn die automatische Löschung aktiv ist. Alle Nutzer werden derzeit benachrichtigt, die Änderung wird ausgerollt. Gemeldet hat es der GoogleWatchBlog.",
+      "why_it_matters": "Öffnen Sie die Einstellungen in jedem Konto, über das Ihre Leute Gemini nutzen, und stellen Sie das Training bewusst ein. War Aktivitäten speichern bisher aus, bleiben beide neuen Schalter aus, war es an, sind beide aktiv. Ob Firmenkonten anders behandelt werden, geht aus der Meldung nicht hervor. Kundendaten gehören ohnehin nicht in private Konten oder in Chats mit aktivem Training.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-30-2.svg",
+      "source": {
+        "name": "GoogleWatchBlog",
+        "url": "https://www.googlewatchblog.de/2026/11/gemini-wichtige-neuerung-fuer-alle-nutzer-loeschung-und-ki-training-lassen-sich-jetzt-separat-festlegen-u/"
+      },
+      "sources": [
+        {
+          "name": "GoogleWatchBlog",
+          "url": "https://www.googlewatchblog.de/2026/11/gemini-wichtige-neuerung-fuer-alle-nutzer-loeschung-und-ki-training-lassen-sich-jetzt-separat-festlegen-u/"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Datenschutz",
+        "KI-Training",
+        "Einstellungen"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "IT-Daily",
+      "url": "https://www.it-daily.net/shortnews/bsi-ki-gesteuerte-cyberangriffe"
+    },
+    {
+      "name": "GoogleWatchBlog",
+      "url": "https://www.googlewatchblog.de/2026/11/gemini-wichtige-neuerung-fuer-alle-nutzer-loeschung-und-ki-training-lassen-sich-jetzt-separat-festlegen-u/"
+    }
+  ]
+}

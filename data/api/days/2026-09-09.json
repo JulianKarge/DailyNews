@@ -48,7 +48,8 @@
   "hero": {
     "topic": "AI verlässt das Chatfenster: formale Beweise, Genomkarten, Wettermodelle, bessere Bildentwürfe und robustere Agentenabläufe",
     "accent": "#0ea5e9",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 09.09.2026"
+    "image_alt": "Titelbild der KI-News vom 09.09.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-09.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-09.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-09.html",
@@ -75,7 +76,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/navier-stokes-solution"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-09-1.svg"
     },
     {
       "title": "Google macht aus jeder DNA-Position eine AI-Frage",
@@ -99,7 +103,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-09-2.svg"
     },
     {
       "title": "Googles Wetter-KI wandert in Suche, Maps, Gemini und Cloud",
@@ -124,7 +131,10 @@
       "source": {
         "name": "Google DeepMind",
         "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-09-3.svg"
     },
     {
       "title": "ChatGPT Images 2.5 zielt auf die Lücke zwischen Skizze und brauchbarem Visual",
@@ -148,7 +158,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/introducing-chatgpt-images-2-5"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-09-4.svg"
     },
     {
       "title": "Agenten werden nicht nur durch größere Modelle besser, sondern durch ihr Werkzeugset",
@@ -172,7 +185,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2609.09134v1"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-09-5.svg"
     },
     {
       "title": "Procedural Graphs wollen Agenten aus der Chat-Verzettelung holen",
@@ -196,7 +212,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2609.09153v1"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-09-6.svg"
     }
   ],
   "sources": [
@@ -224,5 +243,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2609.09153v1"
     }
-  ]
+  ],
+  "mood": "calm",
+  "issue": 91
 }

@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-15",
+  "date": "2026-10-15",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 15.10.2026",
+  "title": "Daily AI News, Donnerstag, 15.10.2026",
+  "issue": 127,
+  "dek": "Ein Eurobarometer zeigt, wie viele europäische Mittelständler schon KI nutzen, und Mistral stellt mit Timestral kleine Modelle für Prognosen aus Zeitreihen vor.",
+  "summary": "Beide Meldungen sind nah am Betriebsalltag: Die Umfrage beschreibt, wo Firmen KI einsetzen und woran es hakt, und Timestral zeigt, dass Prognosen auf Firmendaten auch ohne große Grafikkarten laufen können.",
+  "mood": "curious",
+  "ball_take": "Die meisten nutzen KI noch vorsichtig und im Kleinen: Sie sind mit Ausprobieren in guter Gesellschaft.",
+  "fact": {
+    "value": "42 %",
+    "label": "Anteil der befragten KMU und Mid-Caps in der EU, die KI und algorithmisches Management schon nutzen, laut Eurobarometer."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Eurobarometer",
+    "EU-Kommission",
+    "KMU",
+    "Umfrage",
+    "Mistral",
+    "Timestral",
+    "Prognose",
+    "Zeitreihen"
+  ],
+  "hero": {
+    "topic": "Ein Eurobarometer zeigt, wie viele europäische Mittelständler schon KI nutzen, und Mistral stellt mit Timestral kleine Modelle für Prognosen aus Zeitreihen vor.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-15.svg",
+    "image_alt": "Titelbild der KI-News vom 15.10.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-15.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-15.html",
+  "items": [
+    {
+      "title": "Eurobarometer: 42 Prozent der europäischen KMU nutzen bereits KI",
+      "summary": "Die Europäische Kommission hat am 14. Oktober neue Eurobarometer-Ergebnisse zu KI und algorithmischem Management veröffentlicht. 42 Prozent der befragten kleinen und mittleren Unternehmen und Mid-Caps nutzen entsprechende Werkzeuge, 21 Prozent planen es. Am häufigsten dienen sie dem Kundenservice (47 Prozent). Als Hürden nennen die Firmen hohe Kosten (50 Prozent), Rechtsunsicherheit (49 Prozent) und fehlendes Wissen (48 Prozent).",
+      "why_it_matters": "Die meisten Anwender setzen KI begrenzt oder experimentell ein, Sie sind mit vorsichtigem Start also nicht im Rückstand. Interessant: Fast die Hälfte misstraut KI bei Entscheidungen über Beschäftigte. Wenn Sie KI für Personalthemen erwägen, behalten Sie die Entscheidung bei Menschen und holen Sie sich bei Rechtsfragen früh Rat.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-10-14",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-15-1.svg",
+      "source": {
+        "name": "Brussels Times",
+        "url": "https://www.brusselstimes.com/2361037/eu-firms-embrace-ai-tools-but-trust-in-workforce-decisions-falters"
+      },
+      "sources": [
+        {
+          "name": "Brussels Times",
+          "url": "https://www.brusselstimes.com/2361037/eu-firms-embrace-ai-tools-but-trust-in-workforce-decisions-falters"
+        }
+      ],
+      "tags": [
+        "Eurobarometer",
+        "EU-Kommission",
+        "KMU",
+        "Umfrage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Mistral veröffentlicht Timestral, Modelle für Prognosen aus Zeitreihen",
+      "summary": "Mistral hat am 15. Oktober Timestral vorgestellt, seine ersten Modelle für Zeitreihen. Sie erstellen Prognosen aus Verläufen wie Sensordaten, Mengen oder Kennzahlen. Es gibt vier Größen zwischen 5 und 209 Millionen Parametern, die laut Mistral auch auf normalen Server-Prozessoren ohne Grafikkarte laufen. Die Gewichte stehen unter einer angepassten MIT-Lizenz zum Download bereit.",
+      "why_it_matters": "Prognosen für Absatz, Lagerbestand oder Maschinenwartung ließen sich bisher oft nur mit Spezialsoftware erstellen. Kleine Modelle auf eigener Hardware sind eine Option für Betriebe mit sauberen Verlaufsdaten. Mistral nennt Beispiele aus Industrie und Finanzen, nicht aus dem Handwerk. Lassen Sie einen Dienstleister vorab prüfen, ob Ihre Daten dafür taugen.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-10-15",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-15-2.svg",
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/timestral/"
+      },
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/timestral/"
+        }
+      ],
+      "tags": [
+        "Mistral",
+        "Timestral",
+        "Prognose",
+        "Zeitreihen"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Brussels Times",
+      "url": "https://www.brusselstimes.com/2361037/eu-firms-embrace-ai-tools-but-trust-in-workforce-decisions-falters"
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/timestral/"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-12",
+  "date": "2026-11-12",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 12.11.2026",
+  "title": "Daily AI News, Donnerstag, 12.11.2026",
+  "issue": 155,
+  "dek": "Claude Meetings tritt Videoanrufen bei, Gemini 4 Hydrogen ist ein günstiges Allround-Modell, und Claude bekommt Tabellen und Whiteboards.",
+  "summary": "Anthropic macht aus Claude einen Teilnehmer im Team und liefert dafür Tabellen, Whiteboards und Meetings. Google hält mit einem schnellen, preiswerten Modell dagegen. Für Betriebe zählt vor allem, wer Gespräche aufzeichnet und wo die Ergebnisse landen.",
+  "mood": "curious",
+  "ball_take": "Claude sitzt jetzt mit im Meeting. Ich schlage vor, dass alle Beteiligten vorher kurz Bescheid wissen.",
+  "fact": {
+    "value": "1,50 $",
+    "label": "pro Million Eingabe-Token kostet Gemini 4 Hydrogen laut Google, Ausgabe 7,50 Dollar."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Meetings",
+    "Datenschutz",
+    "Google",
+    "Gemini",
+    "Hydrogen",
+    "Preise",
+    "Tabellen",
+    "Konnektoren"
+  ],
+  "hero": {
+    "topic": "Claude Meetings tritt Videoanrufen bei, Gemini 4 Hydrogen ist ein günstiges Allround-Modell, und Claude bekommt Tabellen und Whiteboards.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-12.svg",
+    "image_alt": "Titelbild der KI-News vom 12.11.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-12.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-12.html",
+  "items": [
+    {
+      "title": "Claude Meetings: Anthropic lässt Claude an Videoanrufen teilnehmen",
+      "summary": "Anthropic hat Claude Meetings in der Beta vorgestellt. Claude tritt Videoanrufen als sichtbarer Teilnehmer bei, beantwortet Fragen, erstellt Dokumente und Whiteboards und schreibt Notizen und Aufgaben mit. Nach dem Gespräch liegen Protokoll und Ergebnisse auf einer eigenen Seite in claude.ai. Die Beta läuft in Team- und Enterprise-Tarifen und zunächst nur mit Google Meet.",
+      "why_it_matters": "Bevor Sie Claude in Gespräche holen, sollten alle Teilnehmenden wissen, dass mitgeschrieben wird, auch Gäste von außen. In Team-Tarifen kann Claude standardmäßig auch bei Gesprächen mit Externen dabei sein; Administratoren können das abschalten. Anthropic speichert Transkript, Zusammenfassung und Bildschirmbeschreibungen, aber kein Audio. Klären Sie die Einwilligung der Beteiligten vor dem ersten Einsatz.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-12",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-12-1.svg",
+      "source": {
+        "name": "Claude",
+        "url": "https://claude.com/resources/articles/claude-meetings"
+      },
+      "sources": [
+        {
+          "name": "Claude",
+          "url": "https://claude.com/resources/articles/claude-meetings"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/claude-meetings-anthropic-laesst-claude-als-teilnehmer-an-videoanrufe-andocken/"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Meetings",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google bringt Gemini 4 Hydrogen als schnelles Modell für den Alltag",
+      "summary": "Google hat Gemini 4 Hydrogen vorgestellt, ein schnelles Allround-Modell für Programmieren, Agenten und Alltagsaufgaben. Laut Google erledigt es Aufgaben bei der Standardstufe 2,5-mal schneller als Gemini 3.8 Flash. Es hat ein Kontextfenster von einer Million Token und kostet 1,50 Dollar pro Million Eingabe-Token. Verfügbar ist es über die Gemini-API und in Gemini for business.",
+      "why_it_matters": "Für Betriebe, die Gemini über die Schnittstelle in eigene Abläufe einbauen, ist ein schnelleres und günstigeres Modell interessant, etwa für Textsortierung oder Antwortentwürfe. In Google Sheets steht es für berechtigte Business-Abos zur Verfügung. Einen Hinweis zur Verfügbarkeit speziell in der EU nennt Google nicht; prüfen Sie das im Tarif, bevor Sie darauf aufbauen.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-11-12",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-12-2.svg",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Hydrogen",
+        "Preise"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude bekommt Tabellen, Whiteboards und eingebettete Partner-Apps",
+      "summary": "Anthropic hat Claude um Sheets, Whiteboards und Claude Data erweitert. In Sheets bauen Teams gemeinsam mit Claude Tabellen samt Formeln, Whiteboards sammeln Ideen aus Besprechungen, und Claude Data verbindet Werkzeuge wie Snowflake und Salesforce zu Auswertungen. Partner wie Adobe und Atlassian können ihre Apps direkt in Claude einbetten.",
+      "why_it_matters": "Für kleine Teams verschiebt sich damit ein Teil der Büroarbeit in einen Ort: Angebotskalkulation, Ideensammlung und Auswertung. Welche Tarife die neuen Funktionen enthalten, nennt Anthropic in der Ankündigung nicht genau. Prüfen Sie in Ihrem Konto, ob die Funktionen sichtbar sind, und legen Sie fest, wer externe Anwendungen anbinden darf.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-10",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-12-3.svg",
+      "source": {
+        "name": "Claude",
+        "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors"
+      },
+      "sources": [
+        {
+          "name": "Claude",
+          "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Tabellen",
+        "Konnektoren"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude",
+      "url": "https://claude.com/resources/articles/claude-meetings"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/claude-meetings-anthropic-laesst-claude-als-teilnehmer-an-videoanrufe-andocken/"
+    },
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors"
+    }
+  ]
+}

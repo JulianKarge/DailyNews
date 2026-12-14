@@ -39,7 +39,8 @@
   "hero": {
     "topic": "GPT-5.6 in Microsoft 365, OpenAI Bio Bounty, Coding-Evaluationen, Anthropic AI-Fragen und Cohere Transcribe",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 10.07.2026"
+    "image_alt": "Titelbild der KI-News vom 10.07.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-10.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-10.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-10.html",
@@ -66,7 +67,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-10-1.svg"
     },
     {
       "title": "OpenAI setzt mit Bio Bounty stärker auf externe Safety-Prüfung",
@@ -90,7 +94,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/bio-bug-bounty"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-10-2.svg"
     },
     {
       "title": "OpenAI kritisiert Coding-Benchmarks: Gute Agenten brauchen bessere Messlatten",
@@ -114,7 +121,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-10-3.svg"
     },
     {
       "title": "Anthropic lädt die Öffentlichkeit zu den härtesten AI-Fragen ein",
@@ -138,7 +148,10 @@
       "source": {
         "name": "Anthropic News",
         "url": "https://www.anthropic.com/news"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-10-4.svg"
     },
     {
       "title": "Cohere macht Transkription zum eigenen Enterprise-AI-Baustein",
@@ -162,7 +175,10 @@
       "source": {
         "name": "Cohere Transcribe",
         "url": "https://cohere.com/transcribe"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-10-5.svg"
     }
   ],
   "item_count": 5,
@@ -190,5 +206,7 @@
       "name": "Cohere Transcribe",
       "url": "https://cohere.com/transcribe"
     }
-  ]
+  ],
+  "mood": "skeptical",
+  "issue": 30
 }

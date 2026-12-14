@@ -50,7 +50,8 @@
   "hero": {
     "topic": "AI wird praktischer: Musikrechte, sparsamere Agentenmodelle, On-Device-Reasoning, Agenten-Leitplanken, Forecasting und bessere Aufgaben für Coding-Agenten",
     "accent": "#8b5cf6",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 10.09.2026"
+    "image_alt": "Titelbild der KI-News vom 10.09.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-10.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-10.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-10.html",
@@ -81,7 +82,10 @@
       "source": {
         "name": "Suno",
         "url": "https://suno.com/blog/introducing-v6"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-10-1.svg"
     },
     {
       "title": "DeepSeek macht ein sparsameres Agentenmodell direkt per API verfügbar",
@@ -106,7 +110,10 @@
       "source": {
         "name": "DeepSeek",
         "url": "https://www.deepseek.com/news/deepseek-v4-1-flash/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-10-2.svg"
     },
     {
       "title": "Reasoning-Modelle sollen aufs Smartphone schrumpfen",
@@ -134,7 +141,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/qualcomm-shrinks-ai-reasoning-chains-by-2-4x-to-fit-thinking-models-on-smartphones/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-10-3.svg"
     },
     {
       "title": "GitHub gibt Unternehmen einen Bremshebel für Coding-Agenten",
@@ -158,7 +168,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-09-09-enterprise-managed-permissions-for-github-copilot-agent-operations"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-10-4.svg"
     },
     {
       "title": "IBM bringt ein offenes Zeitreihenmodell für die Excel-Fragen der echten Welt",
@@ -182,7 +195,10 @@
       "source": {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/ibm-research/ibm-releases-sota-granite-time-series"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-10-5.svg"
     },
     {
       "title": "Ein Benchmark fragt, ob Coding-Agenten überhaupt genug Aufgabenbeschreibung bekommen",
@@ -206,7 +222,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2609.10539v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-10-6.svg"
     }
   ],
   "sources": [
@@ -242,5 +261,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2609.10539v1"
     }
-  ]
+  ],
+  "mood": "skeptical",
+  "issue": 92
 }

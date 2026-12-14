@@ -40,7 +40,8 @@
   "hero": {
     "topic": "AI rutscht tiefer in Alltag und Betrieb: Werbung, Verwaltung, Voice-Sicherheit und Modell-Audits",
     "accent": "#f97316",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 01.09.2026"
+    "image_alt": "Titelbild der KI-News vom 01.09.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-01.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-01.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-01.html",
@@ -72,7 +73,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-01-1.svg"
     },
     {
       "title": "Japanische Kommunen testen AI als Verwaltungs-Navi",
@@ -97,7 +101,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/polimill"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-01-2.svg"
     },
     {
       "title": "Wenn ein Roboter sich verhört, wird Voice AI plötzlich sehr real",
@@ -122,7 +129,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2608.28518v1"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-01-3.svg"
     },
     {
       "title": "Anonyme AI-Modelle werden zum Supply-Chain-Problem",
@@ -147,7 +157,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2608.31142v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-01-4.svg"
     }
   ],
   "sources": [
@@ -171,5 +184,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2608.31142v1"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 83
 }

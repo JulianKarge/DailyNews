@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-22",
+  "date": "2026-11-22",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 22.11.2026",
+  "title": "Daily AI News, Sonntag, 22.11.2026",
+  "issue": 165,
+  "dek": "Signal sperrt Screenshots gegen KI-Assistenten auf dem Handy, und eine Auswertung zeigt, wie GPT-6.2 kürzer und direkter antwortet.",
+  "summary": "Ein ruhiger Sonntag mit zwei Meldungen über das Verhalten von KI: Auf dem Smartphone liest sie mit, wenn man sie lässt, und im Chat ändert ein neues Modell spürbar seinen Stil. Beides lohnt einen kurzen Blick in die eigenen Gewohnheiten.",
+  "mood": "calm",
+  "ball_take": "Kürzer antworten ist gut, Unsicherheit verschweigen weniger. Fragen Sie ruhig nach, wie sicher sich das Modell ist.",
+  "fact": {
+    "value": "40 %",
+    "label": "kürzer sind die Antworten von GPT-6.2 Astra als beim Vorgänger, laut Auswertung von Artificial Analysis."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Signal",
+    "Datenschutz",
+    "Smartphone",
+    "Assistenten",
+    "OpenAI",
+    "ChatGPT",
+    "GPT-6.2",
+    "Qualität"
+  ],
+  "hero": {
+    "topic": "Signal sperrt Screenshots gegen KI-Assistenten auf dem Handy, und eine Auswertung zeigt, wie GPT-6.2 kürzer und direkter antwortet.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-22.svg",
+    "image_alt": "Titelbild der KI-News vom 22.11.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-22.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-22.html",
+  "items": [
+    {
+      "title": "Signal schränkt Screenshots ein, damit KI-Assistenten keine Chats mitlesen",
+      "summary": "Der Messenger Signal beschränkt Bildschirmfotos, damit in das Betriebssystem eingebaute KI-Assistenten private Chats nicht abgreifen. Auf iOS 27 sind Screenshots gesperrt, auf unterstützten Android-Versionen greift der Schutz, wenn ein KI-Assistent auf den Bildschirm zugreifen will. Signal sieht darin eine große Gefahr für die Privatsphäre und fordert Apple, Google und Microsoft zu einfachen Schutzoptionen für Apps auf.",
+      "why_it_matters": "Auch die beste Verschlüsselung hilft wenig, wenn ein Assistent den entschlüsselten Bildschirm liest. Wenn Ihre Mitarbeitenden Kundenabsprachen über Messenger führen, lohnt ein Blick, welche KI-Funktionen auf den Firmenhandys aktiv sind und welche Berechtigungen sie haben. Eine klare Regel für den Umgang mit Assistenten auf dienstlichen Geräten schafft Sicherheit.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-20",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-22-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/signal-schraenkt-screenshots-ein-und-warnt-vor-existenzieller-bedrohung-durch-ki-agenten/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/signal-schraenkt-screenshots-ein-und-warnt-vor-existenzieller-bedrohung-durch-ki-agenten/"
+        }
+      ],
+      "tags": [
+        "Signal",
+        "Datenschutz",
+        "Smartphone",
+        "Assistenten"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Auswertung: GPT-6.2 antwortet bis zu 40 Prozent kürzer und räumt seltener Unsicherheit ein",
+      "summary": "Artificial Analysis hat den Stil von GPT-6.2 untersucht, und The Decoder berichtet darüber. Die Antworten von Astra sind im Schnitt von 352 auf 210 Wörter geschrumpft, bei Sol von 337 auf 223. Es gibt weniger Überschriften, und die Antworten beginnen häufiger mit dem Ergebnis. Bei der Messgröße für das Eingestehen von Unsicherheit fiel Astra von 96 auf 24 Punkte.",
+      "why_it_matters": "Kürzere, direktere Antworten sparen Lesezeit. Das neue Modell zeigt aber weniger, wie sicher es sich ist. Fragen Sie bei Zahlen, Recht und Verträgen ausdrücklich nach Unsicherheiten und Quellen und prüfen Sie die Antwort. Die Messung beruht auf englischen Testfragen und ist ein Richtwert, kein Beweis für mehr falsche Antworten.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-11-22",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-22-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/gpt-6-2-antwortet-bis-zu-40-prozent-kuerzer-und-gesteht-unsicherheit-seltener-ein/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/gpt-6-2-antwortet-bis-zu-40-prozent-kuerzer-und-gesteht-unsicherheit-seltener-ein/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-6.2",
+        "Qualität"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/signal-schraenkt-screenshots-ein-und-warnt-vor-existenzieller-bedrohung-durch-ki-agenten/"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/gpt-6-2-antwortet-bis-zu-40-prozent-kuerzer-und-gesteht-unsicherheit-seltener-ein/"
+    }
+  ]
+}

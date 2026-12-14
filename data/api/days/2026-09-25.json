@@ -45,7 +45,8 @@
   "hero": {
     "topic": "AI wird sichtbarer, praktischer und ein Stück aufdringlicher: Live-Avatare, Agenten-Anrufe, Prompt-Caching, Krisenarbeit, schnelle Seh-Modelle und Voice-Support",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 25.09.2026"
+    "image_alt": "Titelbild der KI-News vom 25.09.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-25.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-25.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-25.html",
@@ -72,7 +73,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-25-1.svg"
     },
     {
       "title": "Gemini telefoniert jetzt mit Geschäften, damit niemand mehr Öffnungszeiten erfragen muss",
@@ -105,7 +109,10 @@
       "source": {
         "name": "Google Gemini Help",
         "url": "https://support.google.com/gemini/answer/18336420"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-25-2.svg"
     },
     {
       "title": "GPT-6 bekommt bessere Bremsen für die Kostenkurve",
@@ -129,7 +136,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/better-prompt-caching-for-gpt-6"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-25-3.svg"
     },
     {
       "title": "Claude wird im Ebola-Einsatz zum Recherche-Werkzeug",
@@ -157,7 +167,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/features/ebola-response"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-25-4.svg"
     },
     {
       "title": "LiquidAI lässt Seh-Modelle schneller denken, ohne sie neu zu erfinden",
@@ -181,7 +194,10 @@
       "source": {
         "name": "Hugging Face / LiquidAI",
         "url": "https://huggingface.co/blog/LiquidAI/lfm2-5-vl-dspark"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-25-5.svg"
     },
     {
       "title": "OpenAI zeigt, wo Voice-Agenten im Support Geld sparen sollen",
@@ -205,7 +221,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/ringg"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-25-6.svg"
     }
   ],
   "sources": [
@@ -245,5 +264,7 @@
       "name": "OpenAI News RSS",
       "url": "https://openai.com/index/ringg"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 107
 }

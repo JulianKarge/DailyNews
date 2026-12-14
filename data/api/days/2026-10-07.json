@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-07",
+  "date": "2026-10-07",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 07.10.2026",
+  "title": "Daily AI News, Mittwoch, 07.10.2026",
+  "issue": 119,
+  "dek": "BSI und TÜV-Verband zeigen, wie viele Firmen schon KI-Angriffe erlebt haben, und Microsoft macht seine Sandbox für KI-Agenten unter Windows allgemein verfügbar.",
+  "summary": "Beide Meldungen betreffen die Sicherheit im Umgang mit KI: Angreifer nutzen sie bereits, und Agenten auf dem eigenen Rechner brauchen feste Grenzen. Wer beides früh regelt, spart sich später Ärger.",
+  "mood": "alert",
+  "ball_take": "Jede sechste Firma kennt schon KI-Angriffe: Ein kurzes Gespräch im Team über Rückfragen bei Zahlungsbitten lohnt sich heute.",
+  "fact": {
+    "value": "17 %",
+    "label": "Anteil der Unternehmen mit bestätigten oder vermuteten KI-Angriffen oder Betrugsversuchen, laut BSI und TÜV-Verband."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "BSI",
+    "TÜV-Verband",
+    "Phishing",
+    "Cybersicherheit",
+    "Microsoft",
+    "Windows 11",
+    "Agenten",
+    "Sandbox"
+  ],
+  "hero": {
+    "topic": "BSI und TÜV-Verband zeigen, wie viele Firmen schon KI-Angriffe erlebt haben, und Microsoft macht seine Sandbox für KI-Agenten unter Windows allgemein verfügbar.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-07.svg",
+    "image_alt": "Titelbild der KI-News vom 07.10.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-07.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-07.html",
+  "items": [
+    {
+      "title": "BSI und TÜV-Verband: Jedes sechste Unternehmen berichtet von KI-Angriffen",
+      "summary": "BSI und TÜV-Verband haben am 7. Oktober die KI-Sicherheitsstudie 2026 vorgestellt. Danach meldeten 17 Prozent der befragten Unternehmen in zwölf Monaten einen bestätigten oder vermuteten Angriff oder Betrugsversuch mit KI-Bezug. 90 Prozent der Betroffenen nannten täuschend echte Phishing-Mails. Befragt wurden mehr als 500 Unternehmen ab 20 Beschäftigten.",
+      "why_it_matters": "Nur 11 Prozent der Unternehmen, die KI nutzen oder planen, haben eigene Abläufe für KI-Sicherheitsvorfälle. Auch ohne KI im eigenen Haus sind Sie ein mögliches Ziel. Legen Sie fest, wie Rückfragen bei ungewöhnlichen Zahlungsbitten oder Anrufen ablaufen, und ergänzen Sie Ihren Notfallplan. Die Allianz für Cyber-Sicherheit bietet ein Merkblatt zum Schutz vor KI-verstärkten Angriffen.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-10-07",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-07-1.svg",
+      "source": {
+        "name": "Silicon Saxony",
+        "url": "https://silicon-saxony.de/bsi-nur-jedes-zehnte-unternehmen-gegen-ki-gestuetzte-angriffe-geruestet-jedes-sechste-unternehmen-berichtet-von-vorfaellen/"
+      },
+      "sources": [
+        {
+          "name": "Silicon Saxony",
+          "url": "https://silicon-saxony.de/bsi-nur-jedes-zehnte-unternehmen-gegen-ki-gestuetzte-angriffe-geruestet-jedes-sechste-unternehmen-berichtet-von-vorfaellen/"
+        }
+      ],
+      "tags": [
+        "BSI",
+        "TÜV-Verband",
+        "Phishing",
+        "Cybersicherheit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Microsoft macht Sandbox für KI-Agenten unter Windows allgemein verfügbar",
+      "summary": "Microsoft hat am 7. Oktober die Microsoft Execution Containers vorgestellt, kurz MXC. Das ist eine Schutzschicht, die festlegt, auf welche Dateien und Netzwerkziele ein KI-Agent oder von ihm erzeugter Code zugreifen darf. Die Regeln liegen außerhalb des Agenten, er kann sich also keine zusätzlichen Rechte geben. MXC ist unter Windows 11 allgemein verfügbar, unter anderem GitHub Copilot und OpenAI Codex unterstützen es.",
+      "why_it_matters": "Wer Agenten auf Firmenrechnern ausprobiert, bekommt damit ein Werkzeug, um deren Zugriff auf einzelne Ordner und Adressen zu begrenzen. Die Verwaltung über Intune und eine eigene Identität für Agenten in Entra sind laut Microsoft erst angekündigt. Fragen Sie Ihren IT-Dienstleister, ob Agenten bei Ihnen in einem solchen Container laufen sollten.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-10-07",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-07-2.svg",
+      "source": {
+        "name": "Windows Developer Blog",
+        "url": "https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/"
+      },
+      "sources": [
+        {
+          "name": "Windows Developer Blog",
+          "url": "https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Windows 11",
+        "Agenten",
+        "Sandbox"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Silicon Saxony",
+      "url": "https://silicon-saxony.de/bsi-nur-jedes-zehnte-unternehmen-gegen-ki-gestuetzte-angriffe-geruestet-jedes-sechste-unternehmen-berichtet-von-vorfaellen/"
+    },
+    {
+      "name": "Windows Developer Blog",
+      "url": "https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/"
+    }
+  ]
+}

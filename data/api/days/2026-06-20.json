@@ -25,7 +25,8 @@
   "hero": {
     "topic": "Agenten-Evaluation und AI-Lab-Ökosystem",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Samstag, 20.06.2026"
+    "image_alt": "Titelbild der KI-News vom 20.06.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-20.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-20.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-20.html",
@@ -56,7 +57,10 @@
         "Productivity",
         "AI Safety"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-20-1.svg"
     },
     {
       "title": "Gemini-Mitgründer Noam Shazeer wechselt laut Bericht zu OpenAI",
@@ -80,7 +84,10 @@
         "Talent",
         "Ecosystem"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-20-2.svg"
     }
   ],
   "item_count": 2,
@@ -100,5 +107,7 @@
       "name": "THE DECODER",
       "url": "https://the-decoder.com/googles-gemini-co-lead-noam-shazeer-joins-openai-after-two-year-return-stint/"
     }
-  ]
+  ],
+  "mood": "skeptical",
+  "issue": 10
 }

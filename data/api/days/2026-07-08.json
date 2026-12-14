@@ -25,7 +25,8 @@
   "hero": {
     "topic": "OpenAI AI Skills Jam und offene Agenten-Daten",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 08.07.2026"
+    "image_alt": "Titelbild der KI-News vom 08.07.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-08.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-08.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-08.html",
@@ -52,7 +53,10 @@
       "source": {
         "name": "OpenAI News",
         "url": "https://openai.com/index/k-12-educators-practical-skills/"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-08-1.svg"
     },
     {
       "title": "Hugging Face und NVIDIA ordnen offene Daten für Agenten ein",
@@ -76,7 +80,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/nvidia/open-data-for-agents"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-08-2.svg"
     }
   ],
   "item_count": 2,
@@ -92,5 +99,7 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/nvidia/open-data-for-agents"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 28
 }

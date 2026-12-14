@@ -30,7 +30,8 @@
   "hero": {
     "topic": "xAI Voice Agent Builder, offene Voice-AI und Coding-Modellwahl",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 02.07.2026"
+    "image_alt": "Titelbild der KI-News vom 02.07.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-02.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-02.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-02.html",
@@ -60,7 +61,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-02-1.svg"
     },
     {
       "title": "Hugging Face und Cerebras zeigen offene Speech-to-Speech-Architektur mit Gemma 4",
@@ -84,7 +88,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/cerebras-gemma4-voice-ai"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-02-2.svg"
     },
     {
       "title": "Kimi K2.7 Code ist als erstes Open-Weight-Modell in GitHub Copilot verfügbar",
@@ -108,7 +115,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-07-01-kimi-k2-7-is-now-available-in-github-copilot"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-02-3.svg"
     }
   ],
   "item_count": 3,
@@ -136,5 +146,7 @@
   "legacy": {
     "markdown_url": "news/2026-07-02.md",
     "html_url": "pages/2026-07-02.html"
-  }
+  },
+  "mood": "curious",
+  "issue": 22
 }

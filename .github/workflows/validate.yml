@@ -1,0 +1,53 @@
+# Validates every day file that a push to main added or changed.
+# The daily run validates before it pushes; this is the second pair of eyes
+# for anything that reaches main another way. A bad day makes the job fail,
+# and GitHub sends its "workflow run failed" e-mail.
+
+name: validate-days
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/api/days/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the diff below needs the commit before the push
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Validate the changed day files
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            files=$(git diff --name-only --diff-filter=AMR "$BEFORE" "$AFTER" -- data/api/days/)
+          else
+            # No usable "before" commit (first push or a forced push): check every day.
+            files=$(git ls-files data/api/days/)
+          fi
+          if [ -z "$files" ]; then
+            echo "No day files added or changed."
+            exit 0
+          fi
+          status=0
+          for file in $files; do
+            date=$(basename "$file" .json)
+            python scripts/build_feed.py --date "$date" --check || status=1
+          done
+          if [ "$status" -ne 0 ]; then
+            echo "::error::At least one day file breaks the editorial rules. See the list above."
+          fi
+          exit $status

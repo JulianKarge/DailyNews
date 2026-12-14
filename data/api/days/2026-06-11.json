@@ -21,7 +21,8 @@
   "hero": {
     "topic": "AI Models & Agents",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 11.06.2026"
+    "image_alt": "Titelbild der KI-News vom 11.06.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-11.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-11.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-11.html",
@@ -51,7 +52,10 @@
         "Coding",
         "AI Safety"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-11-1.svg"
     },
     {
       "title": "Google kündigt Gemma 4 12B für lokale multimodale Anwendungen an",
@@ -73,7 +77,10 @@
         "Open Models",
         "Multimodal"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-11-2.svg"
     },
     {
       "title": "Gemini 3.5 Live Translate bringt Echtzeit-Sprachübersetzung in Google-Tools",
@@ -95,7 +102,10 @@
         "Voice",
         "Translation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-11-3.svg"
     },
     {
       "title": "Cohere veröffentlicht North Mini Code als erstes Entwickler-Modell",
@@ -117,7 +127,10 @@
         "Developer Tools",
         "Models"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-11-4.svg"
     },
     {
       "title": "GitHub zeigt Custom Agents für wiederholbare Copilot-CLI-Workflows",
@@ -139,7 +152,10 @@
         "Agents",
         "Developer Tools"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-11-5.svg"
     }
   ],
   "sources": [
@@ -167,5 +183,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-11.md",
     "html_page": "pages/2026-06-11.html"
-  }
+  },
+  "mood": "amazed",
+  "issue": 1
 }

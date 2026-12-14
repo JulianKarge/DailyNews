@@ -51,7 +51,8 @@
   "hero": {
     "topic": "Grok in Excel, Long-Horizon-Safety, Perplexity Desktop, Frozen v2, Cosmos 3 Edge und Qwen Audio",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 21.07.2026"
+    "image_alt": "Titelbild der KI-News vom 21.07.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-21.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-21.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-21.html",
@@ -78,7 +79,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-21-1.svg"
     },
     {
       "title": "OpenAI warnt: Länger laufende Agenten machen nicht nur mehr Arbeit, sondern neue Fehler",
@@ -102,7 +106,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/safety-alignment-long-horizon-models"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-21-2.svg"
     },
     {
       "title": "Perplexity will den AI-Computer nicht nur im Browser lassen",
@@ -126,7 +133,10 @@
       "source": {
         "name": "Perplexity Blog",
         "url": "https://www.perplexity.ai/hub/blog"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-21-3.svg"
     },
     {
       "title": "Google soll Gemini in einen Chip gießen wollen",
@@ -150,7 +160,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/googles-frozen-v2-chip-reportedly-bakes-geminis-architecture-directly-into-silicon-for-efficiency-gains/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-21-4.svg"
     },
     {
       "title": "NVIDIA bringt World Models näher an Roboter, Kameras und Fabrikhallen",
@@ -174,7 +187,10 @@
       "source": {
         "name": "NVIDIA auf Hugging Face",
         "url": "https://huggingface.co/blog/nvidia/cosmos3edge"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-21-5.svg"
     },
     {
       "title": "Qwen zeigt, dass gute AI-Stimmen jetzt auch mehrsprachig und steuerbar werden",
@@ -203,7 +219,10 @@
       "source": {
         "name": "Qwen-Audio-3.0-TTS Projektseite",
         "url": "https://funaudiollm.github.io/qwen-audio-3.0-tts/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-21-6.svg"
     }
   ],
   "sources": [
@@ -235,5 +254,7 @@
       "name": "THE DECODER",
       "url": "https://the-decoder.com/alibabas-qwen-audio-3-0-tts-plus-tops-the-competition-in-the-text-to-speech-rankings/"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 41
 }

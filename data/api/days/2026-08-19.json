@@ -52,7 +52,8 @@
   "hero": {
     "topic": "Codex in Unternehmen, AI-Governance, ChatGPT-Werbung, Agenten-Gedächtnis, Multi-Vector-Suche und Prompt-Versionierung",
     "accent": "#14b8a6",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 19.08.2026"
+    "image_alt": "Titelbild der KI-News vom 19.08.2026: der KIFlowstate-Ball, wachsam",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-19.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-19.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-19.html",
@@ -89,7 +90,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-19-1.svg"
     },
     {
       "title": "OpenAI bringt nationale Sicherheit aus der Modellfrage in die Aufsichtsfrage",
@@ -118,7 +122,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-19-2.svg"
     },
     {
       "title": "IBM fragt auf Hugging Face: Wie viel Gedächtnis braucht ein Agent wirklich?",
@@ -143,7 +150,10 @@
       "source": {
         "name": "Hugging Face / IBM Research",
         "url": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-19-3.svg"
     },
     {
       "title": "Hugging Face macht bessere Suche weniger nach Keyword-Lotto aussehen",
@@ -168,7 +178,10 @@
       "source": {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/multi-vector-encoder"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-19-4.svg"
     },
     {
       "title": "Mistral behandelt Prompts und Skills endlich wie Arbeitsmaterial, nicht wie Chat-Notizen",
@@ -197,7 +210,10 @@
       "source": {
         "name": "Mistral AI News",
         "url": "https://mistral.ai/news"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-19-5.svg"
     },
     {
       "title": "ChatGPT-Werbung kommt in Europa näher an den Alltag",
@@ -227,7 +243,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-19-6.svg"
     }
   ],
   "sources": [
@@ -269,5 +288,7 @@
     }
   ],
   "item_count": 6,
-  "source_count": 9
+  "source_count": 9,
+  "mood": "alert",
+  "issue": 70
 }

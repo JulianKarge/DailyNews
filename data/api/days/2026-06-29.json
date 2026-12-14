@@ -33,7 +33,8 @@
   "hero": {
     "topic": "GPT-5.6 Sol, AI-Arbeitsmarkt, Brain2Qwerty und Coding-Agent-Sicherheit",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 29.06.2026"
+    "image_alt": "Titelbild der KI-News vom 29.06.2026: der KIFlowstate-Ball, wachsam",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-29.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-29.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-29.html",
@@ -64,7 +65,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/openais-claude-mythos-competitor-gpt-5-6-sol-launches-under-government-controlled-access-it-calls-unsustainable/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-29-1.svg"
     },
     {
       "title": "OpenAI kartiert Europas AI-Arbeitsmarkt und den möglichen Aufgabenwandel",
@@ -87,7 +91,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/mapping-ai-jobs-transition-eu"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-29-2.svg"
     },
     {
       "title": "Meta zeigt Brain2Qwerty als Forschungsweg für nicht-invasive Kommunikation",
@@ -110,7 +117,10 @@
       "source": {
         "name": "Meta AI Blog",
         "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-29-3.svg"
     },
     {
       "title": "Claude-Code-Vorfall zeigt Sicherheitsrisiken bei Coding-Agenten",
@@ -133,7 +143,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/claude-code-runs-a-github-repos-hidden-malware-without-verification-giving-attackers-full-control/"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-29-4.svg"
     }
   ],
   "item_count": 4,
@@ -165,5 +178,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-29.md",
     "html_url": "pages/2026-06-29.html"
-  }
+  },
+  "mood": "alert",
+  "issue": 19
 }

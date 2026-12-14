@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-13",
+  "date": "2026-11-13",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 13.11.2026",
+  "title": "Daily AI News, Freitag, 13.11.2026",
+  "issue": 156,
+  "dek": "Claude for Manufacturing für die Fertigung, Sheets-Canvas als eigener Link in Google Workspace und neue Vertragsklauseln für Datenübermittlungen.",
+  "summary": "Der Tag verbindet Praxis und Pflicht: Ein Plugin nimmt Fertigungsbetrieben Schreibarbeit ab, ein Google-Update macht Tabellen als Mini-App teilbar, und der Europäische Datenschutzausschuss erweitert die Auswahl bei Vertragsklauseln. Jedes Mal lohnt die Frage, wer im Betrieb darauf Zugriff hat.",
+  "mood": "curious",
+  "ball_take": "Ein Plugin schreibt Angebote vor, ein Link teilt Tabellen, eine Klausel wird breiter: Es lohnt sich, bei jedem zu fragen, wer Zugriff hat.",
+  "fact": {
+    "value": "17",
+    "label": "spezialisierte Fähigkeiten bringt das Plugin Claude for Manufacturing mit, laut Bericht von The Decoder."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Fertigung",
+    "Plugin",
+    "Google",
+    "Sheets",
+    "Workspace",
+    "Freigabe",
+    "Datenschutz",
+    "EDPB",
+    "Standardvertragsklauseln",
+    "Datentransfer"
+  ],
+  "hero": {
+    "topic": "Claude for Manufacturing für die Fertigung, Sheets-Canvas als eigener Link in Google Workspace und neue Vertragsklauseln für Datenübermittlungen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-13.svg",
+    "image_alt": "Titelbild der KI-News vom 13.11.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-13.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-13.html",
+  "items": [
+    {
+      "title": "Claude for Manufacturing: Plugin unterstützt Fertigungsbetriebe bei Angeboten und Qualität",
+      "summary": "Anthropic hat ein Plugin für die Fertigung vorgestellt, das Claude mit Software wie Autodesk Fusion, Oracle NetSuite, Microsoft 365 und Infor verbindet. Es bringt 17 spezialisierte Fähigkeiten mit, etwa Angebote aus echten Lagerdaten entwerfen, Lieferanten vergleichen und Qualitätsberichte erstellen. Claude liefert Entwürfe, steuert aber keine Maschinen und schreibt nicht in die führenden Systeme.",
+      "why_it_matters": "Für Produktionsbetriebe im Mittelstand ist das interessant, weil Angebotsanfragen, Abweichungsberichte und Morgenberichte viel Schreibarbeit sind. Die Ergebnisse verweisen auf die Ursprungsdokumente, sodass Ihre Fachleute prüfen und freigeben. Das Plugin gibt es in bezahlten Team- und Enterprise-Tarifen. Starten Sie mit einem klar abgegrenzten Ablauf, etwa Angeboten, bevor Sie mehr anbinden.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-13",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-13-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/claude-for-manufacturing-anthropics-neues-plugin-macht-ki-zum-assistenten-in-der-industrieautomation/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/claude-for-manufacturing-anthropics-neues-plugin-macht-ki-zum-assistenten-in-der-industrieautomation/"
+        },
+        {
+          "name": "Claude Fertigung",
+          "url": "https://claude.com/de/solutions/manufacturing"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Fertigung",
+        "Plugin"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Sheets: Canvas lässt sich als eigener Link veröffentlichen",
+      "summary": "Google hat angekündigt, dass sich ein Sheets-Canvas, also eine kleine App auf Basis einer Tabelle, mit eigenem Link veröffentlichen lässt. Empfänger sehen die Mini-App nur lesend, ohne Zugriff auf die Ursprungstabelle. Der Link hat eine eigene Zielgruppen-Einstellung und lässt sich automatisch aktualisieren oder als feste Momentaufnahme bereitstellen.",
+      "why_it_matters": "So können Sie Kunden oder Partnern etwa eine Preisübersicht oder einen Projektstand zeigen, ohne die ganze Tabelle freizugeben. Die Funktion ist für Nutzer standardmäßig an und nutzt die vorhandene Freigabe fürs Web. Administratoren sollten deshalb in der Drive-Freigabeeinstellung prüfen, ob externe Veröffentlichungen erlaubt sein sollen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-11",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-13-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Sheets",
+        "Workspace",
+        "Freigabe"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Datenschutzausschuss erkennt weitere Vertragsklauseln für Weiterleitungen an",
+      "summary": "Der Europäische Datenschutzausschuss hat in einer Stellungnahme zwei zusätzliche Mustervertragsklauseln für Weitergaben personenbezogener Daten gebilligt: die des Europarats und die des Ibero-Amerikanischen Datenschutznetzwerks. Sie dürfen für Daten genutzt werden, die zunächst unter den EU-Standardvertragsklauseln übermittelt wurden, wenn die Bedingungen der Kommission eingehalten sind.",
+      "why_it_matters": "Das betrifft Betriebe, deren Dienstleister Daten weiterreichen, etwa KI-Anbieter mit Unterauftragnehmern. Fragen Sie bei Anbietern nach, auf welche Klauseln sie sich bei Weiterleitungen stützen, und halten Sie die Antworten in Ihrem Verzeichnis der Verarbeitungstätigkeiten fest. Selbst ändern müssen Sie meist nichts, die Dokumentation sollte aber stimmen.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-11-13",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-13-3.svg",
+      "source": {
+        "name": "Europäischer Datenschutzausschuss",
+        "url": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en"
+      },
+      "sources": [
+        {
+          "name": "Europäischer Datenschutzausschuss",
+          "url": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en"
+        }
+      ],
+      "tags": [
+        "Datenschutz",
+        "EDPB",
+        "Standardvertragsklauseln",
+        "Datentransfer"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/claude-for-manufacturing-anthropics-neues-plugin-macht-ki-zum-assistenten-in-der-industrieautomation/"
+    },
+    {
+      "name": "Claude Fertigung",
+      "url": "https://claude.com/de/solutions/manufacturing"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html"
+    },
+    {
+      "name": "Europäischer Datenschutzausschuss",
+      "url": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en"
+    }
+  ]
+}

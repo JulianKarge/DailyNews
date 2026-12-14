@@ -37,7 +37,8 @@
   "hero": {
     "topic": "AI wird organisatorischer: Wirtschaftsdaten, Enterprise-Agenten, Agenten-Gedächtnis und steuerbare Modellkosten",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 15.09.2026"
+    "image_alt": "Titelbild der KI-News vom 15.09.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-15.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-15.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-15.html",
@@ -64,7 +65,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026/"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-15-1.svg"
     },
     {
       "title": "xAI verkauft Grok Bot als dauerhaften Kollegen, nicht als Chatfenster",
@@ -88,7 +92,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-15-2.svg"
     },
     {
       "title": "Coding-Agenten bekommen ein Gedächtnis, das dem Team gehört",
@@ -112,7 +119,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/funes"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-15-3.svg"
     },
     {
       "title": "GitHub lässt Copilot zwischen Sparmodus und Hirnschmalz wählen",
@@ -136,7 +146,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-09-14-configure-cost-and-quality-in-copilot-auto-model-selection"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-15-4.svg"
     }
   ],
   "sources": [
@@ -156,5 +169,7 @@
       "name": "GitHub Changelog",
       "url": "https://github.blog/changelog/2026-09-14-configure-cost-and-quality-in-copilot-auto-model-selection"
     }
-  ]
+  ],
+  "mood": "calm",
+  "issue": 97
 }

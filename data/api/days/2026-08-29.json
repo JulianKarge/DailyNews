@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-29",
+  "date": "2026-08-29",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 29.08.2026",
+  "title": "Daily AI News, Samstag, 29.08.2026",
+  "issue": 80,
+  "dek": "Google Kalender erkennt Teams-, Zoom- und Webex-Links in Einladungen besser und lässt Veranstalter die Antwortmails zu Terminen abschalten.",
+  "summary": "Ein ruhiger Samstag mit zwei kleinen Verbesserungen im Google Kalender. Beide sparen im Büroalltag Klicks und Mails, ohne dass jemand etwas einrichten muss.",
+  "mood": "calm",
+  "ball_take": "Zwei kleine Kalender-Neuerungen, die im Alltag mehr Ruhe bringen als so mancher große Start.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Kalender",
+    "Teams",
+    "Zoom",
+    "Webex",
+    "Workspace"
+  ],
+  "hero": {
+    "topic": "Google Kalender erkennt Teams-, Zoom- und Webex-Links in Einladungen besser und lässt Veranstalter die Antwortmails zu Terminen abschalten.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-29.svg",
+    "image_alt": "Titelbild der KI-News vom 29.08.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-29.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-29.html",
+  "items": [
+    {
+      "title": "Google Kalender erkennt Teams-, Zoom- und Webex-Links in Einladungen",
+      "summary": "Google hat den Kalender besser mit fremden Videokonferenz-Diensten verzahnt. Lädt man Externe zu einem Termin mit Teams-, Zoom- oder Webex-Link ein, trägt der Kalender die Adresse automatisch ins Feld Ort ein. Bei eingehenden Einladungen liest er Link, Meeting-ID und Kennwort aus und zeigt einen Knopf zum Beitreten.",
+      "why_it_matters": "Wer mit Kunden arbeitet, die Outlook oder einen anderen Kalender nutzen, muss Einwahldaten nicht mehr von Hand kopieren. Das senkt die Zahl der Rückfragen vor einem Termin. Die Funktion ist für alle Workspace-Kunden standardmäßig an, Administratoren können sie nicht abschalten.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-29-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/improving-google-calendars-interoperability-with-third-party-video-conferencing-solutions.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/improving-google-calendars-interoperability-with-third-party-video-conferencing-solutions.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Kalender",
+        "Teams",
+        "Zoom",
+        "Webex"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Kalender: Antwortmails zu Einladungen lassen sich pro Termin abschalten",
+      "summary": "Veranstalter können im Google Kalender künftig für jeden Termin entscheiden, ob sie E-Mails erhalten, wenn Gäste zu- oder absagen. Das Häkchen ist standardmäßig gesetzt. Entfernt man es, kommen auch automatische Abwesenheitsantworten nicht mehr beim Veranstalter an, der Status bleibt aber im Termin sichtbar.",
+      "why_it_matters": "Das hilft vor allem bei großen Terminen wie Kundenveranstaltungen oder Betriebsversammlungen, bei denen sonst das Postfach volläuft. Bei wiederkehrenden Terminen gilt die Einstellung nur für die ganze Serie. Gäste mit fremden Kalenderprogrammen sehen dann allerdings keine Antworten mehr, schauen Sie also vorher, ob Sie Zusagen wirklich nicht brauchen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-29-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/suppress-email-responses-to-calendar-invitations-and-updates.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/suppress-email-responses-to-calendar-invitations-and-updates.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Kalender",
+        "Workspace"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/08/improving-google-calendars-interoperability-with-third-party-video-conferencing-solutions.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/08/suppress-email-responses-to-calendar-invitations-and-updates.html"
+    }
+  ]
+}

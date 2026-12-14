@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-06",
+  "date": "2026-11-06",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 06.11.2026",
+  "title": "Daily AI News, Freitag, 06.11.2026",
+  "issue": 149,
+  "dek": "Google Workspace verschlüsselt vertrauliche Dateien nach Regeln automatisch, und OpenAI startet mit GPT-6 Cyber ein Sicherheitsmodell für geprüfte Kunden.",
+  "summary": "Beide Meldungen betreffen Sicherheit, aber aus verschiedenen Richtungen: der Schutz vertraulicher Dateien im Alltag und Werkzeuge, die Schwachstellen suchen. Für kleine Betriebe sind sie meist ein Hinweis auf kommende Möglichkeiten.",
+  "mood": "calm",
+  "ball_take": "Automatische Verschlüsselung und ein Prüfmodell für Profis: nichts zum Sofortumbau, aber gut zu wissen.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Workspace",
+    "Verschlüsselung",
+    "Drive",
+    "OpenAI",
+    "GPT-6 Cyber",
+    "Sicherheitslücken",
+    "Codex"
+  ],
+  "hero": {
+    "topic": "Google Workspace verschlüsselt vertrauliche Dateien nach Regeln automatisch, und OpenAI startet mit GPT-6 Cyber ein Sicherheitsmodell für geprüfte Kunden.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-06.svg",
+    "image_alt": "Titelbild der KI-News vom 06.11.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-06.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-06.html",
+  "items": [
+    {
+      "title": "Google Workspace verschlüsselt vertrauliche Dateien jetzt regelbasiert automatisch",
+      "summary": "Google hat in der Beta die automatische clientseitige Verschlüsselung für vertrauliche Dateien in Drive vorgestellt. Administratoren legen Regeln fest, wonach Docs, Sheets, Slides, Office-Dateien, PDFs und Bilder an Ort und Stelle verschlüsselt werden, die Dateien behalten ihre Adresse. Die Funktion ist standardmäßig aus und nur für Kunden mit Assured Controls auf Enterprise Plus und Zulassung zur Beta verfügbar.",
+      "why_it_matters": "Für kleine Betriebe mit Standard-Tarifen ist die Funktion noch nicht erreichbar, sie zeigt aber die Richtung: Schutz nach Inhalt statt nach Ordner. Wer mit Gesundheits-, Vertrags- oder Personaldaten arbeitet, kann den Ansatz beim Anbieter erfragen. Bis dahin helfen klare Freigaberegeln und regelmäßige Prüfung, wer auf welche Ordner zugreifen darf.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-05",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-06-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace",
+        "Verschlüsselung",
+        "Drive"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI startet GPT-6 Cyber für geprüfte Sicherheitskunden",
+      "summary": "OpenAI hat GPT-6 Cyber vorgestellt, ein Modell, das ausnutzbare Schwachstellen finden und prüfen soll. Zugang gibt es zunächst über Schnittstelle und Codex nur für ausgewählte, freigegebene Kunden des Programms Daybreak Red, die Ausweitung ist angekündigt. Der Zugriff erfordert standardmäßig eine Freigabe über feste IP-Adressen. OpenAI berichtet, das Modell habe 81 schwere Firefox-Lücken gefunden und 948 Linux-Kernel-Exploits entwickelt.",
+      "why_it_matters": "Für Betriebe ohne eigene Sicherheitsabteilung ist das kein Werkzeug, mittelbar aber ein Hinweis: Lücken werden schneller gefunden, und Updates sollten entsprechend schneller eingespielt werden. Fragen Sie Ihren IT-Dienstleister, wie schnell er Sicherheitsupdates für Server und Webseiten einspielt. Die Leistungsangaben stammen von OpenAI selbst.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-05",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-06-2.svg",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-cyber"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-cyber"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "GPT-6 Cyber",
+        "Sicherheitslücken",
+        "Codex"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber"
+    }
+  ]
+}

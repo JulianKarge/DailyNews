@@ -47,7 +47,8 @@
   "hero": {
     "topic": "Agenten und Modelle werden praktischer: Copilot, Sicherheitsmonitoring, Computer-Use-Lernen, Video-Workflows und lokale Inferenz",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 22.09.2026"
+    "image_alt": "Titelbild der KI-News vom 22.09.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-22.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-22.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-22.html",
@@ -78,7 +79,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-22-1.svg"
     },
     {
       "title": "Google baut einen Rauchmelder für Unternehmens-Agenten",
@@ -102,7 +106,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/agent-anomaly-detection-now-in-private-preview-on-the-gemini-enterprise-agent-platform/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-22-2.svg"
     },
     {
       "title": "Perplexity trainiert Computer-Use an echten Fehlgriffen",
@@ -126,7 +133,10 @@
       "source": {
         "name": "Perplexity Blog",
         "url": "https://www.perplexity.ai/hub/blog/learning-from-real-world-mistakes"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-22-3.svg"
     },
     {
       "title": "Astra wird bei Higgsfield zum Schnellgang für Video-Werbung",
@@ -150,7 +160,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-22-4.svg"
     },
     {
       "title": "Hugging Face macht lokale Modelle weniger zur Bastelzone",
@@ -175,7 +188,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/transformers-llama-cpp-quants"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-22-5.svg"
     },
     {
       "title": "Video-Modelle bekommen Agenten, die prüfen statt nur rendern",
@@ -199,7 +215,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2609.24997v1"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-22-6.svg"
     }
   ],
   "sources": [
@@ -231,5 +250,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2609.24997v1"
     }
-  ]
+  ],
+  "mood": "curious",
+  "issue": 104
 }

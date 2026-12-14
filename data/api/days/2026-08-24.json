@@ -48,7 +48,8 @@
   "hero": {
     "topic": "Vision-Agenten, überprüfbare Agenten-Workflows, Prompt-Software, Content Credentials und regionale AI-Inferenz",
     "accent": "#6366f1",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 24.08.2026"
+    "image_alt": "Titelbild der KI-News vom 24.08.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-24.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-24.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-24.html",
@@ -76,7 +77,10 @@
       "source": {
         "name": "DeepSeek API Docs",
         "url": "https://api-docs.deepseek.com/zh-cn/updates/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-24-1.svg"
     },
     {
       "title": "Agenten-Workflows brauchen Belege, nicht nur bravere Prompts",
@@ -100,7 +104,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2608.21341v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-24-2.svg"
     },
     {
       "title": "Replit senkt die Einstiegshürde für Software per Prompt",
@@ -129,7 +136,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-24-3.svg"
     },
     {
       "title": "Google gibt Medien-Herkunft einen lokalen Prüfknopf",
@@ -154,7 +164,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/introducing-credentio-open-source-c-library-for-c2pa-content-credentials-from-google/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-24-4.svg"
     },
     {
       "title": "Mistral verkauft Souveränität jetzt als Inferenz-Frage",
@@ -179,7 +192,10 @@
       "source": {
         "name": "Mistral AI",
         "url": "https://mistral.ai/news/regional-inference-open-models-new-compute/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-24-5.svg"
     }
   ],
   "sources": [
@@ -207,5 +223,7 @@
       "name": "Mistral AI",
       "url": "https://mistral.ai/news/regional-inference-open-models-new-compute/"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 75
 }

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-27",
+  "date": "2026-11-27",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 27.11.2026",
+  "title": "Daily AI News, Freitag, 27.11.2026",
+  "issue": 170,
+  "dek": "Die Verbraucherzentrale Niedersachsen mahnt Anthropic und OpenAI wegen Abo-Klauseln ab, und Microsoft beschreibt, wie staatliche Hackergruppen das KI-Angriffsprogramm ARTEX nutzen.",
+  "summary": "Beide Meldungen zeigen die Schattenseite der Werkzeuge: bei KI-Abos unklare Preise und Klauseln, bei KI-Agenten schnellere Angriffe. Wer Claude oder ChatGPT zahlt und IT betreibt, sollte Verträge und Zugänge einmal gründlich ansehen.",
+  "mood": "alert",
+  "ball_take": "Klauseln lesen und Zugänge absichern: Heute ist ein guter Tag für beides.",
+  "fact": {
+    "value": "151.000",
+    "label": "Fehlgeschlagene Anmeldeversuche in einer ARTEX-Kampagne, die Microsoft laut The Next Web protokollierte."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Anthropic",
+    "OpenAI",
+    "Verbraucherzentrale",
+    "Abo",
+    "Preise",
+    "Microsoft",
+    "ARTEX",
+    "KI-Agenten",
+    "Cybersicherheit",
+    "Mehrfaktor"
+  ],
+  "hero": {
+    "topic": "Die Verbraucherzentrale Niedersachsen mahnt Anthropic und OpenAI wegen Abo-Klauseln ab, und Microsoft beschreibt, wie staatliche Hackergruppen das KI-Angriffsprogramm ARTEX nutzen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-27.svg",
+    "image_alt": "Titelbild der KI-News vom 27.11.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-27.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-27.html",
+  "items": [
+    {
+      "title": "Verbraucherzentrale mahnt Anthropic und OpenAI wegen Abo-Klauseln ab",
+      "summary": "Die Verbraucherzentrale Niedersachsen hat am 26. November Abmahnungen an die irischen Gesellschaften von Anthropic (Claude) und OpenAI (ChatGPT) geschickt. Eine Abmahnung ist die förmliche Aufforderung, ein Verhalten zu unterlassen. Bei Claude kritisiert sie Preise ohne Steuern und eine Klausel, nach der Preise und Pläne nach Ermessen des Anbieters geändert werden können. Bei ChatGPT geht es um die geplante Zusammenlegung von Chat und Arbeitsbereich im Plus-Tarif und die Umstellung der Nutzung auf Token statt Nachrichten.",
+      "why_it_matters": "Wenn Ihr Betrieb Claude oder ChatGPT im Abo nutzt, lohnt ein Blick in Rechnungen und Tarifbedingungen: Sind Preise netto oder brutto ausgewiesen, und wurde Ihr Tarif ohne Ihre Zustimmung geändert? Die Verbraucherzentrale rät, nicht vereinbarte Änderungen zu beanstanden und Belege aufzubewahren. Eine Abmahnung ist noch kein Urteil, Fristen oder Antworten der Anbieter nennt die Mitteilung nicht.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-11-26",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-27-1.svg",
+      "source": {
+        "name": "Verbraucherzentrale Niedersachsen",
+        "url": "https://www.verbraucherzentrale-niedersachsen.de/node/127562"
+      },
+      "sources": [
+        {
+          "name": "Verbraucherzentrale Niedersachsen",
+          "url": "https://www.verbraucherzentrale-niedersachsen.de/node/127562"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "Verbraucherzentrale",
+        "Abo",
+        "Preise"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Microsoft: Staatliche Hacker nutzen das KI-Angriffsprogramm ARTEX",
+      "summary": "Microsoft Threat Intelligence berichtet, dass auch staatlich gesteuerte Gruppen aus China und Nordkorea sowie finanziell motivierte Angreifer das Programm ARTEX nutzen. Es steuert mehrere KI-Agenten: einer plant, andere führen Werkzeuge aus, ein dritter protokolliert. Laut Microsoft kann ARTEX je nach Abwehr in Minuten vom Auskundschaften zu privilegierten Rechten gelangen. In einer Kampagne zählte Microsoft über 151.000 fehlgeschlagene Anmeldungen. Neue Angriffstechniken bringt das Programm nicht mit, es nutzt gängige Prüfwerkzeuge.",
+      "why_it_matters": "Microsoft empfiehlt unter anderem, Anmeldungen zu begrenzen, Mehrfaktor-Anmeldung einzusetzen, die nicht auf Phishing hereinfällt, und Geheimnisse zu erneuern, die in Code oder Repositories auftauchen. Für Ihren Betrieb heißt das: Prüfen Sie, ob Zugangsdaten oder Schlüssel irgendwo im Klartext liegen, und schalten Sie die Zwei-Faktor-Anmeldung für Cloud-Konten ein. Gegen schnelle, automatisierte Angriffe zählt vor allem, dass die Basis stimmt.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-26",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-27-2.svg",
+      "source": {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers"
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "ARTEX",
+        "KI-Agenten",
+        "Cybersicherheit",
+        "Mehrfaktor"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Verbraucherzentrale Niedersachsen",
+      "url": "https://www.verbraucherzentrale-niedersachsen.de/node/127562"
+    },
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers"
+    }
+  ]
+}

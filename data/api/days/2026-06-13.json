@@ -39,7 +39,8 @@
   "hero": {
     "topic": "AI Models, Policy & Developer Tools",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Samstag, 13.06.2026"
+    "image_alt": "Titelbild der KI-News vom 13.06.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-13.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-13.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-13.html",
@@ -73,7 +74,10 @@
         "Policy",
         "Reliability"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-13-1.svg"
     },
     {
       "title": "Kimi K2.7 Code rückt Preis-Leistung bei Coding-Modellen in den Fokus",
@@ -100,7 +104,10 @@
         "Coding",
         "Pricing"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-13-2.svg"
     },
     {
       "title": "OpenAI veröffentlicht Academy-Kurse für praktische AI-Arbeit und Agenten-Workflows",
@@ -122,7 +129,10 @@
         "Agents",
         "Workflows"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-13-3.svg"
     },
     {
       "title": "Hugging Face stellt Serge als GitHub-nativen AI-Code-Reviewer vor",
@@ -144,7 +154,10 @@
         "Code Review",
         "Developer Tools"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-13-4.svg"
     },
     {
       "title": "Cohere bewirbt North Mini Code als erstes Entwickler-Modell der North-Familie",
@@ -166,7 +179,10 @@
         "Models",
         "Enterprise AI"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-13-5.svg"
     },
     {
       "title": "ServiceNow untersucht bilinguale Voice-Agent-Szenarien mit Frontier-ASR-Modellen",
@@ -188,7 +204,10 @@
         "Benchmarks",
         "Automation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-13-6.svg"
     },
     {
       "title": "BBVA skaliert ChatGPT Enterprise auf 100.000 Mitarbeitende",
@@ -210,7 +229,10 @@
         "Banking",
         "Adoption"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-13-7.svg"
     }
   ],
   "sources": [
@@ -254,5 +276,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-13.md",
     "html_page": "pages/2026-06-13.html"
-  }
+  },
+  "mood": "amazed",
+  "issue": 3
 }

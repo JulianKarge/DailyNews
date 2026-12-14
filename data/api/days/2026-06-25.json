@@ -43,7 +43,8 @@
   "hero": {
     "topic": "Computer-Use-Agenten, neue Modelle, Coding-Tools und AI-Assistenten in Arbeitsumgebungen",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 25.06.2026"
+    "image_alt": "Titelbild der KI-News vom 25.06.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-25.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-25.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-25.html",
@@ -70,7 +71,10 @@
         "Automation",
         "Developer Tools"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-25-1.svg"
     },
     {
       "title": "DeepSeek kündigt DeepSeek-V4 als Preview mit stärkeren Agent-Fähigkeiten an",
@@ -94,7 +98,10 @@
         "API",
         "Reasoning"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-25-2.svg"
     },
     {
       "title": "Anthropic dokumentiert Fable 5 und Mythos 5 – inklusive kurzfristiger Zugriffssperre",
@@ -122,7 +129,10 @@
         "Model Availability",
         "Governance"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-25-3.svg"
     },
     {
       "title": "Cohere positioniert North Mini Code als erstes Entwickler-Modell",
@@ -149,7 +159,10 @@
         "Developer Tools",
         "Model Release"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-25-4.svg"
     },
     {
       "title": "OpenAI aktualisiert ChatGPT Instant mit besserer Intent-Erkennung",
@@ -172,7 +185,10 @@
         "Intent Recognition",
         "Assistants"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-25-5.svg"
     },
     {
       "title": "xAI bringt Grok in Interactive Brokers für Marktanalyse und Order-Workflows",
@@ -196,7 +212,10 @@
         "Assistants",
         "Workflow Integration"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-25-6.svg"
     }
   ],
   "item_count": 6,
@@ -240,5 +259,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-25.md",
     "html_url": "pages/2026-06-25.html"
-  }
+  },
+  "mood": "amazed",
+  "issue": 15
 }

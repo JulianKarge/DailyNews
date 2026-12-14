@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-12",
+  "date": "2026-08-12",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 12.08.2026",
+  "title": "Daily AI News, Mittwoch, 12.08.2026",
+  "issue": 63,
+  "dek": "Eine ifo-Umfrage zeigt, was Firmen von KI für die Löhne erwarten, und ein hessisches Gericht räumt ein, dass ChatGPT-Quellen in einem Beschluss fehlerhaft waren.",
+  "summary": "Zwei Meldungen über Erwartungen und Wirklichkeit: Viele Firmen rechnen mit Folgen von KI für Gehälter, und ein Gerichtsbeschluss zeigt, wie schnell ungeprüfte KI-Recherche Fehler in offizielle Texte trägt.",
+  "mood": "skeptical",
+  "ball_take": "Erwartungen sind keine Messwerte, und ein Link mit chatgpt.com am Ende ist noch keine Quelle.",
+  "fact": {
+    "value": "50,8 %",
+    "label": "der KI-nutzenden Firmen erwarten sinkende Löhne für junge Akademiker, laut ifo-Umfrage unter über 3.000 Betrieben."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "ifo",
+    "Umfrage",
+    "Löhne",
+    "Arbeitsmarkt",
+    "ChatGPT",
+    "Gericht",
+    "Quellenprüfung",
+    "Hessen"
+  ],
+  "hero": {
+    "topic": "Eine ifo-Umfrage zeigt, was Firmen von KI für die Löhne erwarten, und ein hessisches Gericht räumt ein, dass ChatGPT-Quellen in einem Beschluss fehlerhaft waren.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-12.svg",
+    "image_alt": "Titelbild der KI-News vom 12.08.2026: der KIFlowstate-Ball, skeptisch"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-12.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-12.html",
+  "items": [
+    {
+      "title": "ifo: Viele KI-nutzende Firmen erwarten sinkende Löhne",
+      "summary": "Das ifo Institut hat im Juni mehr als 3.000 Unternehmen befragt, die KI bereits einsetzen. Etwa die Hälfte erwartet für die nächsten fünf Jahre sinkende Löhne bei wenig erfahrenen Beschäftigten, bei erfahrenen Kräften ohne Studium sind es gut 40 Prozent. Für Akademiker mit langer Berufserfahrung rechnen mehr Betriebe mit steigenden Löhnen, nämlich 26 Prozent. Es sind Erwartungen der Firmen, keine gemessenen Gehaltsänderungen.",
+      "why_it_matters": "Für Sie als Arbeitgeber ist das kein Beschluss, sondern ein Stimmungsbild. Wer Einsteiger einstellt, sollte bedenken, dass sich ihre Aufgaben durch KI verschieben. Gute Einarbeitung und Weiterbildung im Umgang mit KI zahlen sich eher aus als pauschale Kürzungen. Für Beschäftigte gilt umgekehrt: Wer KI-Werkzeuge sicher beherrscht, steht in den Erwartungen der Firmen besser da.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-08-12",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-12-1.svg",
+      "source": {
+        "name": "ingenieur.de",
+        "url": "https://www.ingenieur.de/karriere/arbeitsleben/ki-drueckt-auf-die-gehaelter-fuer-diese-beschaeftigten-wird-es-besonders-kritisch/"
+      },
+      "sources": [
+        {
+          "name": "ingenieur.de",
+          "url": "https://www.ingenieur.de/karriere/arbeitsleben/ki-drueckt-auf-die-gehaelter-fuer-diese-beschaeftigten-wird-es-besonders-kritisch/"
+        },
+        {
+          "name": "Personalwirtschaft",
+          "url": "https://www.personalwirtschaft.de/news/verguetung/gehalt-unternehmen-erwarten-sinkende-loehne-durch-ki-einsatz-207705/"
+        }
+      ],
+      "tags": [
+        "ifo",
+        "Umfrage",
+        "Löhne",
+        "Arbeitsmarkt"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Hessisches Gericht räumt Fehler bei ChatGPT-Quellen im Beschluss ein",
+      "summary": "In einem Beschluss vom 24. Juni zu Aufenthaltsrechten ukrainischer Staatsangehöriger waren mehrere Quellenlinks erkennbar aus ChatGPT übernommen. Einige Angaben waren falsch, etwa ein Dekret mit dem falschen Jahr. Das Gericht räumte die Fehler ein und erklärte, ChatGPT sei nur eine von mehreren Quellen gewesen. Auf das Ergebnis hätten die Fehler keinen Einfluss.",
+      "why_it_matters": "Der Fall zeigt das Risiko, das auch in Betrieben besteht: KI-Antworten werden mit Quellenlinks kopiert, ohne die Quelle zu öffnen. Legen Sie fest, dass Zahlen, Rechtsangaben und Zitate aus KI-Recherchen vor der Weitergabe an Kunden oder Behörden an der Originalquelle geprüft werden. Das gilt für Angebote, Gutachten und Schreiben gleichermaßen.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-08-11",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-12-2.svg",
+      "source": {
+        "name": "Borncity",
+        "url": "https://borncity.com/news/justiz-nutzt-chatgpt-hessisches-gericht-raeumt-fehler-in-urteil-ein/"
+      },
+      "sources": [
+        {
+          "name": "Borncity",
+          "url": "https://borncity.com/news/justiz-nutzt-chatgpt-hessisches-gericht-raeumt-fehler-in-urteil-ein/"
+        }
+      ],
+      "tags": [
+        "ChatGPT",
+        "Gericht",
+        "Quellenprüfung",
+        "Hessen"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "ingenieur.de",
+      "url": "https://www.ingenieur.de/karriere/arbeitsleben/ki-drueckt-auf-die-gehaelter-fuer-diese-beschaeftigten-wird-es-besonders-kritisch/"
+    },
+    {
+      "name": "Personalwirtschaft",
+      "url": "https://www.personalwirtschaft.de/news/verguetung/gehalt-unternehmen-erwarten-sinkende-loehne-durch-ki-einsatz-207705/"
+    },
+    {
+      "name": "Borncity",
+      "url": "https://borncity.com/news/justiz-nutzt-chatgpt-hessisches-gericht-raeumt-fehler-in-urteil-ein/"
+    }
+  ]
+}

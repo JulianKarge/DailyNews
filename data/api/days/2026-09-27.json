@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-27",
+  "date": "2026-09-27",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 27.09.2026",
+  "title": "Daily AI News, Sonntag, 27.09.2026",
+  "issue": 109,
+  "dek": "Microsoft stellt ein neues Copilot mit Home, Code und Autopilot vor und rechnet vieles nach Verbrauch ab, und eine Studie zeigt, dass Menschen falsche KI-Antworten lieber übernehmen, als zu passen.",
+  "summary": "Zwei Meldungen, ein Thema: Je mächtiger die Assistenten werden, desto wichtiger werden Kostenkontrolle und eigenes Urteil. Das eine betrifft die Rechnung, das andere den Kopf.",
+  "mood": "skeptical",
+  "ball_take": "Verbrauchsabrechnung und KI-Antworten, denen man gern glaubt: beides verdient einen zweiten Blick.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Microsoft",
+    "Copilot",
+    "Autopilot",
+    "Abrechnung",
+    "Studie",
+    "KI-Kompetenz",
+    "Entscheidungen"
+  ],
+  "hero": {
+    "topic": "Microsoft stellt ein neues Copilot mit Home, Code und Autopilot vor und rechnet vieles nach Verbrauch ab, und eine Studie zeigt, dass Menschen falsche KI-Antworten lieber übernehmen, als zu passen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-27.svg",
+    "image_alt": "Titelbild der KI-News vom 27.09.2026: der KIFlowstate-Ball, skeptisch"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-27.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-27.html",
+  "items": [
+    {
+      "title": "Microsoft stellt neues Copilot mit Home, Code und Autopilot vor",
+      "summary": "Microsoft hat Copilot neu aufgestellt. Home führt Chat und Cowork zusammen, Code baut aus Beschreibungen kleine Apps, Tracker und Dashboards, und Autopilot, früher Scout, erledigt wiederkehrende Aufgaben in der Cloud ohne Aufforderung. Home und Code kommen zunächst ins Frontier-Programm, Autopilot als private Vorschau.",
+      "why_it_matters": "Für Betriebe ist die Abrechnung entscheidend: Chat und Copilot in Word, Excel, Outlook und Teams laufen über die feste Lizenz, Cowork, Code, Autopilot und Spitzenmodelle werden nach Verbrauch berechnet. Preise nennt der Beitrag nicht. Klären Sie mit Ihrem Partner, wie Sie Ausgaben begrenzen, bevor Mitarbeitende solche Funktionen freischalten.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-25",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-27-1.svg",
+      "source": {
+        "name": "Microsoft Official Blog",
+        "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Official Blog",
+          "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Autopilot",
+        "Abrechnung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Studie: Menschen übernehmen falsche KI-Antworten, statt zu passen",
+      "summary": "In fünf Experimenten mit 3.132 Teilnehmenden sank die Bereitschaft, eine Frage unbeantwortet zu lassen, fast auf null, sobald ein KI-Modell Rat gab. Die Forschenden nutzten Fragen, bei denen das Modell fast immer falsch lag. The Decoder berichtet, die Studie sei im Artikel nicht verlinkt, die Verfasser nennt er nicht.",
+      "why_it_matters": "Für den Büroalltag heißt das: Wer von KI einen Vorschlag bekommt, widerspricht seltener, auch wenn er es nicht sicher weiß. Bauen Sie bei wichtigen Entscheidungen wie Preisen oder Verträgen eine feste Gegenprüfung ein. Da die Studie hier nur über eine Zusammenfassung zu belegen ist, nehmen Sie das Ergebnis als Hinweis.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-09-26",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-27-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/ki-erzeugt-scheinkompetenz-menschen-uebernehmen-eher-falsche-ki-antworten-als-ich-weiss-es-nicht-zu-sagen/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/ki-erzeugt-scheinkompetenz-menschen-uebernehmen-eher-falsche-ki-antworten-als-ich-weiss-es-nicht-zu-sagen/"
+        }
+      ],
+      "tags": [
+        "Studie",
+        "KI-Kompetenz",
+        "Entscheidungen"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Microsoft Official Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/ki-erzeugt-scheinkompetenz-menschen-uebernehmen-eher-falsche-ki-antworten-als-ich-weiss-es-nicht-zu-sagen/"
+    }
+  ]
+}

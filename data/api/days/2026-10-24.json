@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-24",
+  "date": "2026-10-24",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 24.10.2026",
+  "title": "Daily AI News, Samstag, 24.10.2026",
+  "issue": 136,
+  "dek": "Canva bringt mit Craft ein eigenes Bildmodell für Design heraus, und Mistral und NVIDIA wollen KI in Konstruktion und Simulation für die Industrie voranbringen.",
+  "summary": "Beide Meldungen zeigen KI, die in Fachwerkzeuge einzieht: ins Designprogramm und in die technische Entwicklung. Für den Mittelstand zählt vor allem, ob daraus nutzbare Werkzeuge werden, bei Canva ist es schon so, bei Mistral und NVIDIA steht vieles noch auf dem Plan.",
+  "mood": "curious",
+  "ball_take": "Ein Bildmodell zum Ausprobieren und ein Industrie-Plan zum Beobachten: Heute lohnt sich ein ruhiger Blick.",
+  "fact": {
+    "value": "55",
+    "label": "Sprachen kann Canva Craft laut The Decoder als Text in Bildern setzen."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Canva",
+    "Craft",
+    "Bildmodell",
+    "Design",
+    "Mistral",
+    "NVIDIA",
+    "Industrie",
+    "Simulation"
+  ],
+  "hero": {
+    "topic": "Canva bringt mit Craft ein eigenes Bildmodell für Design heraus, und Mistral und NVIDIA wollen KI in Konstruktion und Simulation für die Industrie voranbringen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-24.svg",
+    "image_alt": "Titelbild der KI-News vom 24.10.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-24.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-24.html",
+  "items": [
+    {
+      "title": "Canva stellt mit Craft ein eigenes Bildmodell für Design vor",
+      "summary": "Canva hat mit Craft sein erstes selbst entwickeltes Bildmodell vorgestellt. Die hauseigene Forschung hat es von Grund auf trainiert, vor allem mit Designvorlagen statt mit Fotos. Laut dem Fachportal The Decoder plant das Modell Aufbau, Proportionen und Text vor dem Erzeugen, liefert Bilder bis 2K in mehr als 30 Seitenverhältnissen und setzt Text in 55 Sprachen. Craft ist für alle Nutzer über Canvas Dream Lab und eine öffentliche Schnittstelle verfügbar.",
+      "why_it_matters": "Wer Social-Media-Grafiken, Flyer oder Präsentationen in Canva baut, bekommt ein Bildmodell, das Layout und Schrift ernst nimmt, statt nur hübsche Fotos zu erzeugen. Mit Magic Layers lassen sich Ergebnisse in bearbeitbare Ebenen zerlegen, das spart den Umweg über ein zweites Programm. Prüfen Sie bei Firmenmaterial trotzdem Logo, Farben und Schreibweisen, bevor etwas nach außen geht.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-24-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/canva-launches-craft-its-first-in-house-image-model"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/canva-launches-craft-its-first-in-house-image-model"
+        }
+      ],
+      "tags": [
+        "Canva",
+        "Craft",
+        "Bildmodell",
+        "Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Mistral und NVIDIA wollen KI für Konstruktion und Simulation entwickeln",
+      "summary": "Mistral und NVIDIA haben eine Zusammenarbeit für technische Entwicklung angekündigt. Mistrals Modell Large 4 soll mit eigenen Daten- und Physik-Pipelines und NVIDIA-Software zu Arbeitsabläufen verbunden werden, die Simulation, Modellentwicklung und Konstruktion in einer Schleife verknüpfen. Geplant sind offene Tests und Datensätze für Physikmodelle sowie Prüfungen für KI-Agenten in Konstruktions- und Chipentwurfs-Software. Genannte Zielbranchen sind Luftfahrt, Autoindustrie und Halbleiter, Kunden nennt die Meldung nicht.",
+      "why_it_matters": "Für Maschinenbauer und Zulieferer ist das eine Ankündigung, noch kein Produkt, das Sie morgen buchen können. Interessant ist der Plan für offene Vergleichstests: Sie könnten künftig prüfen, wie gut KI bei Simulation und Konstruktion tatsächlich arbeitet. Behalten Sie die Entwicklung im Blick und fragen Sie Ihre CAD- und Simulationsanbieter, welche KI-Anbindungen sie planen.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-10-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-24-2.svg",
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering"
+      },
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering"
+        }
+      ],
+      "tags": [
+        "Mistral",
+        "NVIDIA",
+        "Industrie",
+        "Simulation"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/canva-launches-craft-its-first-in-house-image-model"
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering"
+    }
+  ]
+}

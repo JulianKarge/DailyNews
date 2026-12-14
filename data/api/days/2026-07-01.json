@@ -42,7 +42,8 @@
   "hero": {
     "topic": "Claude Sonnet 5, Fable 5, multimodale Google-APIs, Claude Science und AI-Evaluation",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 01.07.2026"
+    "image_alt": "Titelbild der KI-News vom 01.07.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-01.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-01.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-01.html",
@@ -68,7 +69,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/claude-sonnet-5"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-01-1.svg"
     },
     {
       "title": "Anthropic bringt Claude Fable 5 weltweit zurück und schlägt Jailbreak-Schweregrade vor",
@@ -91,7 +95,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/redeploying-fable-5"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-01-2.svg"
     },
     {
       "title": "Google bringt Nano Banana 2 Lite und Gemini Omni Flash laut Bericht in die API",
@@ -114,7 +121,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/google-launches-nano-banana-2-lite-for-fast-ai-images-and-gemini-omni-flash-for-video-via-api/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-01-3.svg"
     },
     {
       "title": "Claude Science startet als Workbench für wissenschaftliche AI-Arbeit",
@@ -144,7 +154,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/claude-science-ai-workbench"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-01-4.svg"
     },
     {
       "title": "OpenAI führt GeneBench-Pro für realistischere Genomik- und Biologie-Evaluation ein",
@@ -167,7 +180,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/introducing-genebench-pro"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-01-5.svg"
     },
     {
       "title": "OpenAI veröffentlicht neue Daten zur globalen ChatGPT-Adoption",
@@ -190,7 +206,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/how-chatgpt-adoption-has-expanded"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-01-6.svg"
     }
   ],
   "item_count": 6,
@@ -230,5 +249,7 @@
   "legacy": {
     "markdown_url": "news/2026-07-01.md",
     "html_url": "pages/2026-07-01.html"
-  }
+  },
+  "mood": "skeptical",
+  "issue": 21
 }

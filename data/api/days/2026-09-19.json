@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-19",
+  "date": "2026-09-19",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 19.09.2026",
+  "title": "Daily AI News, Samstag, 19.09.2026",
+  "issue": 101,
+  "dek": "Anthropic führt Claude Chat und Cowork in einem Produkt zusammen, und Gemini bekommt Notebooks als Arbeitsraum für Themen und Projekte.",
+  "summary": "Zwei Anbieter räumen ihre Oberflächen auf: Statt getrennter Modi gibt es einen Ort, an dem Gespräche, Dateien und Aufgaben zusammenlaufen. Das erleichtert den Einstieg, verlangt aber ein paar Entscheidungen zur Freigabe.",
+  "mood": "curious",
+  "ball_take": "Weniger Knöpfe, mehr Überblick: Beide Anbieter räumen ihre Oberfläche auf.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Cowork",
+    "Claude Docs",
+    "Google",
+    "Gemini",
+    "Notebook",
+    "Workspace"
+  ],
+  "hero": {
+    "topic": "Anthropic führt Claude Chat und Cowork in einem Produkt zusammen, und Gemini bekommt Notebooks als Arbeitsraum für Themen und Projekte.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-19.svg",
+    "image_alt": "Titelbild der KI-News vom 19.09.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-19.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-19.html",
+  "items": [
+    {
+      "title": "Claude führt Chat und Cowork in einem Produkt zusammen",
+      "summary": "Anthropic fasst Claude Chat und Cowork zu einem Claude zusammen. Claude erkennt selbst, was eine Aufgabe braucht, und arbeitet größere Aufgaben weiter, auch wenn der Laptop zugeklappt ist. Neu sind Claude Docs und Claude Slides: Dokumente und Präsentationen lassen sich im Chat bearbeiten und als PowerPoint oder PDF herunterladen.",
+      "why_it_matters": "Wer Claude bisher nur als Chat nutzt, bekommt Texte und Folien aus einer Oberfläche. Das Rollout beginnt mit den Tarifen Pro, Max und Ultra, Team und Free sollen folgen, ein Termin ist nicht genannt. Claude fragt standardmäßig vor Aktionen nach. Administratoren in Enterprise-Konten werden mindestens 30 Tage vorher informiert.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-19-1.svg",
+      "source": {
+        "name": "Claude Blog",
+        "url": "https://claude.com/blog/cowork-is-now-claude"
+      },
+      "sources": [
+        {
+          "name": "Claude Blog",
+          "url": "https://claude.com/blog/cowork-is-now-claude"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/anthropic-verschmilzt-claude-chat-cowork-und-mehr-in-einem-einzigen-claude-chat/"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Cowork",
+        "Claude Docs"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Notebooks in Gemini: ein Arbeitsraum für Themen und Projekte",
+      "summary": "Google bietet in Gemini Notebooks an, in denen sich Projekte und Gespräche zu einem Thema bündeln lassen. Die Funktion verbindet die Gemini-App mit Gemini Notebook, sodass Material aus dem einen Bereich im anderen genutzt werden kann. Pro Notebook sind bis zu 10 Quellen möglich.",
+      "why_it_matters": "Für Angebotsarbeit, Recherche oder Schulungsunterlagen können Sie Unterlagen zu einem Thema an einem Ort sammeln. Die Notebooks sind für Workspace-Kunden standardmäßig an, Administratoren steuern sie über die Einstellungen für die Gemini-App und Gemini Notebook. Zum Start war das Angebot in Workspace-Konten im Europäischen Wirtschaftsraum nicht freigeschaltet, prüfen Sie Ihre Region.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-19-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/notebooks-in-gemini-dedicated-workspace-for-focused-organized-work-now-for-schools-and-organizations.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/notebooks-in-gemini-dedicated-workspace-for-focused-organized-work-now-for-schools-and-organizations.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Notebook",
+        "Workspace"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude Blog",
+      "url": "https://claude.com/blog/cowork-is-now-claude"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/anthropic-verschmilzt-claude-chat-cowork-und-mehr-in-einem-einzigen-claude-chat/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/notebooks-in-gemini-dedicated-workspace-for-focused-organized-work-now-for-schools-and-organizations.html"
+    }
+  ]
+}

@@ -26,7 +26,8 @@
   "hero": {
     "topic": "Google öffnet seinen Gemini-Agenten für Firmen jeder Größe, Anthropic nimmt Claude Duet aus der Testphase, und OpenAI bringt GPT-6.3 Astra in ChatGPT.",
     "accent": "#3369f2",
-    "image_alt": "Abstrakte KI-News-Karte für Sonntag, 13.12.2026"
+    "image_alt": "Titelbild der KI-News vom 13.12.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-13.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-13.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-13.html",
@@ -51,7 +52,10 @@
         "Workspace",
         "Agenten"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-13-1.svg"
     },
     {
       "title": "Claude Duet verlässt die Testphase, in der EU aber noch nicht verfügbar",
@@ -73,7 +77,10 @@
         "Agenten",
         "EU"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-13-2.svg"
     },
     {
       "title": "OpenAI startet GPT-6.3 Astra in ChatGPT mit dreifacher Nutzung",
@@ -99,7 +106,10 @@
         "GPT-6.3",
         "Preise"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-13-3.svg"
     }
   ],
   "sources": [
@@ -119,5 +129,7 @@
       "name": "CNBC",
       "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
     }
-  ]
+  ],
+  "mood": "calm",
+  "issue": 186
 }

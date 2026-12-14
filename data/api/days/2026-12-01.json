@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-01",
+  "date": "2026-12-01",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 01.12.2026",
+  "title": "Daily AI News, Dienstag, 01.12.2026",
+  "issue": 174,
+  "dek": "Microsoft verkauft Copilot ab sofort auch ohne Microsoft-365-Abo, und Anthropic schaltet Claude Sonnet 4.5 in der API ab.",
+  "summary": "Ein neuer Weg zum Einstieg und eine Abschaltung mit Folgen: Wer Copilot ausprobieren will, hat es leichter, und wer Claude per Schnittstelle in eigene Abläufe eingebaut hat, muss das Modell austauschen.",
+  "mood": "curious",
+  "ball_take": "Eine Tür geht auf, eine fällt zu: Heute lohnt der Blick, welche Modellkennung in Ihren Abläufen steckt.",
+  "fact": {
+    "value": "84 %",
+    "label": "So viel günstiger als Claude sei Copilot für Alltagsnutzer, laut GigaOm-Angabe, die Microsoft zitiert."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Microsoft",
+    "Copilot",
+    "Preise",
+    "Google Workspace",
+    "Plugins",
+    "Anthropic",
+    "Claude",
+    "API",
+    "Sonnet",
+    "Automatisierung"
+  ],
+  "hero": {
+    "topic": "Microsoft verkauft Copilot ab sofort auch ohne Microsoft-365-Abo, und Anthropic schaltet Claude Sonnet 4.5 in der API ab.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-01.svg",
+    "image_alt": "Titelbild der KI-News vom 01.12.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-01.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-01.html",
+  "items": [
+    {
+      "title": "Microsoft verkauft Copilot ab sofort auch ohne Microsoft-365-Abo",
+      "summary": "Microsoft hat am 1. Dezember angekündigt, dass Kunden Copilot ab sofort auch ohne Microsoft-365-Abo kaufen können. Enthalten sind laut Microsoft Modelle von OpenAI und Anthropic, Copilot in Word, Excel und PowerPoint, Chat, Cowork, Code und Autopilot. Über Plugins verbindet sich Copilot auch mit Google Workspace, etwa mit Drive, Sheets, Aufgaben, Kalender und Kontakten. Mit einer Microsoft-365-Lizenz kommen Work IQ, Outlook, Teams und zusätzliche Sicherheitsfunktionen dazu.",
+      "why_it_matters": "Wer Google Workspace nutzt, kann Copilot damit testen, ohne das Büropaket zu wechseln. Preise nennt der Beitrag nicht, und zur Verfügbarkeit in der EU sagt er nichts. Klären Sie das vor einem Test. Der zitierte Preisvergleich eines Analysehauses ist eine Herstellerangabe, rechnen Sie mit Ihren eigenen Nutzerzahlen nach, bevor Sie Tarife vergleichen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-01",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-01-1.svg",
+      "source": {
+        "name": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Copilot Blog",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Preise",
+        "Google Workspace",
+        "Plugins"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Anthropic schaltet Claude Sonnet 4.5 in der API ab",
+      "summary": "Anthropic hat Claude Sonnet 4.5 am 30. November in der Claude-API abgeschaltet. Anfragen an die Kennungen claude-sonnet-4-5 und claude-sonnet-4-5-20250929 liefern seitdem einen Fehler. Als Nachfolger nennt Anthropic Claude Sonnet 5.5 mit der Kennung claude-sonnet-5-5. Bei Amazon Bedrock und Claude Models auf Google Cloud gelten eigene Zeitpläne, dort kann das Datum abweichen.",
+      "why_it_matters": "Wenn Ihre Automationen, etwa in n8n, Make oder einem eigenen Skript, noch die alte Modellkennung nutzen, brechen sie mit einem Fehler ab. Tauschen Sie die Kennung aus, lesen Sie den Migrationsleitfaden von Anthropic und testen Sie wichtige Abläufe danach einmal durch. Fragen Sie bei Dienstleistern nach, ob deren Lösungen schon umgestellt sind.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-01-2.svg",
+      "source": {
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-sonnet-4-5-retired"
+      },
+      "sources": [
+        {
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/claude-sonnet-4-5-retired"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "API",
+        "Sonnet",
+        "Automatisierung"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Microsoft Copilot Blog",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077"
+    },
+    {
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/claude-sonnet-4-5-retired"
+    }
+  ]
+}

@@ -41,7 +41,8 @@
   "hero": {
     "topic": "Open-Weights-Governance, Cohere North Automations, Assistenzrobotik mit Meta-Modellen und NVIDIA Cosmos-H-Dreams",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 28.07.2026"
+    "image_alt": "Titelbild der KI-News vom 28.07.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-28.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-28.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-28.html",
@@ -68,7 +69,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/position-open-weights-models"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-28-1.svg"
     },
     {
       "title": "Cohere will Agenten aus der Tool-Ecke in echte Geschäftsabläufe holen",
@@ -94,7 +98,10 @@
       "source": {
         "name": "Cohere",
         "url": "https://cohere.com/blog/introducing-north-automations-ai-workflows"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-28-2.svg"
     },
     {
       "title": "Meta zeigt offene Vision-Modelle dort, wo Sekunden zählen",
@@ -119,7 +126,10 @@
       "source": {
         "name": "Meta AI",
         "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-28-3.svg"
     },
     {
       "title": "NVIDIA macht Robotertraining ein Stück weniger riskant",
@@ -144,7 +154,10 @@
       "source": {
         "name": "Hugging Face / NVIDIA",
         "url": "https://huggingface.co/blog/nvidia/cosmos-h-dreams"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-28-4.svg"
     }
   ],
   "sources": [
@@ -164,5 +177,7 @@
       "name": "Hugging Face / NVIDIA",
       "url": "https://huggingface.co/blog/nvidia/cosmos-h-dreams"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 48
 }

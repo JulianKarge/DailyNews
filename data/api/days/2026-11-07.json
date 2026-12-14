@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-07",
+  "date": "2026-11-07",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 07.11.2026",
+  "title": "Daily AI News, Samstag, 07.11.2026",
+  "issue": 150,
+  "dek": "Apiiro findet Passwörter in über tausend öffentlichen Claude-Code-Einstellungsdateien, und Gemini in Google Forms wertet Antworten aus Umfragen mit Rechencode aus.",
+  "summary": "Die eine Meldung ist eine Warnung für alle, die mit KI-Programmierwerkzeugen arbeiten, die andere ein Hilfsmittel für Umfragen und Kundenfeedback. Beide hängen an Einstellungen, die man selbst prüfen kann.",
+  "mood": "alert",
+  "ball_take": "Prüfen Sie, was Ihre Werkzeuge speichern, und lassen Sie Umfragen mit Zahlen auswerten statt mit Bauchgefühl.",
+  "fact": {
+    "value": "1.122",
+    "label": "öffentliche Einstellungsdateien enthielten laut Apiiro echte Passwörter oder Schlüssel (nach letsdatascience, 7. November)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Claude Code",
+    "Apiiro",
+    "Zugangsdaten",
+    "GitHub",
+    "Google",
+    "Forms",
+    "Gemini",
+    "Umfragen"
+  ],
+  "hero": {
+    "topic": "Apiiro findet Passwörter in über tausend öffentlichen Claude-Code-Einstellungsdateien, und Gemini in Google Forms wertet Antworten aus Umfragen mit Rechencode aus.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-07.svg",
+    "image_alt": "Titelbild der KI-News vom 07.11.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-07.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-07.html",
+  "items": [
+    {
+      "title": "Claude Code speichert Passwörter in Einstellungsdateien auf GitHub",
+      "summary": "Das Sicherheitsunternehmen Apiiro hat 104.185 öffentliche Kopien der Datei settings.local.json von Claude Code untersucht. In 1.122 davon steckten echte Passwörter oder Schlüssel, insgesamt 1.379 verschiedene. Die Ursache ist die Auswahl Ja und nicht mehr fragen, die den freigegebenen Befehl samt eingetipptem Passwort speichert. Claude Code schließt die Datei zwar über eine globale Ignorierliste von Git aus, das greift aber nicht in jedem Fall.",
+      "why_it_matters": "Wer mit Claude Code arbeitet oder Projekte an eine Agentur gibt, sollte Zugangsdaten nie in Befehle tippen, sondern als Umgebungsvariablen hinterlegen. Apiiro rät, offengelegte Zugänge zuerst zu erneuern und dann die Datei aus der Versionsverwaltung zu entfernen. Prüfen Sie Ihre Projektordner auf Dateien im Ordner .claude und aktivieren Sie die Prüfung auf Geheimnisse bei Ihrem Code-Anbieter.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-07",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-07-1.svg",
+      "source": {
+        "name": "Let's Data Science",
+        "url": "https://letsdatascience.com/news/apiiro-finds-claude-code-approvals-leak-secrets-into-public-99d400fd"
+      },
+      "sources": [
+        {
+          "name": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/apiiro-finds-claude-code-approvals-leak-secrets-into-public-99d400fd"
+        }
+      ],
+      "tags": [
+        "Claude Code",
+        "Apiiro",
+        "Zugangsdaten",
+        "GitHub"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Gemini in Google Forms wertet Antworten aus und schlägt Schritte vor",
+      "summary": "Google hat Gemini in Forms erweitert: In der Ansicht Antworten analysiert es Rückmeldungen, erkennt Trends und Zusammenhänge zwischen Fragen, fasst die Kernaussagen zusammen und schlägt nächste Schritte vor. Dabei führt es Python-Code aus, sodass Zählungen und Prozentwerte auf den echten Daten beruhen. Verfügbar ist die Funktion in Business- und Enterprise-Tarifen, die Einführung läuft bei Rapid-Release-Domains seit dem 2. November.",
+      "why_it_matters": "Kundenumfragen, Mitarbeiterbefragungen und Veranstaltungsfeedback lassen sich schneller auswerten, ohne selbst in Tabellen zu rechnen. Bei Umfragen mit personenbezogenen Angaben klären Sie vorab, ob die Auswertung durch Gemini mit Ihrer Datenschutzinformation vereinbar ist. Bei Scheduled-Release-Domains kommt die Funktion erst ab dem 19. November an.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-05",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-07-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Forms",
+        "Gemini",
+        "Umfragen"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/apiiro-finds-claude-code-approvals-leak-secrets-into-public-99d400fd"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html"
+    }
+  ]
+}

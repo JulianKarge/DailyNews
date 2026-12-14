@@ -32,7 +32,8 @@
   "hero": {
     "topic": "Coding-Agenten, Modelle & AI-Robustheit",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 16.06.2026"
+    "image_alt": "Titelbild der KI-News vom 16.06.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-16.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-16.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-16.html",
@@ -58,7 +59,10 @@
         "Developer Tools",
         "Automation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-16-1.svg"
     },
     {
       "title": "GitHub veröffentlicht offenen Datensatz für mehrsprachige Developer-Inhalte",
@@ -81,7 +85,10 @@
         "LLMs",
         "Developer Tools"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-16-2.svg"
     },
     {
       "title": "xAI ergänzt Grok Build um ein Dashboard für mehrere Coding-Agenten-Sessions",
@@ -105,7 +112,10 @@
         "Developer Tools",
         "Automation"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-16-3.svg"
     },
     {
       "title": "Mistral Medium 3.5 rückt als kombiniertes Chat-, Reasoning- und Code-Modell in den Fokus",
@@ -132,7 +142,10 @@
         "Coding",
         "LLMs"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-16-4.svg"
     },
     {
       "title": "Neuer Benchmark prüft, wie robust AI-Modelle gegenüber russischer Propaganda sind",
@@ -159,7 +172,10 @@
         "Evaluation",
         "Research"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-16-5.svg"
     }
   ],
   "item_count": 5,
@@ -199,5 +215,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-16.md",
     "html_page": "pages/2026-06-16.html"
-  }
+  },
+  "mood": "skeptical",
+  "issue": 6
 }

@@ -1,0 +1,83 @@
+# Checks that GitHub Pages really serves the feed that is in this repository,
+# and that the daily digest has not stalled. See scripts/check_live.py.
+#
+# Runs after every Pages deployment, once a day, and by hand.
+# If files are broken it asks GitHub for one fresh Pages build and checks again.
+# If they are still broken, or the newest day is more than 3 days old, the job
+# fails, and GitHub sends its "workflow run failed" e-mail.
+
+name: feed-check
+
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment"]
+    types: [completed]
+  schedule:
+    - cron: "23 5 * * *" # every day at 05:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write # to request a fresh Pages build through the API
+
+# One check at a time. A newer run waits for the running one.
+concurrency:
+  group: feed-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      # Always compare with the newest commit on main, not with the commit of
+      # the event: several pushes may have been deployed in the meantime.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      # The CDN caches for ten minutes, so a fresh deploy may need that long.
+      - name: Compare the live site with the repository
+        id: first
+        continue-on-error: true
+        run: python scripts/check_live.py --files-only --retries 7 --wait 120
+
+      # At most one extra build per commit: the push itself causes one build,
+      # this step a second one. If two builds already exist for this commit,
+      # another one will not help, and the job fails instead of looping.
+      - name: Request a fresh Pages build
+        id: repair
+        if: steps.first.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.PAGES_REBUILD_TOKEN || github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          sha=$(git rev-parse HEAD)
+          if ! builds=$(gh api "repos/$REPO/pages/builds?per_page=30" --jq "[.[] | select(.commit == \"$sha\")] | length"); then
+            echo "::error::Could not list the Pages builds. The token probably lacks the Pages permission. Add a fine-grained token with 'Pages: read and write' for this repository as the secret PAGES_REBUILD_TOKEN."
+            exit 1
+          fi
+          echo "Pages builds for commit $sha so far: $builds"
+          if [ "$builds" -ge 2 ]; then
+            echo "::error::The live site is still broken after a second Pages build of commit $sha. Not requesting another one."
+            exit 1
+          fi
+          if ! gh api --method POST "repos/$REPO/pages/builds"; then
+            echo "::error::Could not request a Pages build. The token probably lacks the Pages permission. Add a fine-grained token with 'Pages: read and write' for this repository as the secret PAGES_REBUILD_TOKEN."
+            exit 1
+          fi
+          echo "Fresh Pages build requested."
+
+      - name: Wait for the build, then compare again
+        if: steps.first.outcome == 'failure' && steps.repair.outcome == 'success'
+        run: |
+          sleep 120
+          python scripts/check_live.py --files-only --retries 8 --wait 120
+
+      - name: Check that the feed is fresh
+        if: ${{ !cancelled() }}
+        run: python scripts/check_live.py --freshness-only

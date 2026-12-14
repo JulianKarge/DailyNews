@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-27",
+  "date": "2026-10-27",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 27.10.2026",
+  "title": "Daily AI News, Dienstag, 27.10.2026",
+  "issue": 139,
+  "dek": "Kritische PHP-Lücken werden angegriffen, OpenAI bringt das günstige Modell GPT-6.1 Terra für Rechnungen und Bildschirmarbeit, und iOS 27.2 ändert Hinweise zum Werbe-Tracking.",
+  "summary": "Heute geht es um Updates, die man nicht aufschieben sollte, und um ein Modell, das Routinearbeit am Rechner billiger machen soll. Die PHP-Lücken betreffen auch viele deutsche Webseiten.",
+  "mood": "alert",
+  "ball_take": "Wenn Ihre Webseite mit PHP läuft, ist heute der Tag für das Update.",
+  "fact": {
+    "value": "4,2 Mio.",
+    "label": "deutsche PHP-Dienste meldeten laut Censys am Freitag verwundbare Versionen (t3n, 27. Oktober)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "PHP",
+    "Sicherheitslücke",
+    "CISA",
+    "Webseiten",
+    "Update",
+    "OpenAI",
+    "GPT-6.1 Terra",
+    "Preise",
+    "Rechnungen",
+    "Apple",
+    "iOS 27.2",
+    "Datenschutz"
+  ],
+  "hero": {
+    "topic": "Kritische PHP-Lücken werden angegriffen, OpenAI bringt das günstige Modell GPT-6.1 Terra für Rechnungen und Bildschirmarbeit, und iOS 27.2 ändert Hinweise zum Werbe-Tracking.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-27.svg",
+    "image_alt": "Titelbild der KI-News vom 27.10.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-27.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-27.html",
+  "items": [
+    {
+      "title": "PHP2Shell: Angreifer nutzen kritische PHP-Lücken bereits aus",
+      "summary": "Die US-Behörde CISA hat mehrere kritische PHP-Lücken, zusammen php2shell genannt, in ihren Katalog aktiv ausgenutzter Schwachstellen aufgenommen. Laut t3n zählte der Scanner Censys am 27. Oktober in Deutschland noch über vier Millionen Dienste mit verwundbaren Versionsnummern. Die PHP-Entwickler hatten die Updates in der Woche ab dem 19. Oktober veröffentlicht. Die ersten erfolgreichen Angriffe traten laut dem Bericht auf Lockvogel-Servern auf.",
+      "why_it_matters": "Viele Firmenwebseiten, Shops und WordPress-Installationen laufen auf PHP. Fragen Sie Ihren Webhoster oder Ihre Agentur heute, ob das PHP-Update eingespielt ist. Wer PHP selbst betreibt, sollte sofort aktualisieren und nach dem Update die Dienste neu starten.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-10-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-27-1.svg",
+      "source": {
+        "name": "t3n",
+        "url": "https://t3n.de/news/php2shell-angreifer-nutzen-die-luecken-jetzt-aus-4-millionen-deutsche-dienste-veruwndbar-1770083"
+      },
+      "sources": [
+        {
+          "name": "t3n",
+          "url": "https://t3n.de/news/php2shell-angreifer-nutzen-die-luecken-jetzt-aus-4-millionen-deutsche-dienste-veruwndbar-1770083"
+        }
+      ],
+      "tags": [
+        "PHP",
+        "Sicherheitslücke",
+        "CISA",
+        "Webseiten",
+        "Update"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "OpenAI bringt GPT-6.1 Terra als günstiges Modell für Computerarbeit",
+      "summary": "OpenAI hat mit GPT-6.1 Terra ein Modell der mittleren Preisklasse vorgestellt. Laut The Register kostet es über die Schnittstelle 1 Dollar je Million Eingabe-Token und 5 Dollar je Million Ausgabe-Token, halb so viel wie GPT-6.1 Sol. Es ist für Massenaufgaben gedacht, etwa das Lesen eingehender Rechnungen und das Übertragen in Buchhaltungssoftware, und auch in den Apps wählbar.",
+      "why_it_matters": "Wenn Sie Rechnungen, Bestellungen oder Formulare automatisiert verarbeiten lassen wollen, sinken die Kosten pro Vorgang. Der Anbieter räumt ein, dass das Modell bei den meisten anderen Aufgaben etwas schwächer ist. Testen Sie es mit echten Belegen und halten Sie eine Prüfung durch Menschen bei Beträgen und Konten bereit.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-10-26",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-27-2.svg",
+      "source": {
+        "name": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/10/26/openai-rolls-out-budget-priced-mid-tier-gpt-61-terra/5305574"
+      },
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/10/26/openai-rolls-out-budget-priced-mid-tier-gpt-61-terra/5305574"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "GPT-6.1 Terra",
+        "Preise",
+        "Rechnungen"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "iOS 27.2 ändert Tracking-Hinweise und bringt Siri-Neuerungen",
+      "summary": "Apple hat iOS 27.2 veröffentlicht. Laut t3n entfällt das Wort Tracking in den Hinweisen zur Werbeverfolgung, womit ein Verfahren des Bundeskartellamts beendet werden soll. Apps lassen sich mit weniger Schritten außerhalb des App Stores installieren, das Update behebt über 160 Fehler und Sicherheitsprobleme. Siri AI ist in Europa noch nicht verfügbar, Vorschläge in Nachrichten funktionieren auch in Deutschland.",
+      "why_it_matters": "Wer Firmen-iPhones verwaltet, sollte das Update zeitnah einspielen, schon wegen der Sicherheitskorrekturen. Wenn Sie eigene Apps anbieten oder Werbung über Apple-Geräte ausspielen, lohnt ein Blick auf die geänderten Hinweistexte. Auf neue Siri-Funktionen sollten Sie in Europa nicht bauen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-27-3.svg",
+      "source": {
+        "name": "t3n",
+        "url": "https://t3n.de/news/ios-27-2-iphone-update-features-1769564"
+      },
+      "sources": [
+        {
+          "name": "t3n",
+          "url": "https://t3n.de/news/ios-27-2-iphone-update-features-1769564"
+        }
+      ],
+      "tags": [
+        "Apple",
+        "iOS 27.2",
+        "Datenschutz",
+        "Update"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "t3n",
+      "url": "https://t3n.de/news/php2shell-angreifer-nutzen-die-luecken-jetzt-aus-4-millionen-deutsche-dienste-veruwndbar-1770083"
+    },
+    {
+      "name": "The Register",
+      "url": "https://www.theregister.com/ai-and-ml/2026/10/26/openai-rolls-out-budget-priced-mid-tier-gpt-61-terra/5305574"
+    },
+    {
+      "name": "t3n",
+      "url": "https://t3n.de/news/ios-27-2-iphone-update-features-1769564"
+    }
+  ]
+}

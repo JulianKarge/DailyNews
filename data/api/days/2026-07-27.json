@@ -35,7 +35,8 @@
   "hero": {
     "topic": "ChatGPT-Arbeitseffekte, OpenAI Codex Workspace Agents und Zhipu GLM-5.2",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 27.07.2026"
+    "image_alt": "Titelbild der KI-News vom 27.07.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-27.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-27.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-27.html",
@@ -67,7 +68,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-27-1.svg"
     },
     {
       "title": "OpenAI schiebt Codex tiefer in echte Arbeitsabläufe",
@@ -96,7 +100,10 @@
       "source": {
         "name": "OpenAI Codex Changelog",
         "url": "https://developers.openai.com/codex/changelog"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-27-2.svg"
     },
     {
       "title": "GLM-5.2 zeigt, wie hart der offene Modellwettbewerb gerade wird",
@@ -121,7 +128,10 @@
       "source": {
         "name": "Zhipu AI",
         "url": "https://www.zhipuai.cn/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-27-3.svg"
     }
   ],
   "sources": [
@@ -145,5 +155,7 @@
       "name": "Zhipu AI",
       "url": "https://www.zhipuai.cn/"
     }
-  ]
+  ],
+  "mood": "calm",
+  "issue": 47
 }

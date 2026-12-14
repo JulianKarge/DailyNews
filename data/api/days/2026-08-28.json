@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-28",
+  "date": "2026-08-28",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 28.08.2026",
+  "title": "Daily AI News, Freitag, 28.08.2026",
+  "issue": 79,
+  "dek": "Google lässt Gemini Dateien in Drive selbst klassifizieren, Claude bekommt in Cowork einen eigenen Browser, und der Umzug von OneDrive zu Google Workspace wird schneller.",
+  "summary": "Heute geht es um Werkzeuge, die Fleißarbeit abnehmen: Dateien etikettieren, Webportale bedienen, Daten umziehen. Alle drei Neuerungen betreffen die tägliche Büroarbeit, nicht ferne Zukunftsmusik.",
+  "mood": "curious",
+  "ball_take": "Heute nimmt die KI die Fleißarbeit ab: Etiketten kleben, Portale klicken, Dateien umziehen. Mal sehen, wer das wirklich nutzt.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Workspace",
+    "Drive",
+    "Gemini",
+    "Datenschutz",
+    "Anthropic",
+    "Claude",
+    "Cowork",
+    "Browser-Agent",
+    "OneDrive",
+    "Migration"
+  ],
+  "hero": {
+    "topic": "Google lässt Gemini Dateien in Drive selbst klassifizieren, Claude bekommt in Cowork einen eigenen Browser, und der Umzug von OneDrive zu Google Workspace wird schneller.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-28.svg",
+    "image_alt": "Titelbild der KI-News vom 28.08.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-28.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-28.html",
+  "items": [
+    {
+      "title": "Google Drive lässt Gemini Dateien automatisch klassifizieren",
+      "summary": "Google hat die Datenklassifizierung mit Gemini in Google Drive als offene Beta gestartet. Statt ein Modell mit Beispieldateien zu trainieren, schreiben Administratoren Anweisungen in Alltagssprache, und Gemini vergibt danach passende Etiketten wie vertraulich oder intern. Das Rollout läuft laut Google bis Ende September.",
+      "why_it_matters": "Wer mit Google Workspace arbeitet und Kundendaten, Verträge oder Personalakten in Drive liegen hat, kann Sharing-Regeln künftig an Etiketten knüpfen, ohne jede Datei von Hand zu sortieren. Die Funktion setzt Enterprise Plus oder Frontline Plus voraus. Prüfen Sie zuerst, ob Ihr Tarif dazugehört, und testen Sie die Beta mit einem kleinen Ordner, bevor Sie sich auf die Etiketten verlassen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-28-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/gemini-based-data-classification-in-Google-Drive-is-now-available-in-open-beta.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/gemini-based-data-classification-in-Google-Drive-is-now-available-in-open-beta.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace",
+        "Drive",
+        "Gemini",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude Cowork bekommt einen eigenen Browser für Webportale",
+      "summary": "Anthropic baut in die Desktop-App Claude Cowork einen eigenen Browser ein, wie The Decoder berichtet. Er öffnet sich in einer Seitenleiste, wenn eine Aufgabe eine Webseite braucht, und Claude kann dort Seiten laden, lesen, klicken und tippen. Er ist vom normalen Browser getrennt und sieht weder Tabs noch Lesezeichen oder Passwörter.",
+      "why_it_matters": "Viele Betriebe haben Portale ohne Schnittstelle, etwa Lieferantenseiten, Behördenformulare oder Dashboards. Dort könnte Claude künftig Zahlen abholen oder Formulare ausfüllen. Weil Banken- und Mailseiten ausgeschlossen sind, ist das Risiko begrenzt, aber nicht null: Lassen Sie den Agenten zunächst nur Aufgaben ohne Zahlungen erledigen und prüfen Sie jedes Ergebnis.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-28-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/claude-cowork-now-runs-its-own-browser-inside-the-desktop-app/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/claude-cowork-now-runs-its-own-browser-inside-the-desktop-app/"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Cowork",
+        "Browser-Agent"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Workspace migriert OneDrive-Dateien samt Berechtigungen im großen Stil",
+      "summary": "Google hat den erweiterten Modus des Datenimports für Microsoft OneDrive allgemein verfügbar gemacht. Mehrere Importläufe können gleichzeitig laufen, die Geschwindigkeit richtet sich nach den Drosselgrenzen von Microsoft, und ein Planungswerkzeug schätzt Datenmenge und Dauer. Der Import kostet nichts extra.",
+      "why_it_matters": "Wer über einen Wechsel von Microsoft 365 zu Google Workspace nachdenkt, hat damit weniger Handarbeit bei Dateien und Freigaben. Nur Super-Administratoren können die Migration starten, die Mitarbeitenden müssen nichts tun. Nutzen Sie das Planungswerkzeug vorab, um Dauer und Datenmenge realistisch einzuschätzen, und planen Sie den Umzug außerhalb der Hauptarbeitszeit.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-25",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-28-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-OneDrive-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-OneDrive-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace",
+        "OneDrive",
+        "Migration"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/08/gemini-based-data-classification-in-Google-Drive-is-now-available-in-open-beta.html"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/claude-cowork-now-runs-its-own-browser-inside-the-desktop-app/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-OneDrive-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html"
+    }
+  ]
+}

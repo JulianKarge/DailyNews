@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-25",
+  "date": "2026-11-25",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 25.11.2026",
+  "title": "Daily AI News, Mittwoch, 25.11.2026",
+  "issue": 168,
+  "dek": "Anthropic zeigt in Interviews, woran KI-Einführungen in Unternehmen scheitern, OpenAI testet Private Inference für vertrauliche Daten, und Claude Ship prüft und genehmigt Code.",
+  "summary": "Die Hürden bei KI im Betrieb sind selten technisch, sondern menschlich und organisatorisch. Dazu passen zwei Angebote, die Vertrauen schaffen wollen: Verarbeitung, die der Anbieter selbst nicht einsehen kann, und Prüfwerkzeuge für selbst geschriebenen Code.",
+  "mood": "skeptical",
+  "ball_take": "Das Werkzeug ist selten das Problem. Zuerst die Abläufe klären, dann den Assistenten holen.",
+  "fact": {
+    "value": "55 %",
+    "label": "der in Interviews betrachteten KI-Anwendungen brachten mehr Ausstoß oder höhere Qualität, laut Anthropic."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Anthropic",
+    "Studie",
+    "Einführung",
+    "Praxis",
+    "OpenAI",
+    "Datenschutz",
+    "Private Inference",
+    "Unternehmen",
+    "Claude Ship",
+    "Code",
+    "Agenten"
+  ],
+  "hero": {
+    "topic": "Anthropic zeigt in Interviews, woran KI-Einführungen in Unternehmen scheitern, OpenAI testet Private Inference für vertrauliche Daten, und Claude Ship prüft und genehmigt Code.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-25.svg",
+    "image_alt": "Titelbild der KI-News vom 25.11.2026: der KIFlowstate-Ball, skeptisch"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-25.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-25.html",
+  "items": [
+    {
+      "title": "Anthropic-Studie: Was bei der KI-Einführung in Unternehmen wirklich bremst",
+      "summary": "Anthropics Ökonomen haben 66 Interviews in 58 Unternehmen zu fast 300 KI-Anwendungen ausgewertet. Laut Studie brachten 55 Prozent der Anwendungen mehr Ausstoß oder höhere Qualität, 19 Prozent noch keinen Nutzen. Hürden sind vor allem intern: Prüfaufwand für KI-Ergebnisse, Widerstand von Mitarbeitenden und ungleiches Tempo. Regulierung und skeptische Kunden nannten wenige. Die Befragten sind Anthropic-Kunden in den USA, die Auswahl ist nicht repräsentativ.",
+      "why_it_matters": "Für den Mittelstand heißt das: Der Gewinn kommt, wenn Aufgaben und Rollen neu geordnet werden, nicht nur durch ein zusätzliches Werkzeug. Planen Sie Zeit für das Prüfen von KI-Ergebnissen ein, sonst frisst es die Ersparnis. Binden Sie Mitarbeitende früh ein, und denken Sie beim Selbstbauen von Tools an Wartung. Die Studie gilt für US-Unternehmen und ist ein Anhaltspunkt, keine Vorgabe.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-11-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-25-1.svg",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/research/working-with-ai"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/working-with-ai"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/neuer-anthropic-bericht-zeigt-den-ganzen-schmerz-der-ki-adoption-in-unternehmen/"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Studie",
+        "Einführung",
+        "Praxis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI testet Private Inference, damit der Anbieter vertrauliche Firmendaten nicht sieht",
+      "summary": "OpenAI hat Private Inference vorgestellt. Unternehmen sollen damit die stärksten Modelle für vertrauliche Aufgaben nutzen können, ohne dass OpenAI die Daten sieht. Die Anfragen laufen auf besonders abgeschirmter Hardware, deren Schutz sich überprüfen lässt. OpenAI testet das Angebot mit ersten Unternehmenskunden und baut dafür Rechenkapazität aus.",
+      "why_it_matters": "Für Kanzleien, Praxen oder Beratungen mit sensiblen Daten ist das ein Signal, dass Anbieter technische Garantien statt reiner Versprechen anbieten wollen. Verfügbar ist es bislang nur für ausgewählte Kunden. Bis dahin bleibt es dabei: Prüfen Sie Verträge zur Auftragsverarbeitung und die Datenschutzeinstellungen Ihres Tarifs. Verbraucher-ChatGPT nutzt Gespräche standardmäßig zum Training, wenn nicht widersprochen wird.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-25",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-25-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/openai-will-firmendaten-mit-private-inference-vor-sich-selbst-verstecken/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/openai-will-firmendaten-mit-private-inference-vor-sich-selbst-verstecken/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Datenschutz",
+        "Private Inference",
+        "Unternehmen"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Claude Ship prüft, korrigiert und genehmigt Codeänderungen nach Teamregeln",
+      "summary": "Anthropic hat Claude Ship in der Beta vorgestellt. Es besteht aus der Codeprüfung Code Review sowie den beiden neuen Agenten PR Steward und Claude Approvals. PR Steward behebt fehlgeschlagene Tests und Rückmeldungen, Claude Approvals entscheidet nach einer Richtliniendatei im Projekt, ob eine Änderung automatisch freigegeben wird oder ein Mensch zustimmen muss. Es steht für Team- und Enterprise-Tarife bereit, Kosten werden über Token abgerechnet.",
+      "why_it_matters": "Wer eigene Software oder Webseiten pflegen lässt, kann Prüfungen so beschleunigen, muss aber festlegen, was ohne Menschen durchgehen darf. Anthropic empfiehlt, mit dem Beobachtungsmodus zu starten. Setzen Sie Ausgabenlimits, denn die Abrechnung nach Token kann steigen. Für Organisationen mit Zero Data Retention oder eigenen Schlüsseln ist die Funktion nicht verfügbar.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-25-3.svg",
+      "source": {
+        "name": "Claude",
+        "url": "https://claude.com/de/resources/articles/introducing-claude-ship"
+      },
+      "sources": [
+        {
+          "name": "Claude",
+          "url": "https://claude.com/de/resources/articles/introducing-claude-ship"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude Ship",
+        "Code",
+        "Agenten"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/research/working-with-ai"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/neuer-anthropic-bericht-zeigt-den-ganzen-schmerz-der-ki-adoption-in-unternehmen/"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/openai-will-firmendaten-mit-private-inference-vor-sich-selbst-verstecken/"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.com/de/resources/articles/introducing-claude-ship"
+    }
+  ]
+}

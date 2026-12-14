@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-10",
+  "date": "2026-11-10",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 10.11.2026",
+  "title": "Daily AI News, Dienstag, 10.11.2026",
+  "issue": 153,
+  "dek": "Gemini in Gmail für alle Workspace-Nutzer, Claude Fable 5.2 als neues Spitzenmodell und Firmenprofile samt Kunden-Agenten in ChatGPT.",
+  "summary": "Heute geht es um drei Werkzeuge, die im Betriebsalltag ankommen: Gmail bekommt mehr Gemini-Hilfe, Anthropic bringt ein schnelleres Modell für schwierige Aufgaben, und OpenAI öffnet ChatGPT als Schaufenster für Unternehmen. In allen drei Fällen lohnt ein kurzer Blick in Einstellungen und Tarif.",
+  "mood": "curious",
+  "ball_take": "Drei neue Möglichkeiten an einem Tag: Ich schaue zuerst nach, was bei Ihnen schon von allein eingeschaltet ist.",
+  "fact": {
+    "value": "30 %",
+    "label": "schneller erzeugt Claude Fable 5.2 Antworten als Fable 5.1, laut Anthropic in der Modellankündigung."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Gmail",
+    "Gemini",
+    "Workspace",
+    "Anthropic",
+    "Claude",
+    "Fable 5.2",
+    "Preise",
+    "OpenAI",
+    "ChatGPT",
+    "Unternehmensprofil",
+    "Agenten"
+  ],
+  "hero": {
+    "topic": "Gemini in Gmail für alle Workspace-Nutzer, Claude Fable 5.2 als neues Spitzenmodell und Firmenprofile samt Kunden-Agenten in ChatGPT.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-10.svg",
+    "image_alt": "Titelbild der KI-News vom 10.11.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-10.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-10.html",
+  "items": [
+    {
+      "title": "Gemini in Gmail: Zusammenfassungen und Schreibhilfe für alle Workspace-Nutzer",
+      "summary": "Google weitet einige Gemini-Funktionen in Gmail auf alle Workspace-Kunden ab 18 Jahren aus. Dazu gehören eine Zusammenfassung am Anfang langer E-Mail-Verläufe und eine Schreibhilfe, die aus kurzen Anweisungen einen Entwurf erstellt oder einen vorhandenen überarbeitet. Angekündigt hat das Google im Workspace-Updates-Blog, der schrittweise Rollout beginnt am 10. November.",
+      "why_it_matters": "Die Funktionen sind für Nutzer standardmäßig eingeschaltet. Wer Google Workspace im Betrieb einsetzt, sollte als Administrator kurz entscheiden, ob Gemini in Gmail erlaubt sein soll, denn es lässt sich zentral abschalten. Praktisch ist die Zusammenfassung bei langen Kundenverläufen, die Schreibhilfe bei Standardantworten. Klären Sie vorher, welche vertraulichen Inhalte in Ihren Postfächern liegen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-10",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-10-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gmail",
+        "Gemini",
+        "Workspace"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Anthropic stellt Claude Fable 5.2 vor, bis zu 30 Prozent schneller",
+      "summary": "Anthropic hat Claude Fable 5.2 vorgestellt, ein Modell für besonders anspruchsvolle, offene Fachaufgaben. Es erzeugt Antworten laut Anthropic bis zu 30 Prozent schneller als Fable 5.1. Über die Schnittstelle kostet es 8 US-Dollar pro Million Eingabe-Token und 40 US-Dollar pro Million Ausgabe-Token, und es ist auch bei AWS, Google Cloud und Microsoft Azure verfügbar.",
+      "why_it_matters": "Für den Alltag empfiehlt Anthropic selbst weiterhin Claude Opus 5.5. Fable lohnt sich vor allem bei schwierigen Aufgaben wie umfangreichen Auswertungen oder größeren Programmierprojekten. Wer Claude in einem Bezahltarif nutzt, bekommt zeitweise zusätzliche Fable-Nutzung. Testen Sie das Modell an einer echten Aufgabe, bevor Sie es zum Standard machen, und behalten Sie den Verbrauch im Blick.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-11-09",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-10-2.svg",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Fable 5.2",
+        "Preise"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI startet Businesses in ChatGPT mit Firmenprofil und Kunden-Agenten",
+      "summary": "OpenAI hat Businesses in ChatGPT vorgestellt. Unternehmen können nach einer Prüfung ihr Profil in ChatGPT beanspruchen, Produktlisten mit Preisen und Verfügbarkeit hinterlegen und sehen, wie Menschen mit ihnen in Kontakt kommen. Dazu kommen Business Agents, die Kundenfragen beantworten; sie sind zum Start auf berechtigte US-Anbieter aus E-Commerce und Onlinediensten beschränkt.",
+      "why_it_matters": "Wenn Ihre Kunden Produkte und Anbieter bei ChatGPT suchen, entscheiden Ihre hinterlegten Angaben darüber, was dort über Sie steht. Prüfen Sie, ob Ihr Betrieb im Profil richtig auftaucht, und halten Sie Öffnungszeiten und Preise aktuell. Gesprächsinhalte der Kunden gibt OpenAI nach eigener Aussage nicht an Unternehmen weiter. Eigene Agenten sind für deutsche Betriebe zunächst noch nicht vorgesehen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-10",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-10-3.svg",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-businesses-chatgpt/"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-businesses-chatgpt/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Unternehmensprofil",
+        "Agenten"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-businesses-chatgpt/"
+    }
+  ]
+}

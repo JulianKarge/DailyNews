@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-06",
+  "date": "2026-12-06",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 06.12.2026",
+  "title": "Daily AI News, Sonntag, 06.12.2026",
+  "issue": 179,
+  "dek": "Die EZB-Umfrage zeigt, dass 44 Prozent der Erwerbstätigen im Euroraum KI wöchentlich bei der Arbeit nutzen, und Claude kann Dateien und Mails nach Microsoft-Vertraulichkeitsstufe sperren.",
+  "summary": "Die Nutzung wächst, und mit ihr der Bedarf an Regeln: Wer KI im Arbeitsalltag einsetzt, braucht klare Grenzen, was die Werkzeuge lesen dürfen.",
+  "mood": "calm",
+  "ball_take": "Fast die Hälfte nutzt KI schon jede Woche: Zeit, dass auch die Spielregeln aufgeschrieben sind.",
+  "fact": {
+    "value": "44 %",
+    "label": "Anteil der Erwerbstätigen im Euroraum, die im August mindestens wöchentlich KI bei der Arbeit nutzten (EZB-Umfrage, Retail-News)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "EZB",
+    "Umfrage",
+    "KI am Arbeitsplatz",
+    "Euroraum",
+    "Produktivität",
+    "Anthropic",
+    "Claude",
+    "Microsoft 365",
+    "Purview",
+    "Datenschutz"
+  ],
+  "hero": {
+    "topic": "Die EZB-Umfrage zeigt, dass 44 Prozent der Erwerbstätigen im Euroraum KI wöchentlich bei der Arbeit nutzen, und Claude kann Dateien und Mails nach Microsoft-Vertraulichkeitsstufe sperren.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-06.svg",
+    "image_alt": "Titelbild der KI-News vom 06.12.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-06.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-06.html",
+  "items": [
+    {
+      "title": "EZB-Umfrage: 44 Prozent im Euroraum nutzen KI wöchentlich bei der Arbeit",
+      "summary": "Eine EZB-Umfrage unter Erwerbstätigen zwischen 18 und 64 Jahren in elf Euroländern ergab: Im August nutzten 44 Prozent KI mindestens einmal pro Woche für die Arbeit, rund 18 Prozent täglich. Im Juni sagten 56 Prozent der beruflichen Nutzer, sie schafften mehr, 47 Prozent erzielten bessere Ergebnisse und 51 Prozent brauchten weniger Aufwand. Nichtnutzer nannten vor allem fehlendes Wissen sowie Sorgen um Datenschutz und Sicherheit. Berichtet hat Retail-News.",
+      "why_it_matters": "Ihre Mitbewerber und Ihre Mitarbeitenden nutzen KI vermutlich schon. Legen Sie fest, welche Werkzeuge erlaubt sind und welche Daten nicht hineingehören. Wer noch nicht eingestiegen ist, kann mit einem klar abgegrenzten Anwendungsfall und einer kurzen Schulung beginnen, denn fehlendes Wissen ist laut Umfrage das größte Hindernis.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-12-06",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-06-1.svg",
+      "source": {
+        "name": "Retail-News",
+        "url": "https://retail-news.de/ezb-umfrage-ki-arbeit-jobs-preise-euroraum/"
+      },
+      "sources": [
+        {
+          "name": "Retail-News",
+          "url": "https://retail-news.de/ezb-umfrage-ki-arbeit-jobs-preise-euroraum/"
+        }
+      ],
+      "tags": [
+        "EZB",
+        "Umfrage",
+        "KI am Arbeitsplatz",
+        "Euroraum",
+        "Produktivität"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Claude sperrt Dateien und Mails nach Microsoft-Vertraulichkeitsstufe",
+      "summary": "Anthropic hat am 2. Dezember eine Funktion allgemein verfügbar gemacht, mit der Organisationen Microsoft-Purview-Vertraulichkeitsstufen sperren können. Claude liest dann keine Dateien und Mails mit diesen Stufen, weder im Microsoft-365-Connector noch in Claude für Word, Excel, PowerPoint und Outlook. Die Funktion gibt es im Enterprise-Tarif, sie ist standardmäßig aus und wird von einem Inhaber unter Daten und Datenschutz eingeschaltet. Anthropic nennt sie einen Filter nach bestem Bemühen.",
+      "why_it_matters": "Wenn Sie Microsoft 365 mit Vertraulichkeitsstufen nutzen und Claude Enterprise einsetzen, ist das eine sinnvolle zusätzliche Bremse. Sie ersetzt aber keine Zugriffsrechte: Nicht alle Dateien und Oberflächen sind abgedeckt. Für Organisationen mit HIPAA ist sie nicht verfügbar. Kleinere Tarife erwähnt der Eintrag nicht.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-02",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-06-2.svg",
+      "source": {
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available"
+      },
+      "sources": [
+        {
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Microsoft 365",
+        "Purview",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Retail-News",
+      "url": "https://retail-news.de/ezb-umfrage-ki-arbeit-jobs-preise-euroraum/"
+    },
+    {
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available"
+    }
+  ]
+}

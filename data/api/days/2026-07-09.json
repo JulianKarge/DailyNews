@@ -47,7 +47,8 @@
   "hero": {
     "topic": "ChatGPT Work, GPT-Live, Grok 4.5, Gemini Managed Agents, Muse Spark 1.1 und Robostral Navigate",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 09.07.2026"
+    "image_alt": "Titelbild der KI-News vom 09.07.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-09.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-09.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-09.html",
@@ -78,7 +79,10 @@
       "source": {
         "name": "OpenAI News",
         "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-09-1.svg"
     },
     {
       "title": "GPT-Live macht Voice-AI natürlicher – OpenAI zielt auf Gespräche statt Sprachbefehle",
@@ -102,7 +106,10 @@
       "source": {
         "name": "OpenAI News",
         "url": "https://openai.com/index/introducing-gpt-live"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-09-2.svg"
     },
     {
       "title": "xAI stellt Grok 4.5 als Coding- und Agentenmodell vor",
@@ -130,7 +137,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news/grok-4-5"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-09-3.svg"
     },
     {
       "title": "Google erweitert Managed Agents in der Gemini API um Hintergrundläufe und Remote-MCP",
@@ -154,7 +164,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-09-4.svg"
     },
     {
       "title": "Meta bringt Muse Spark 1.1 ins API-Rennen für Bild- und Video-KI",
@@ -178,7 +191,10 @@
       "source": {
         "name": "Meta AI Blog",
         "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-09-5.svg"
     },
     {
       "title": "Mistral geht mit Robostral Navigate in Richtung Robotik-Navigation",
@@ -202,7 +218,10 @@
       "source": {
         "name": "Mistral AI",
         "url": "https://mistral.ai/news/robostral-navigate/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-09-6.svg"
     }
   ],
   "item_count": 6,
@@ -242,5 +261,7 @@
       "name": "Mistral AI",
       "url": "https://mistral.ai/news/robostral-navigate/"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 29
 }

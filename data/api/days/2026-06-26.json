@@ -42,7 +42,8 @@
   "hero": {
     "topic": "Agenten-Arbeit, AI-Inferenzchips, Copilot-Reviews, Inferenz-Deployments und Workflow-Automation",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 26.06.2026"
+    "image_alt": "Titelbild der KI-News vom 26.06.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-26.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-26.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-26.html",
@@ -68,7 +69,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/how-agents-are-transforming-work"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-26-1.svg"
     },
     {
       "title": "OpenAI und Broadcom stellen LLM-optimierten Inferenzchip Jalapeño vor",
@@ -92,7 +96,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-26-2.svg"
     },
     {
       "title": "GitHub Copilot Code Review nutzt neue Explorations-Tools für effizientere Analysen",
@@ -115,7 +122,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-06-25-copilot-code-review-analysis-depth-and-efficiency-updates"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-26-3.svg"
     },
     {
       "title": "Hugging Face startet vLLM-Server auf HF Jobs per Ein-Zeilen-Befehl",
@@ -138,7 +148,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/vllm-jobs"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-26-4.svg"
     },
     {
       "title": "GitHub Actions unterstützt parallele Steps innerhalb von Workflows",
@@ -160,7 +173,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-06-25-actions-steps-can-now-be-run-in-parallel"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-26-5.svg"
     },
     {
       "title": "GitHub Copilot for Jira ist allgemein verfügbar",
@@ -183,7 +199,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-06-25-github-copilot-for-jira-is-now-generally-available"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-26-6.svg"
     },
     {
       "title": "Google Finance verlässt die Beta und bekommt eine neue Android-App",
@@ -206,7 +225,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/products-and-platforms/products/search/google-finance-updates-june-2026/"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-26-7.svg"
     }
   ],
   "item_count": 7,
@@ -246,5 +268,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-26.md",
     "html_url": "pages/2026-06-26.html"
-  }
+  },
+  "mood": "curious",
+  "issue": 16
 }

@@ -44,7 +44,8 @@
   "hero": {
     "topic": "OpenAI Prompting, ChatGPT Work, Claude for Teachers, Distillation, Oak Lab und 3D-Agenten",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 14.07.2026"
+    "image_alt": "Titelbild der KI-News vom 14.07.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-14.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-14.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-14.html",
@@ -71,7 +72,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/openais-new-prompting-guide-tells-users-to-stop-overthinking-and-start-with-the-result/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-14-1.svg"
     },
     {
       "title": "OpenAI macht ChatGPT Work greifbarer: Playbooks für Vertrieb und Data Science",
@@ -104,7 +108,10 @@
       "source": {
         "name": "OpenAI Academy",
         "url": "https://openai.com/academy/codex-for-work/how-sales-teams-use-codex"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-14-2.svg"
     },
     {
       "title": "Claude for Teachers bringt AI in den Lehreralltag – mit Datenschutzversprechen",
@@ -129,7 +136,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/claude-for-teachers"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-14-3.svg"
     },
     {
       "title": "Nadella macht Modell-Distillation zur Machtfrage im AI-Markt",
@@ -154,7 +164,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/nadella-calls-out-ai-labs-like-openai-and-anthropic-for-banning-distillation-while-training-on-everyone-elses-data/"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-14-4.svg"
     },
     {
       "title": "Rich Suttons Oak Lab will Agenten bauen, die aus Erfahrung statt Datensätzen lernen",
@@ -182,7 +195,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/turing-award-winner-rich-sutton-founds-oak-lab-to-build-ai-agents-that-learn-on-their-own/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-14-5.svg"
     },
     {
       "title": "Hugging Face zeigt Agenten mit 3D-Körpern, Jobs und Wallets – noch Experiment, aber gutes Signal",
@@ -206,7 +222,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/three-ws/giving-ai-agents-bodies-and-wallets"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-14-6.svg"
     }
   ],
   "item_count": 6,
@@ -250,5 +269,7 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/three-ws/giving-ai-agents-bodies-and-wallets"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 34
 }

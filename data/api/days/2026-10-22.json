@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-22",
+  "date": "2026-10-22",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 22.10.2026",
+  "title": "Daily AI News, Donnerstag, 22.10.2026",
+  "issue": 134,
+  "dek": "Google Meet übersetzt Gespräche in 63 Sprachen, 1Password startet Zugänge für KI-Agenten ohne Passwortweitergabe, und Claude steht als vollständige Plattform in Google Cloud bereit.",
+  "summary": "Drei Meldungen, die Abläufe einfacher oder sicherer machen sollen: Sprachbarrieren in Meetings, Passwörter bei Agenten und der Einkauf von KI-Modellen über bestehende Cloud-Verträge. Jede kommt mit Bedingungen, die Sie vorab klären sollten.",
+  "mood": "happy",
+  "ball_take": "Meetings in jeder Sprache und Agenten ohne Passwortzettel: Der Alltag wird bequemer, wenn die Bedingungen stimmen.",
+  "fact": {
+    "value": "63",
+    "label": "So viele Sprachen unterstützt die Echtzeit-Übersetzung in Google Meet laut Google Workspace Updates."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Meet",
+    "Übersetzung",
+    "Workspace",
+    "1Password",
+    "Agenten",
+    "Passwörter",
+    "Zugangsdaten",
+    "Anthropic",
+    "Claude",
+    "Google Cloud",
+    "Datenhaltung"
+  ],
+  "hero": {
+    "topic": "Google Meet übersetzt Gespräche in 63 Sprachen, 1Password startet Zugänge für KI-Agenten ohne Passwortweitergabe, und Claude steht als vollständige Plattform in Google Cloud bereit.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-22.svg",
+    "image_alt": "Titelbild der KI-News vom 22.10.2026: der KIFlowstate-Ball, gut gelaunt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-22.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-22.html",
+  "items": [
+    {
+      "title": "Google Meet übersetzt Gespräche live in 63 Sprachen mit automatischer Spracherkennung",
+      "summary": "Google hat am 22. Oktober die Echtzeit-Sprachübersetzung in Meet auf 63 Sprachen erweitert. Meet erkennt die gesprochene Sprache automatisch, auch wenn Teilnehmende wechseln, und die Untertitel bleiben mit dem übersetzten Ton synchron. Jede Person schaltet die Übersetzung für sich ein. Die Funktion gilt für Business Standard und Plus, Enterprise Standard und Plus sowie Google AI Pro und Ultra.",
+      "why_it_matters": "Für Betriebe mit ausländischen Kunden, Lieferanten oder Mitarbeitenden fallen Dolmetscherkosten und Sprachbarrieren in Besprechungen. Ob Deutsch dabei ist, nennt Google nicht, testen Sie es vorab. Administratoren können die Funktion in der Admin-Konsole je Organisationseinheit steuern, sie ist bei berechtigten Editionen standardmäßig verfügbar.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-22",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-22-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/real-time-speech-translation-in-google-Meet-expands-to-63-languages-with-automatic-language-detection.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/10/real-time-speech-translation-in-google-Meet-expands-to-63-languages-with-automatic-language-detection.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Meet",
+        "Übersetzung",
+        "Workspace"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "1Password for Agents lässt KI-Agenten sich anmelden, ohne Passwörter zu sehen",
+      "summary": "1Password hat am 22. Oktober 1Password for Agents vorgestellt. Ein Agent weist sich mit einem eigenen digitalen Schlüssel aus und meldet, welche Zugangsdaten er wofür braucht. Der Mensch bestätigt auf seinem Gerät, und 1Password trägt die Daten direkt in das Anmeldeformular ein, ohne dass der Agent sie speichert. Genannt werden Muse, Claude Duet, ChatGPT Work und dots.",
+      "why_it_matters": "Wer Agenten Aufgaben in Konten erledigen lassen will, muss ihnen bislang Passwörter überlassen, was riskant ist. Dieser Ansatz hält Zugangsdaten beim Passwortmanager und fordert Ihre Freigabe je Anmeldung. Einen Starttermin und Preise nennt die Ankündigung nicht, Sie können das also noch nicht einplanen, aber merken sollten Sie es sich.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-10-22",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-22-2.svg",
+      "source": {
+        "name": "1Password",
+        "url": "https://1password.com/press/2026/october/1password-for-agents-trust-layer-personal-ai-agents"
+      },
+      "sources": [
+        {
+          "name": "1Password",
+          "url": "https://1password.com/press/2026/october/1password-for-agents-trust-layer-personal-ai-agents"
+        }
+      ],
+      "tags": [
+        "1Password",
+        "Agenten",
+        "Passwörter",
+        "Zugangsdaten"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude ist als vollständige Plattform in Google Cloud allgemein verfügbar",
+      "summary": "Anthropic hat am 22. Oktober bekannt gegeben, dass die Claude Platform über Google Cloud allgemein verfügbar ist, von Anthropic selbst betrieben. Abgerechnet wird über die Google-Cloud-Rechnung und kann auf bestehende Verträge angerechnet werden. Neue Funktionen erscheinen am selben Tag wie bei Anthropic. Die Endpunkte liegen derzeit in den USA und global.",
+      "why_it_matters": "Wer bereits Google Cloud nutzt, kann Claude über denselben Vertrag und dieselbe Rechnung einkaufen. Wichtig für den Datenschutz: Bei dieser Variante ist Anthropic Auftragsverarbeiter, und es gibt nur US- und globale Endpunkte. Wer feste Datenhaltung in der EU braucht, soll laut Anthropic die von Google verwaltete Variante wählen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-22",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-22-3.svg",
+      "source": {
+        "name": "Claude",
+        "url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed"
+      },
+      "sources": [
+        {
+          "name": "Claude",
+          "url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Google Cloud",
+        "Datenhaltung"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/real-time-speech-translation-in-google-Meet-expands-to-63-languages-with-automatic-language-detection.html"
+    },
+    {
+      "name": "1Password",
+      "url": "https://1password.com/press/2026/october/1password-for-agents-trust-layer-personal-ai-agents"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed"
+    }
+  ]
+}

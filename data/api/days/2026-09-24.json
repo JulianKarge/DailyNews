@@ -56,7 +56,8 @@
   "hero": {
     "topic": "AI wird handfester: Modellkosten, Computer-Use-Agenten, Sicherheitsbenchmarks, lokale Modelle, Creator-Tools und Robotik-Simulation",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 24.09.2026"
+    "image_alt": "Titelbild der KI-News vom 24.09.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-24.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-24.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-24.html",
@@ -87,7 +88,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-24-1.svg"
     },
     {
       "title": "Gemini bekommt Hände für Browser, Desktop und mobile Oberflächen",
@@ -111,7 +115,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-24-2.svg"
     },
     {
       "title": "Anthropic bringt Opus näher an Fable-Niveau, aber billiger",
@@ -139,7 +146,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/claude-opus-5-5"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-24-3.svg"
     },
     {
       "title": "OpenAI baut einen Prüfstand für mental-health-sensible Antworten",
@@ -163,7 +173,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/introducing-mentalhealthbench"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-24-4.svg"
     },
     {
       "title": "Claude sucht Enzyme statt nur bessere Antworten",
@@ -187,7 +200,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-24-5.svg"
     },
     {
       "title": "Google lässt Antigravity auch lokale Modelle ansteuern",
@@ -211,7 +227,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/introducing-support-for-local-ai-models-in-the-antigravity-sdk/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-24-6.svg"
     },
     {
       "title": "YouTube rückt AI-Tools näher an den Creator-Alltag",
@@ -235,7 +254,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/youtube-adds-ai-tools-to-creator-studio-with-script-coaching-smart-thumbnails-and-gemini-editing/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-24-7.svg"
     },
     {
       "title": "Hugging Face und NVIDIA beschleunigen die Roboter-Übungswelt",
@@ -259,7 +281,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/nvidia/how-to-use-nvidia-warp-and-mjwarp"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-24-8.svg"
     }
   ],
   "sources": [
@@ -303,5 +328,7 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/nvidia/how-to-use-nvidia-warp-and-mjwarp"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 106
 }

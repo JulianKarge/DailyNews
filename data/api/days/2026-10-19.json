@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-19",
+  "date": "2026-10-19",
+  "weekday": "Montag",
+  "date_label": "Montag, 19.10.2026",
+  "title": "Daily AI News, Montag, 19.10.2026",
+  "issue": 131,
+  "dek": "Die erste harmonisierte Norm zur KI-Verordnung ist veröffentlicht, Angreifer steuern KI-Agenten gegen Online-Shops, und Google Chat fasst Meetings automatisch zusammen.",
+  "summary": "Ein Montag zwischen Regeln, Risiken und Alltagsfunktionen: Für Anbieter riskanter KI gibt es einen konkreten Weg zur Konformität, Shop-Betreiber sollten ihre Absicherung prüfen, und Workspace-Nutzer bekommen Meeting-Protokolle im Chat.",
+  "mood": "alert",
+  "ball_take": "Neue Norm, neue Angriffe, neue Chat-Zusammenfassung: Für Shop-Betreiber ist heute der Sicherheitscheck der wichtigste Punkt.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "EU-KI-Verordnung",
+    "Norm",
+    "EN 18286",
+    "Qualitätsmanagement",
+    "NorForge",
+    "Cairn",
+    "Online-Shops",
+    "Angriffe",
+    "Google",
+    "Google Chat",
+    "Meet",
+    "Protokolle"
+  ],
+  "hero": {
+    "topic": "Die erste harmonisierte Norm zur KI-Verordnung ist veröffentlicht, Angreifer steuern KI-Agenten gegen Online-Shops, und Google Chat fasst Meetings automatisch zusammen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-19.svg",
+    "image_alt": "Titelbild der KI-News vom 19.10.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-19.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-19.html",
+  "items": [
+    {
+      "title": "Erste harmonisierte Norm zur EU-KI-Verordnung im Amtsblatt veröffentlicht",
+      "summary": "Die EU-Kommission hat am 19. Oktober mitgeteilt, dass die Norm EN 18286 im Amtsblatt der EU veröffentlicht wurde. Sie beschreibt ein Qualitätsmanagementsystem für KI-Systeme und ist die erste harmonisierte Norm zur KI-Verordnung. Wer sie umsetzt, profitiert von der Vermutung, die Anforderungen aus Artikel 17 der Verordnung zu erfüllen. Die Anwendung ist freiwillig.",
+      "why_it_matters": "Die Norm betrifft vor allem Anbieter von Hochrisiko-KI, also Firmen, die solche Systeme entwickeln und in Verkehr bringen. Reine Anwender wie die meisten Betriebe müssen sie nicht umsetzen. Fragen Sie aber Ihre Softwarelieferanten, ob sie sich daran orientieren: Das ist ein konkreter Nachweis, dass ein Anbieter seine Pflichten ernst nimmt.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-10-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-19-1.svg",
+      "source": {
+        "name": "EU-Kommission",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal"
+      },
+      "sources": [
+        {
+          "name": "EU-Kommission",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal"
+        }
+      ],
+      "tags": [
+        "EU-KI-Verordnung",
+        "Norm",
+        "EN 18286",
+        "Qualitätsmanagement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "NorForge: Offene Steuerpanels zeigen KI-Agenten bei Angriffen auf Online-Shops",
+      "summary": "Das Sicherheitsunternehmen NorForge hat am 19. Oktober über mehr als 20 offen erreichbare Steuerpanels des Systems Cairn berichtet. Damit koordinieren Angreifer KI-Agenten, die Websites erkunden und Schwachstellen suchen. Ziele sind vor allem Online-Shops und Zahlungsseiten. Rund 10 Prozent der Versuche waren im Schnitt erfolgreich. NorForge informiert betroffene Betreiber mit Reuters.",
+      "why_it_matters": "Automatisierte Angriffe laufen rund um die Uhr und treffen auch kleine Shops. Lassen Sie Ihren Dienstleister prüfen, ob Shopsystem und Plugins aktuell sind, Datei-Uploads abgesichert und Zugangsdaten nicht in Test- oder Entwicklungsdaten gelandet sind. Aktivieren Sie die Zwei-Faktor-Anmeldung für alle Admin-Zugänge.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-10-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-19-2.svg",
+      "source": {
+        "name": "NorForge",
+        "url": "https://norforge.com/blog/inside_cairn"
+      },
+      "sources": [
+        {
+          "name": "NorForge",
+          "url": "https://norforge.com/blog/inside_cairn"
+        }
+      ],
+      "tags": [
+        "NorForge",
+        "Cairn",
+        "Online-Shops",
+        "Angriffe"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Chat fasst Meet-Besprechungen mit Aufgaben und Entscheidungen zusammen",
+      "summary": "Google hat am 19. Oktober Meeting-Zusammenfassungen im Google Chat angekündigt. Nach einer Besprechung mit aktivierter Notizfunktion erscheint im Chat-Bereich eine Karte mit Themen, Entscheidungen und Aufgaben samt Verantwortlichen sowie Links zu Notizen, Aufzeichnung und Transkript. Die Funktion gilt für Business Standard und Plus sowie Enterprise Standard und Plus.",
+      "why_it_matters": "Wer Besprechungen in Meet führt, bekommt Protokoll und Aufgabenliste ohne Mehrarbeit direkt dorthin, wo das Team ohnehin chattet. Die Funktion ist standardmäßig an, sobald Gemini in Ihrer Domain aktiv ist. Sprechen Sie im Team ab, wann Notizen aufgezeichnet werden und wer sie sehen darf, und informieren Sie Gesprächspartner darüber.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-19-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Google Chat",
+        "Meet",
+        "Protokolle"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "EU-Kommission",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal"
+    },
+    {
+      "name": "NorForge",
+      "url": "https://norforge.com/blog/inside_cairn"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html"
+    }
+  ]
+}

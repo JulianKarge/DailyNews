@@ -34,7 +34,8 @@
   "hero": {
     "topic": "Enterprise AI, Agents & AI Literacy",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 15.06.2026"
+    "image_alt": "Titelbild der KI-News vom 15.06.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-15.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-15.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-15.html",
@@ -60,7 +61,10 @@
         "Implementation",
         "Ecosystem"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-15-1.svg"
     },
     {
       "title": "OpenAI macht Modelle und Codex über bestehende Oracle-Cloud-Verträge zugänglich",
@@ -83,7 +87,10 @@
         "Enterprise AI",
         "Procurement"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-15-2.svg"
     },
     {
       "title": "xAI beschreibt Gopuffs Go-Agent als konkreten Einsatzfall für Grok in Commerce-Workflows",
@@ -106,7 +113,10 @@
         "Commerce",
         "Automation"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-15-3.svg"
     },
     {
       "title": "Anthropic startet Claude Corps als AI-Fellowship für gemeinnützige Organisationen",
@@ -129,7 +139,10 @@
         "Nonprofits",
         "Workforce"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-15-4.svg"
     },
     {
       "title": "OpenAI hebt BBVA als Großbeispiel für ChatGPT Enterprise im Banking hervor",
@@ -152,7 +165,10 @@
         "Enterprise AI",
         "Adoption"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-15-5.svg"
     }
   ],
   "item_count": 5,
@@ -184,5 +200,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-15.md",
     "html_page": "pages/2026-06-15.html"
-  }
+  },
+  "mood": "calm",
+  "issue": 5
 }

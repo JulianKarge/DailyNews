@@ -38,7 +38,8 @@
   "hero": {
     "topic": "Kimi-Kapazität, Qwen 3.8, Voxtral TTS und Agenten-Sicherheit",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 20.07.2026"
+    "image_alt": "Titelbild der KI-News vom 20.07.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-20.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-20.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-20.html",
@@ -70,7 +71,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/moonshot-pauses-new-kimi-k3-subscriptions-after-gpu-demand-maxes-out-in-48-hours/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-20-1.svg"
     },
     {
       "title": "Alibaba legt mit Qwen 3.8 nach und macht den offenen Modellwettlauf größer",
@@ -95,7 +99,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/alibabas-qwen-takes-on-kimi-k3-with-open-weight-qwen-3-8-says-model-is-second-only-to-fable-5/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-20-2.svg"
     },
     {
       "title": "Mistral macht Voice-Agenten mit Voxtral TTS greifbarer",
@@ -120,7 +127,10 @@
       "source": {
         "name": "Mistral AI",
         "url": "https://mistral.ai/news/voxtral-tts"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-20-3.svg"
     },
     {
       "title": "Agenten mit Gedächtnis brauchen Sicherheitsregeln für Bilder, nicht nur für Prompts",
@@ -149,7 +159,10 @@
       "source": {
         "name": "arXiv: Do Agents Dream of False Memories?",
         "url": "https://arxiv.org/abs/2607.15657v1"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-20-4.svg"
     }
   ],
   "sources": [
@@ -178,5 +191,7 @@
       "url": "https://arxiv.org/abs/2607.13718v1"
     }
   ],
-  "updated_at": "2026-07-20T09:29:37Z"
+  "updated_at": "2026-07-20T09:29:37Z",
+  "mood": "happy",
+  "issue": 40
 }

@@ -49,7 +49,8 @@
   "hero": {
     "topic": "AI wird praktischer: interaktive Oberflächen, günstige Subagenten, private Enterprise-Plattformen, Edge-Entscheidungen, mehrsprachige Voice AI und Quellenvertrauen",
     "accent": "#0f766e",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 12.10.2026"
+    "image_alt": "Titelbild der KI-News vom 12.10.2026: der KIFlowstate-Ball, wachsam",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-12.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-12.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-12.html",
@@ -76,7 +77,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/gpt-6-for-everyone"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-12-1.svg"
     },
     {
       "title": "Claude Haiku 5.5 macht kleine Modelle wieder interessanter",
@@ -100,7 +104,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/claude-haiku-5-5"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-12-2.svg"
     },
     {
       "title": "Cohere verkauft North 2 als AI-Plattform für Daten, die nicht wandern dürfen",
@@ -124,7 +131,10 @@
       "source": {
         "name": "Cohere",
         "url": "https://cohere.com/blog/introducing-north-2"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-12-3.svg"
     },
     {
       "title": "LiquidAI bringt offene Entscheidungsmodelle auf kleinere Geräte",
@@ -148,7 +158,10 @@
       "source": {
         "name": "Hugging Face / LiquidAI",
         "url": "https://huggingface.co/blog/LiquidAI/open-d1"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-12-4.svg"
     },
     {
       "title": "Falcon ASR erinnert daran, dass Voice AI nicht nur Englisch können darf",
@@ -172,7 +185,10 @@
       "source": {
         "name": "Hugging Face / TII",
         "url": "https://huggingface.co/blog/tiiuae/falcon-asr"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-12-5.svg"
     },
     {
       "title": "OpenAI zeigt, wie AI für falsche Medienfassaden missbraucht wird",
@@ -196,7 +212,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-12-6.svg"
     }
   ],
   "sources": [
@@ -224,5 +243,7 @@
       "label": "OpenAI",
       "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations"
     }
-  ]
+  ],
+  "mood": "alert",
+  "issue": 124
 }

@@ -41,7 +41,8 @@
   "hero": {
     "topic": "AI wird betrieblicher: offene Coding-Agenten, Agenten-Kosten, Kontextsuche, Cyber-Zugang und GPU-Planung",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Dienstag, 13.10.2026"
+    "image_alt": "Titelbild der KI-News vom 13.10.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-13.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-13.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-13.html",
@@ -72,7 +73,10 @@
       "source": {
         "name": "Zhipu AI",
         "url": "https://www.zhipuai.cn/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-13-1.svg"
     },
     {
       "title": "Asanas Browser-Agent zeigt, warum Modellkosten über Agenten entscheiden",
@@ -96,7 +100,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/index/asana-browser-agent"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-13-2.svg"
     },
     {
       "title": "ColGrep-Agent will Coding-Agenten weniger Token verbrennen lassen",
@@ -120,7 +127,10 @@
       "source": {
         "name": "Hugging Face / LightOn",
         "url": "https://huggingface.co/blog/lightonai/colgrep-agent"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-13-3.svg"
     },
     {
       "title": "Anthropic öffnet Cyber-Funktionen kontrollierter für Sicherheitsprofis",
@@ -144,7 +154,10 @@
       "source": {
         "name": "Anthropic Newsroom",
         "url": "https://www.anthropic.com/news"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-13-4.svg"
     },
     {
       "title": "GPU-Planung wird zum versteckten Hebel der AI-Kosten",
@@ -168,7 +181,10 @@
       "source": {
         "name": "Hugging Face / Ai2",
         "url": "https://huggingface.co/blog/allenai/impactful-scheduling"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-13-5.svg"
     }
   ],
   "sources": [
@@ -196,5 +212,7 @@
       "name": "Hugging Face / Ai2",
       "url": "https://huggingface.co/blog/allenai/impactful-scheduling"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 125
 }

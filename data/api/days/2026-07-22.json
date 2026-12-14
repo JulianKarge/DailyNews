@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-07-22",
+  "date": "2026-07-22",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 22.07.2026",
+  "title": "Daily AI News, Mittwoch, 22.07.2026",
+  "issue": 42,
+  "dek": "Die EU-Kommission erklärt die KI-Kennzeichnungspflicht, Microsoft holt Mistral-Modelle in Copilot Studio und OpenAI führt harte Ausgabenlimits für die API ein.",
+  "summary": "Heute geht es um Regeln und Kontrolle: Wer KI-Inhalte veröffentlicht, soll sie ab August kennzeichnen, und wer KI-Modelle einkauft, bekommt mehr Auswahl und eine feste Kostengrenze.",
+  "mood": "alert",
+  "ball_take": "Ab 2. August gilt es ernst mit der Kennzeichnung, ein Blick auf die eigenen KI-Texte und Bilder lohnt sich jetzt.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "EU",
+    "KI-Gesetz",
+    "Kennzeichnung",
+    "Transparenz",
+    "Microsoft",
+    "Mistral",
+    "Copilot Studio",
+    "Europa",
+    "OpenAI",
+    "API",
+    "Kosten",
+    "Limits"
+  ],
+  "hero": {
+    "topic": "Die EU-Kommission erklärt die KI-Kennzeichnungspflicht, Microsoft holt Mistral-Modelle in Copilot Studio und OpenAI führt harte Ausgabenlimits für die API ein.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-22.svg",
+    "image_alt": "Titelbild der KI-News vom 22.07.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-22.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-22.html",
+  "items": [
+    {
+      "title": "EU-Kommission veröffentlicht Leitlinien zur KI-Kennzeichnung",
+      "summary": "Die EU-Kommission hat Leitlinien zu den Transparenzpflichten des KI-Gesetzes veröffentlicht, genauer zu Artikel 50. Anbieter müssen KI-Inhalte maschinenlesbar markieren, und Chatbots müssen sich als KI zu erkennen geben. Betreiber müssen auf Deepfakes und auf KI-Inhalte zu Themen von öffentlichem Interesse hinweisen, wenn kein Mensch sie redaktionell geprüft hat. Die Pflichten gelten ab dem 2. August 2026.",
+      "why_it_matters": "Wer KI-Bilder, KI-Videos oder ungeprüfte KI-Texte öffentlich verwendet, etwa im Marketing oder auf der Website, sollte jetzt klären, ob eine Kennzeichnung nötig ist. Ein Kundenchatbot muss erkennbar als Maschine auftreten. Prüfen Sie außerdem, ob Ihre Werkzeuge Inhalte schon technisch markieren. Die Leitlinien sind nicht bindend, dienen den Behörden aber als Maßstab.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-07-20",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-22-1.svg",
+      "source": {
+        "name": "EU-Kommission, Digitale Strategie",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-transparency-obligations-providers-and-deployers-certain-ai-systems"
+      },
+      "sources": [
+        {
+          "name": "EU-Kommission, Digitale Strategie",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-transparency-obligations-providers-and-deployers-certain-ai-systems"
+        }
+      ],
+      "tags": [
+        "EU",
+        "KI-Gesetz",
+        "Kennzeichnung",
+        "Transparenz"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Microsoft bringt Mistral Medium 3.5 in Copilot Studio",
+      "summary": "Microsoft und das französische KI-Unternehmen Mistral haben ihre Partnerschaft ausgebaut. Mistral Medium 3.5 ist ab sofort in Copilot Studio und Microsoft Foundry verfügbar, dazu das Dokumentenmodell OCR 4 in Foundry. Die Modelle laufen in der Azure-Cloud oder auf Azure Local, also auf Servern, die der Kunde selbst kontrolliert. Mistral baut zudem seine Rechenkapazität in Europa aus.",
+      "why_it_matters": "Wer mit Copilot Studio eigene Assistenten baut, kann pro Anwendungsfall ein Modell aus Europa wählen. Das kann bei Kundendaten oder in regulierten Branchen helfen. Eine feste Zusage zum Speicherort der Daten nennt die Ankündigung allerdings nicht, deshalb sollten Sie die Datenverarbeitung vor dem Einsatz mit Ihrem Datenschutzbeauftragten klären.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-07-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-22-2.svg",
+      "source": {
+        "name": "Microsoft News",
+        "url": "https://news.microsoft.com/source/2026/07/21/microsoft-and-mistral-expand-strategic-partnership-to-give-enterprises-and-regulated-industries-frontier-ai-they-can-control/"
+      },
+      "sources": [
+        {
+          "name": "Microsoft News",
+          "url": "https://news.microsoft.com/source/2026/07/21/microsoft-and-mistral-expand-strategic-partnership-to-give-enterprises-and-regulated-industries-frontier-ai-they-can-control/"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Mistral",
+        "Copilot Studio",
+        "Europa"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI führt harte Ausgabenlimits für die API ein",
+      "summary": "OpenAI hat für seine API-Plattform harte Ausgabenlimits angekündigt. Ein monatliches Limit lässt sich für die ganze Organisation, ein Projekt oder einen einzelnen API-Schlüssel setzen. Ist es erreicht, liefert die API den Fehler 429 und stoppt weitere Anfragen, bis das Limit angehoben wird oder der nächste Monat beginnt. Warnungen allein gab es bisher, sie ließen den Betrieb weiterlaufen.",
+      "why_it_matters": "Wer automatisierte Abläufe oder eigene Anwendungen mit der OpenAI-API betreibt, kann so böse Überraschungen auf der Rechnung verhindern, etwa durch eine Endlosschleife oder einen gestohlenen Schlüssel. Setzen Sie ein Limit knapp über Ihrem normalen Verbrauch. Bedenken Sie, dass dann auch die Automatisierung stehen bleibt, und richten Sie zusätzlich eine Warnung ein.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-07-22",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-22-3.svg",
+      "source": {
+        "name": "OpenAI Entwicklerdokumentation",
+        "url": "https://developers.openai.com/api/docs/guides/spend-limits"
+      },
+      "sources": [
+        {
+          "name": "OpenAI Entwicklerdokumentation",
+          "url": "https://developers.openai.com/api/docs/guides/spend-limits"
+        },
+        {
+          "name": "OpenAI API Changelog",
+          "url": "https://developers.openai.com/api/docs/changelog"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "API",
+        "Kosten",
+        "Limits"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "EU-Kommission, Digitale Strategie",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-transparency-obligations-providers-and-deployers-certain-ai-systems"
+    },
+    {
+      "name": "Microsoft News",
+      "url": "https://news.microsoft.com/source/2026/07/21/microsoft-and-mistral-expand-strategic-partnership-to-give-enterprises-and-regulated-industries-frontier-ai-they-can-control/"
+    },
+    {
+      "name": "OpenAI Entwicklerdokumentation",
+      "url": "https://developers.openai.com/api/docs/guides/spend-limits"
+    },
+    {
+      "name": "OpenAI API Changelog",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    }
+  ]
+}

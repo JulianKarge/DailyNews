@@ -43,7 +43,8 @@
   "hero": {
     "topic": "Agenten-Benchmarks, agentische Apps, Fine-Tuning, Enterprise-Governance, medizinische AI und Grok-Integrationen",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 28.06.2026"
+    "image_alt": "Titelbild der KI-News vom 28.06.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-28.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-28.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-28.html",
@@ -74,7 +75,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2606.18543"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-28-1.svg"
     },
     {
       "title": "Hugging Face und IBM zeigen CUGA-Beispiele für agentische Apps",
@@ -98,7 +102,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/ibm-research/cuga-apps"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-28-2.svg"
     },
     {
       "title": "NVIDIA und Hugging Face erklären schnelleres Fine-Tuning mit NeMo AutoModel",
@@ -122,7 +129,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/nvidia/accelerating-fine-tuning-nvidia-nemo-automodel"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-28-3.svg"
     },
     {
       "title": "GitHub ergänzt Enterprise-Kontrollen für Copilot CLI und VS Code",
@@ -146,7 +156,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-06-25-enterprise-managed-settings-now-support-strictknownmarketplaces-in-vs-code-and-the-cli"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-28-4.svg"
     },
     {
       "title": "Google beschreibt AMIE-Forschung für komplexe Krankheitsbetreuung",
@@ -170,7 +183,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-for-disease-management-in-nature/"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-28-5.svg"
     },
     {
       "title": "xAI baut Grok-Integrationen in Arbeits- und Datenplattformen aus",
@@ -202,7 +218,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-28-6.svg"
     }
   ],
   "item_count": 6,
@@ -250,5 +269,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-28.md",
     "html_url": "pages/2026-06-28.html"
-  }
+  },
+  "mood": "skeptical",
+  "issue": 18
 }

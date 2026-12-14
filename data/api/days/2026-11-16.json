@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-16",
+  "date": "2026-11-16",
+  "weekday": "Montag",
+  "date_label": "Montag, 16.11.2026",
+  "title": "Daily AI News, Montag, 16.11.2026",
+  "issue": 159,
+  "dek": "Google dokumentiert erstmals vollautomatische Angriffe auf Sicherheitslücken, Microsoft veröffentlicht eine selbst finanzierte Kostenstudie zu Copilot, ChatGPT und Claude, und Perplexity beobachtet Webseiten per Schnittstelle.",
+  "summary": "Der Montag bringt zwei Berichte, die man mit Abstand lesen sollte: eine ernste Sicherheitsmeldung von Googles Bedrohungsforschern und eine Kostenrechnung eines Anbieters, der selbst Partei ist. In beiden Fällen sind die Empfehlungen praktischer als die Schlagzeilen.",
+  "mood": "alert",
+  "ball_take": "Angriffe laufen jetzt automatisch. Wer Updates einspielt, bleibt schneller als die Maschinen.",
+  "fact": {
+    "value": "22",
+    "label": "Zero-Day-Exploits im August 2026, nach durchschnittlich 8 pro Monat 2025, laut Google Threat Intelligence."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Sicherheit",
+    "Angriffe",
+    "Updates",
+    "Microsoft",
+    "Copilot",
+    "Kosten",
+    "ChatGPT",
+    "Perplexity",
+    "API",
+    "Automatisierung",
+    "Monitoring"
+  ],
+  "hero": {
+    "topic": "Google dokumentiert erstmals vollautomatische Angriffe auf Sicherheitslücken, Microsoft veröffentlicht eine selbst finanzierte Kostenstudie zu Copilot, ChatGPT und Claude, und Perplexity beobachtet Webseiten per Schnittstelle.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-16.svg",
+    "image_alt": "Titelbild der KI-News vom 16.11.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-16.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-16.html",
+  "items": [
+    {
+      "title": "Google beobachtet erstmals vollautomatische KI-Angriffe auf Sicherheitslücken",
+      "summary": "Die Google Threat Intelligence Group berichtet, dass Angreifer erstmals ein Werkzeug einsetzen, das Sicherheitslücken in Webanwendungen ohne menschliches Zutun findet, Angriffscode schreibt und ausführt. Es vergleicht dafür Softwarestände vor und nach einem Update. Außerdem zeigt der Bericht, dass funktionierende Angriffe oft schon ein bis zwei Tage nach Bekanntwerden einer Lücke auftauchen.",
+      "why_it_matters": "Updates sollten Sie jetzt schneller einspielen, vor allem bei Systemen, die aus dem Internet erreichbar sind, etwa Webseite, Shop oder Kundenportal. Google rät außerdem, gestohlene Zugänge zu KI-Diensten zu verhindern: Schlüssel regelmäßig wechseln und Ausgabenlimits setzen, damit ein Missbrauch nicht unbemerkt Kosten verursacht. Sprechen Sie das mit Ihrem IT-Dienstleister ab.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-16-1.svg",
+      "source": {
+        "name": "Google Cloud Threat Intelligence",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+      },
+      "sources": [
+        {
+          "name": "Google Cloud Threat Intelligence",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/cyberangriffe-ohne-menschen-google-dokumentiert-vollstaendig-autonome-attacken/"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Sicherheit",
+        "Angriffe",
+        "Updates"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Microsoft-Studie: Copilot im Kostenvergleich mit ChatGPT und Claude am günstigsten",
+      "summary": "Microsoft hat eine selbst beauftragte Untersuchung des Analysehauses GigaOm veröffentlicht. Sie vergleicht die monatlichen Kosten von Microsoft Copilot, ChatGPT Enterprise und Claude Enterprise. Für einen Alltagsnutzer liegen sie im Modell bei 30, 81 und 205 Dollar. Die Qualität der Ergebnisse war laut Microsoft ähnlich.",
+      "why_it_matters": "Die Zahlen stammen von einem Anbieter, der selbst im Vergleich steht, und gelten für ein Modell mit 100 Aufgaben pro Monat. Microsoft schreibt selbst, die Ergebnisse seien nur Richtwerte und hingen von Ihrer Nutzung und Ihren Verträgen ab. Rechnen Sie deshalb mit Ihren eigenen Aufgaben nach, und achten Sie neben dem Abopreis auf nutzungsabhängige Gebühren.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-11-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-16-2.svg",
+      "source": {
+        "name": "Microsoft Copilot Blog",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Copilot Blog",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Kosten",
+        "ChatGPT"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Perplexity startet Monitor API: Webseiten und Themen automatisch beobachten",
+      "summary": "Perplexity hat die Monitor API vorgestellt. Sie durchsucht nach Zeitplan das Web zu einem Thema oder beobachtet bis zu zehn bestimmte Seiten und schickt bei relevanten Änderungen eine Nachricht an Programme oder Agenten. Ein Prüfschritt bewertet Relevanz, Quelle, Neuheit und Aktualität. Ein Lauf kostet einen Dollar pro tausend erfolgreiche Läufe, verfügbar ist die Schnittstelle sofort.",
+      "why_it_matters": "Für Betriebe mit Automatisierung, etwa über n8n oder Make, lässt sich damit zum Beispiel die Preisseite eines Wettbewerbers oder eine Behörden-Seite zu Förderprogrammen überwachen, ohne täglich nachzuschauen. Es ist ein Angebot für Entwickler und braucht eine Einrichtung. Rechnen Sie bei vielen Seiten die Kosten durch und legen Sie fest, wer die Meldungen liest.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-16-3.svg",
+      "source": {
+        "name": "Perplexity",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api"
+      },
+      "sources": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api"
+        }
+      ],
+      "tags": [
+        "Perplexity",
+        "API",
+        "Automatisierung",
+        "Monitoring"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Cloud Threat Intelligence",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/cyberangriffe-ohne-menschen-google-dokumentiert-vollstaendig-autonome-attacken/"
+    },
+    {
+      "name": "Microsoft Copilot Blog",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/"
+    },
+    {
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api"
+    }
+  ]
+}

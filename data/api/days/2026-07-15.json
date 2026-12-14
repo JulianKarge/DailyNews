@@ -52,7 +52,8 @@
   "hero": {
     "topic": "DeepSeek-V4, GLM-5.2, Cohere, ADK Go 2.0, Nemotron, Codex-Delegation und effiziente Agenten",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Mittwoch, 15.07.2026"
+    "image_alt": "Titelbild der KI-News vom 15.07.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-15.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-15.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-15.html",
@@ -84,7 +85,10 @@
       "source": {
         "name": "DeepSeek",
         "url": "https://www.deepseek.com/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-15-1.svg"
     },
     {
       "title": "Z.ai stellt GLM-5.2 als offenen Agenten-Baukasten mit langem Kontext nach vorne",
@@ -109,7 +113,10 @@
       "source": {
         "name": "Z.ai / Zhipu AI",
         "url": "https://www.zhipuai.cn/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-15-2.svg"
     },
     {
       "title": "Cohere schiebt Enterprise-AI weiter Richtung Arbeitssystem statt Chatfenster",
@@ -138,7 +145,10 @@
       "source": {
         "name": "Cohere Command",
         "url": "https://cohere.com/command"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-15-3.svg"
     },
     {
       "title": "Google baut Agenten in Go: mehr Kontrolle, weniger Demo-Zauber",
@@ -163,7 +173,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/announcing-adk-go-20/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-15-4.svg"
     },
     {
       "title": "NVIDIA und LangChain zeigen, wohin offene Agenten-Stacks gehen",
@@ -188,7 +201,10 @@
       "source": {
         "name": "NVIDIA Blog",
         "url": "https://blogs.nvidia.com/blog/nemotron-langchain-agents-open-stack/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-15-5.svg"
     },
     {
       "title": "Codex macht Agenten-Delegation zur Blackbox",
@@ -217,7 +233,10 @@
       "source": {
         "name": "THE DECODER",
         "url": "https://the-decoder.com/openais-codex-now-encrypts-instructions-between-ai-agents-leaving-developers-blind-to-internal-delegation/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-15-6.svg"
     },
     {
       "title": "Neue Agenten-Forschung fragt: Muss der Bot wirklich den ganzen Code durchsuchen?",
@@ -242,7 +261,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2607.13034v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-15-7.svg"
     }
   ],
   "item_count": 7,
@@ -290,5 +312,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2607.13034v1"
     }
-  ]
+  ],
+  "mood": "curious",
+  "issue": 35
 }

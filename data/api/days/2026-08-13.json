@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-13",
+  "date": "2026-08-13",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 13.08.2026",
+  "title": "Daily AI News, Donnerstag, 13.08.2026",
+  "issue": 64,
+  "dek": "Google Meet schreibt jetzt auch bei Besprechungen vor Ort mit, und Microsoft führt seine beiden Copilot-Apps zusammen und streicht dabei einige Funktionen.",
+  "summary": "Zwei Anbieter räumen auf ihren Oberflächen auf: Google erweitert die Notizfunktion von Videokonferenzen auf den Besprechungsraum, Microsoft bündelt Copilot in einer App und trennt sich von Funktionen, die zu wenig genutzt wurden.",
+  "mood": "curious",
+  "ball_take": "Der Notizbot sitzt jetzt mit am Tisch, und bei Copilot lohnt der Blick, was ab dem 18. August fehlt.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Meet",
+    "Gemini",
+    "Protokoll",
+    "Workspace",
+    "Microsoft",
+    "Copilot",
+    "App",
+    "Deep Research"
+  ],
+  "hero": {
+    "topic": "Google Meet schreibt jetzt auch bei Besprechungen vor Ort mit, und Microsoft führt seine beiden Copilot-Apps zusammen und streicht dabei einige Funktionen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-13.svg",
+    "image_alt": "Titelbild der KI-News vom 13.08.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-13.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-13.html",
+  "items": [
+    {
+      "title": "Google Meet: Gemini schreibt jetzt auch bei Treffen vor Ort mit",
+      "summary": "Google hat die Funktion Notizen für mich auf persönliche Besprechungen erweitert. In Meet auf Web und Smartphone startet man mit einem Knopf eine Aufnahme des Gesprächs. Nach dem Ende erstellt Gemini ein Google Dokument in Drive mit Zusammenfassung, Aufgaben und vollständigem Transkript und schickt den Link per E-Mail. Verfügbar ist das in den Business- und Enterprise-Tarifen Standard und Plus, der Start erfolgt gestaffelt.",
+      "why_it_matters": "Wer Google Workspace nutzt, spart sich das Protokoll bei Teamrunden und Kundengesprächen. Klären Sie vorher zwei Dinge: Alle Anwesenden sollten wissen, dass das Gespräch aufgezeichnet wird, und Ihr Datenschutzbeauftragter sollte die Nutzung freigeben. Administratoren steuern die Funktion über die bestehenden Einstellungen für Meet-Notizen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-13",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-13-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/08/take-notes-with-me-for-in-person-meetings-is-now-available.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/take-notes-with-me-for-in-person-meetings-is-now-available.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Meet",
+        "Gemini",
+        "Protokoll",
+        "Workspace"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Microsoft führt seine beiden Copilot-Apps zusammen",
+      "summary": "Microsoft verschmilzt die Verbraucher-App Copilot mit der Microsoft 365 Copilot App zu einer gemeinsamen App. Private Nutzer verlieren bis zum 18. August Gruppenchats, KI-Podcasts, Copilot Labs und Deep Research. Berufliche Nutzer bekommen laut TechCrunch das Werkzeug Researcher als Ersatz für Deep Research. Nach Angaben von Microsoft bleiben private und berufliche Daten getrennt, und die Sicherheitsregeln der Organisation gelten weiter.",
+      "why_it_matters": "Für Firmen mit Microsoft 365 Copilot ändert sich zunächst wenig, Name und Symbol der App wechseln. Mitarbeitende, die Copilot auch privat nutzen, sollten Chats und Dateien vor der Umstellung sichern, besonders aus Gruppenchats. Prüfen Sie außerdem, ob in Ihrem Betrieb jemand auf Deep Research gesetzt hat, und weisen Sie auf Researcher als Alternative hin.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-13",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-13-2.svg",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/13/microsoft-kills-off-unsuccessful-ai-features-while-merging-its-separate-copilot-apps/"
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/08/13/microsoft-kills-off-unsuccessful-ai-features-while-merging-its-separate-copilot-apps/"
+        },
+        {
+          "name": "Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "App",
+        "Deep Research"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/08/take-notes-with-me-for-in-person-meetings-is-now-available.html"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/08/13/microsoft-kills-off-unsuccessful-ai-features-while-merging-its-separate-copilot-apps/"
+    },
+    {
+      "name": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+    }
+  ]
+}

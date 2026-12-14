@@ -56,7 +56,8 @@
   "hero": {
     "topic": "Agenten verlassen den Demo-Modus: Hardware, Voice, Plattformen und echte Betriebsfragen",
     "accent": "#7c3aed",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 30.08.2026"
+    "image_alt": "Titelbild der KI-News vom 30.08.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-30.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-30.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-30.html",
@@ -84,7 +85,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-30-1.svg"
     },
     {
       "title": "NVIDIAs Vera-CPU zeigt, dass Agenten-Hype inzwischen auch im Rechenzentrum ankommt",
@@ -109,7 +113,10 @@
       "source": {
         "name": "NVIDIA Blog",
         "url": "https://blogs.nvidia.com/blog/vera-cpu-delivery/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-30-2.svg"
     },
     {
       "title": "OpenAI und Cursor zeigen, wie schnell ein AI-Tool zum Plattformrisiko werden kann",
@@ -138,7 +145,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-30-3.svg"
     },
     {
       "title": "Google prüft Voice-Agenten endlich wie Software, nicht wie eine nette Telefon-Demo",
@@ -163,7 +173,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/how-to-evaluate-live-voice-agents-in-adk/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-30-4.svg"
     },
     {
       "title": "Hugging Face macht Sprach-KI weniger englisch-zentriert",
@@ -188,7 +201,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/open-asr-leaderboard-global-south"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-30-5.svg"
     },
     {
       "title": "Grok Bot rückt näher an X heran, und damit auch an die Frage nach Social-Media-Agenten",
@@ -213,7 +229,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-30-6.svg"
     }
   ],
   "sources": [
@@ -245,5 +264,7 @@
       "name": "xAI News",
       "url": "https://x.ai/news"
     }
-  ]
+  ],
+  "mood": "curious",
+  "issue": 81
 }

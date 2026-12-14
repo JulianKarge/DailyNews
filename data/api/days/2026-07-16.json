@@ -39,7 +39,8 @@
   "hero": {
     "topic": "GPT-Red, Real World VoiceEQ, Model Routing und Shippy-Agentenarchitektur",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 16.07.2026"
+    "image_alt": "Titelbild der KI-News vom 16.07.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-16.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-16.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-16.html",
@@ -71,7 +72,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/unlocking-self-improvement-gpt-red"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-16-1.svg"
     },
     {
       "title": "Voice-AI bekommt einen Test, der weniger nach Labor klingt",
@@ -96,7 +100,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/real-world-voiceeq"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-16-2.svg"
     },
     {
       "title": "IBM zeigt, warum Modell-Routing schnell teurer wird als gedacht",
@@ -121,7 +128,10 @@
       "source": {
         "name": "Hugging Face / IBM Research",
         "url": "https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-16-3.svg"
     },
     {
       "title": "AllenAI zerlegt Agenten in Skills, Sandboxes und Tests",
@@ -146,7 +156,10 @@
       "source": {
         "name": "Hugging Face / AllenAI",
         "url": "https://huggingface.co/blog/allenai/shippy-tech-blog"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-16-4.svg"
     }
   ],
   "sources": [
@@ -171,5 +184,7 @@
       "url": "https://huggingface.co/blog/allenai/shippy-tech-blog"
     }
   ],
-  "updated_at": "2026-07-16T00:07:45Z"
+  "updated_at": "2026-07-16T00:07:45Z",
+  "mood": "skeptical",
+  "issue": 36
 }

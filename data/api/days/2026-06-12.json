@@ -23,7 +23,8 @@
   "hero": {
     "topic": "Agents & Model Releases",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 12.06.2026"
+    "image_alt": "Titelbild der KI-News vom 12.06.2026: der KIFlowstate-Ball, entspannt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-12.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-12.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-12.html",
@@ -52,7 +53,10 @@
         "Agents",
         "Enterprise"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-12-1.svg"
     },
     {
       "title": "DeepSeek veröffentlicht V4-Preview mit stärkerem Reasoning und Agenten-Fokus",
@@ -74,7 +78,10 @@
         "Reasoning",
         "Agents"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-12-2.svg"
     },
     {
       "title": "xAI startet einen Plugin-Marktplatz für Grok Build",
@@ -96,7 +103,10 @@
         "Plugins",
         "Automation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-12-3.svg"
     },
     {
       "title": "Mistral positioniert Vibe for code als Coding-Agent für Terminal, IDE und Hintergrundaufgaben",
@@ -118,7 +128,10 @@
         "Agents",
         "Developer Tools"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-12-4.svg"
     },
     {
       "title": "Zhipu/Z.ai hebt GLM-5 und GLM-5-Turbo für Agenten- und Coding-Szenarien hervor",
@@ -140,7 +153,10 @@
         "Agents",
         "Coding"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-12-5.svg"
     },
     {
       "title": "OpenAI unterstützt EU-Regeln für mehr Transparenz bei AI-Inhalten",
@@ -162,7 +178,10 @@
         "AI Transparency",
         "Policy"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-12-6.svg"
     },
     {
       "title": "OpenAI warnt vor PRC-verknüpften Einflussoperationen rund um AI-Debatten",
@@ -184,7 +203,10 @@
         "Information Integrity",
         "Policy"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-12-7.svg"
     }
   ],
   "sources": [
@@ -220,5 +242,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-12.md",
     "html_page": "pages/2026-06-12.html"
-  }
+  },
+  "mood": "calm",
+  "issue": 2
 }

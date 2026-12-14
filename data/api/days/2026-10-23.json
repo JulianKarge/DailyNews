@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-23",
+  "date": "2026-10-23",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 23.10.2026",
+  "title": "Daily AI News, Freitag, 23.10.2026",
+  "issue": 135,
+  "dek": "Claude vereint Chat und Cowork für Enterprise-Kunden, Gemini Notebook wird verbundene App in der Gemini-App, und Google Cloud bietet OpenAI-Modelle in einer privaten Vorschau an.",
+  "summary": "Die großen Anbieter bündeln ihre Angebote: weniger getrennte Oberflächen, mehr Modelle unter einem Dach und einer Rechnung. Für Administratoren heißt das, Voreinstellungen zu prüfen, vor allem in der EU.",
+  "mood": "curious",
+  "ball_take": "Alles unter einem Dach klingt bequem: Prüfen Sie trotzdem, was standardmäßig an ist, besonders in der EU.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Anthropic",
+    "Claude Enterprise",
+    "Cowork",
+    "Administration",
+    "Google",
+    "Gemini Notebook",
+    "Datenschutz",
+    "EWR",
+    "Google Cloud",
+    "OpenAI",
+    "Model Garden",
+    "Datenhaltung"
+  ],
+  "hero": {
+    "topic": "Claude vereint Chat und Cowork für Enterprise-Kunden, Gemini Notebook wird verbundene App in der Gemini-App, und Google Cloud bietet OpenAI-Modelle in einer privaten Vorschau an.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-23.svg",
+    "image_alt": "Titelbild der KI-News vom 23.10.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-23.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-23.html",
+  "items": [
+    {
+      "title": "Claude führt Chat und Cowork für Enterprise-Kunden zu einem Produkt zusammen",
+      "summary": "Anthropic hat am 23. Oktober angekündigt, dass Chat und Cowork für Claude Enterprise zu einem einzigen Claude zusammenwachsen. Eine einfache Frage beantwortet Claude weiter direkt. Braucht eine Aufgabe Code oder Dateien, läuft sie in einer von Anthropic verwalteten Cloud weiter, auch wenn der Laptop geschlossen ist. Für Pro und Max gab es das schon im September.",
+      "why_it_matters": "Administratoren steuern den Rollout in den Organisationseinstellungen, legen Rollen und Ausgabenlimits fest und können mit dem Modus Efficient Mode auf kleinere Modelle begrenzen. Wo Zero Data Retention oder kundeneigene Schlüssel aktiv sind, bleibt die bisherige Konfiguration. Wo die Daten der Cloud-Sitzungen gespeichert werden, nennt die Seite nicht, klären Sie das vor dem Umstieg.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-23-1.svg",
+      "source": {
+        "name": "Claude",
+        "url": "https://claude.com/resources/articles/unified-claude-enterprise"
+      },
+      "sources": [
+        {
+          "name": "Claude",
+          "url": "https://claude.com/resources/articles/unified-claude-enterprise"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude Enterprise",
+        "Cowork",
+        "Administration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Gemini Notebook wird verbundene App in der Gemini-App, im EWR zunächst aus",
+      "summary": "Google hat am 23. Oktober gemeldet, dass Gemini Notebook jetzt eine verbundene App in der Gemini-App ist. Mit @Gemini Notebook im Chat lassen sich Notizbücher anlegen, Quellen hinzufügen, Notizen speichern oder bestehende Notizbücher abfragen. Die Verbindung ist weltweit standardmäßig an, im Europäischen Wirtschaftsraum dagegen standardmäßig aus. Sie ist für Workspace-Kunden und private Konten verfügbar.",
+      "why_it_matters": "In Deutschland und der EU müssen Nutzerinnen und Nutzer die Verbindung selbst einschalten, in den Einstellungen der Gemini-App unter verbundene Apps. Administratoren steuern den Zugriff über die Einstellungen für die Gemini-App und Gemini Notebook. Prüfen Sie, ob in Ihrem Notebook sensible Unterlagen liegen, bevor Sie die Anbindung für alle freigeben.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-23-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini Notebook",
+        "Datenschutz",
+        "EWR"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Cloud bietet OpenAI-Modelle als private Vorschau an",
+      "summary": "Google Cloud hat am 21. Oktober angekündigt, dass die OpenAI-Modelle GPT-6 Astra, GPT-6.1 Sol und GPT-6 Luna im Model Garden verfügbar werden. Zunächst gibt es eine private Vorschau für ausgewählte Unternehmenskunden, andere können Zugang anfragen. Abgerechnet wird über die Google-Cloud-Rechnung. Prompts und Ausgaben bleiben laut Google im Datenbereich des Kunden und werden nicht zum Training genutzt.",
+      "why_it_matters": "Für Betriebe mit Google-Cloud-Vertrag wird es einfacher, mehrere Anbieter zu vergleichen. Zero Data Retention und Confidential Compute sind laut Google noch nicht verfügbar, und Angaben zu EU-Regionen fehlen. Wer Datenhaltung in Europa braucht, sollte daher abwarten und beim Anbieter nachfragen. Für kleine Betriebe ist das derzeit eher ein Signal als ein Angebot.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-10-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-23-3.svg",
+      "source": {
+        "name": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers"
+      },
+      "sources": [
+        {
+          "name": "Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers"
+        }
+      ],
+      "tags": [
+        "Google Cloud",
+        "OpenAI",
+        "Model Garden",
+        "Datenhaltung"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude",
+      "url": "https://claude.com/resources/articles/unified-claude-enterprise"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html"
+    },
+    {
+      "name": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers"
+    }
+  ]
+}

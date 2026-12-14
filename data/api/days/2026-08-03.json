@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-03",
+  "date": "2026-08-03",
+  "weekday": "Montag",
+  "date_label": "Montag, 03.08.2026",
+  "title": "Daily AI News, Montag, 03.08.2026",
+  "issue": 54,
+  "dek": "Fraunhofer zeigt ein Warnsystem für gefälschte Videokonferenzen, Google meldet über tausend behobene Chrome-Sicherheitslücken, und Microsoft fasst die Juli-Neuerungen in Copilot zusammen.",
+  "summary": "Zwischen Sicherheit und Werkzeugkasten: Wer sitzt wirklich am anderen Ende der Videokonferenz, ist der Browser aktuell, und welche neuen Knöpfe hat Copilot bekommen? Die Antworten liegen oft in Einstellungen und Gewohnheiten.",
+  "mood": "alert",
+  "ball_take": "Der falsche Chef im Video ist kein Science-Fiction mehr, und der Browser-Neustart schiebt sich gern auf morgen.",
+  "fact": {
+    "value": "1.072",
+    "label": "Sicherheitslücken behoben allein in Chrome 149 und 150, die meisten von KI-Agenten entdeckt, laut Google."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Deepfake",
+    "Videokonferenz",
+    "Fraunhofer",
+    "Betrug",
+    "Google",
+    "Chrome",
+    "Updates",
+    "Sicherheit",
+    "Microsoft",
+    "Copilot",
+    "Agenten",
+    "Modelle"
+  ],
+  "hero": {
+    "topic": "Fraunhofer zeigt ein Warnsystem für gefälschte Videokonferenzen, Google meldet über tausend behobene Chrome-Sicherheitslücken, und Microsoft fasst die Juli-Neuerungen in Copilot zusammen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-03.svg",
+    "image_alt": "Titelbild der KI-News vom 03.08.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-03.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-03.html",
+  "items": [
+    {
+      "title": "Fraunhofer zeigt Echtzeit-Warnsystem für gefälschte Videokonferenzen",
+      "summary": "Das Fraunhofer SIT in Darmstadt hat gemeinsam mit dem Fraunhofer-Zentrum in Heilbronn einen Prototyp entwickelt, der Bild und Ton in Videokonferenzen auf Deepfakes prüft. Bei vielen Auffälligkeiten erscheint eine Warnung. Die Analyse läuft lokal auf dem Rechner, ein Grafikspeicher von zwölf Gigabyte genügt. Noch ist es ein Demonstrator und kein fertiges Produkt.",
+      "why_it_matters": "Betrug mit falschen Chefs oder Geschäftspartnern im Videoanruf trifft auch kleine Firmen, etwa bei Zahlungsfreigaben. Bis solche Werkzeuge in Teams oder Zoom ankommen, hilft eine einfache Regel: Bei Geld oder sensiblen Daten immer über einen zweiten Kanal zurückrufen oder eine Kontrollfrage stellen, die nur die echte Person beantworten kann.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-08-03",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-03-1.svg",
+      "source": {
+        "name": "Fraunhofer-Gesellschaft",
+        "url": "https://www.fraunhofer.de/en/press/research-news/2026/august-2026/a-real-time-warning-system-for-fake-videoconferences.html"
+      },
+      "sources": [
+        {
+          "name": "Fraunhofer-Gesellschaft",
+          "url": "https://www.fraunhofer.de/en/press/research-news/2026/august-2026/a-real-time-warning-system-for-fake-videoconferences.html"
+        }
+      ],
+      "tags": [
+        "Deepfake",
+        "Videokonferenz",
+        "Fraunhofer",
+        "Betrug"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google: Chrome schließt über tausend Sicherheitslücken mit Hilfe von KI",
+      "summary": "Google berichtet, dass Chrome 149 und 150 zusammen 1.072 Sicherheitslücken beheben, mehr als die 23 Versionen davor zusammen. Die meisten fanden KI-Agenten, darunter Gemini-basierte Werkzeuge und das Projekt Big Sleep. Menschen prüfen und bestätigen weiterhin jede Korrektur. Google plant kürzere Update-Zyklen und empfiehlt, Updates zügig durch einen Neustart des Browsers anzuwenden.",
+      "why_it_matters": "Je schneller Lücken gefunden werden, desto wichtiger ist es, Updates auch einzuspielen. Prüfen Sie, ob Chrome in Ihrem Betrieb sich selbst aktualisiert und Mitarbeitende den Browser wirklich neu starten. Wer eine IT-Verwaltung hat, kann Neustart-Hinweise über Richtlinien erzwingen und den Versionsstand im Blick behalten.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-07-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-03-2.svg",
+      "source": {
+        "name": "Google Blog",
+        "url": "https://blog.google/security/chrome-stronger-with-every-update/"
+      },
+      "sources": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/security/chrome-stronger-with-every-update/"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Chrome",
+        "Updates",
+        "Sicherheit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Microsoft 365 Copilot: Das ist im Juli neu dazugekommen",
+      "summary": "Microsoft hat die Juli-Neuerungen für Microsoft 365 Copilot zusammengefasst. Die Word-, Excel- und PowerPoint-Agenten lassen sich im Copilot-Chat direkt mit einem At-Zeichen ansprechen, und die GPT-5.6-Modelle von OpenAI sowie Claude Sonnet 5 von Anthropic stehen zur Auswahl. Im August folgen unter anderem eigene Skills für PowerPoint und weitere Excel-Funktionen.",
+      "why_it_matters": "Wer Copilot lizenziert hat, bekommt mehr Werkzeuge, muss sie aber finden und freigeben. Fragen Sie Ihre IT, welche Modelle und Agenten in Ihrem Mandanten aktiv sind, denn manche Neuerungen sind standardmäßig ausgeschaltet oder zunächst nur für Testprogramme offen. Eine kurze Schulung zu den neuen Möglichkeiten lohnt sich.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-07-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-03-3.svg",
+      "source": {
+        "name": "Microsoft Tech Community",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/whats-new-in-microsoft-365-copilot-july-2026/4538332"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Tech Community",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/whats-new-in-microsoft-365-copilot-july-2026/4538332"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Agenten",
+        "Modelle"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Fraunhofer-Gesellschaft",
+      "url": "https://www.fraunhofer.de/en/press/research-news/2026/august-2026/a-real-time-warning-system-for-fake-videoconferences.html"
+    },
+    {
+      "name": "Google Blog",
+      "url": "https://blog.google/security/chrome-stronger-with-every-update/"
+    },
+    {
+      "name": "Microsoft Tech Community",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/whats-new-in-microsoft-365-copilot-july-2026/4538332"
+    }
+  ]
+}

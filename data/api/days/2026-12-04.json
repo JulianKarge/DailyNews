@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-04",
+  "date": "2026-12-04",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 04.12.2026",
+  "title": "Daily AI News, Freitag, 04.12.2026",
+  "issue": 177,
+  "dek": "Der Bankenverband warnt, dass KI Online-Betrüger schneller macht, ein Gericht hält eine nur per TLS verschickte Rechnungs-Mail nicht für sicher genug, und Google Forms nimmt Datei-Uploads in geteilten Ablagen an.",
+  "summary": "Zwei Mal geht es um das Geld auf dem Weg zum Kunden: Betrug mit gefälschten Anweisungen und eine Rechnung, die auf dem Weg manipuliert wurde. Dazu ein Werkzeug, mit dem sich Unterlagen sauber im Team sammeln lassen.",
+  "mood": "alert",
+  "ball_take": "Wo Geld fließt, schaut auch jemand mit: Rückruf und Verschlüsselung sind günstiger als jede Nachzahlung.",
+  "fact": {
+    "value": "37 %",
+    "label": "So viele Befragte erlebten laut Bankenverband-Umfrage in ein bis zwei Jahren Online-Betrug (1.008 Befragte, t3n)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Bankenverband",
+    "Betrug",
+    "KI",
+    "Umfrage",
+    "Zahlungsverkehr",
+    "DSGVO",
+    "Rechnung",
+    "E-Mail",
+    "Verschlüsselung",
+    "Urteil",
+    "Google",
+    "Forms",
+    "Workspace",
+    "Drive",
+    "Upload"
+  ],
+  "hero": {
+    "topic": "Der Bankenverband warnt, dass KI Online-Betrüger schneller macht, ein Gericht hält eine nur per TLS verschickte Rechnungs-Mail nicht für sicher genug, und Google Forms nimmt Datei-Uploads in geteilten Ablagen an.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-04.svg",
+    "image_alt": "Titelbild der KI-News vom 04.12.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-04.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-04.html",
+  "items": [
+    {
+      "title": "Bankenverband: KI macht Online-Betrüger schneller, 37 Prozent betroffen",
+      "summary": "Der Bundesverband deutscher Banken hat eine Umfrage unter 1.008 Erwachsenen in Deutschland vorgestellt, die Telquest im Oktober durchführte. 37 Prozent erlebten in den vergangenen ein bis zwei Jahren Online-Betrug, 16 Prozent halten einen eigenen Angriff für sehr wahrscheinlich, 27 Prozent für wahrscheinlich. 76 Prozent halten Online-Banking für sicher oder sehr sicher. Hauptgeschäftsführer Heiner Herkenhoff warnt, Kriminelle könnten mit KI ihre Angriffe erheblich schneller entwickeln. Berichtet hat t3n nach einer dpa-Meldung.",
+      "why_it_matters": "Betrüger geben sich am Telefon oder per Nachricht als Polizei oder Bank aus. Vereinbaren Sie im Betrieb feste Regeln: Zahlungen und geänderte Kontodaten nur nach Rückruf unter einer bekannten Nummer freigeben, bei größeren Beträgen vier Augen. Sprechen Sie mit Ihrem Team über geklonte Stimmen und täuschend echte Nachrichten, die Anweisungen aus der Chefetage nachahmen.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-12-04",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-04-1.svg",
+      "source": {
+        "name": "t3n",
+        "url": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903/"
+      },
+      "sources": [
+        {
+          "name": "t3n",
+          "url": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903/"
+        }
+      ],
+      "tags": [
+        "Bankenverband",
+        "Betrug",
+        "KI",
+        "Umfrage",
+        "Zahlungsverkehr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Urteil: Nur per TLS versandte Rechnungs-Mail kostet 19.830 Euro Schadenersatz",
+      "summary": "Das Landgericht Frankenthal hat am 3. November (Az. 3 O 11/26) einen Saunabauer zu 19.830 Euro zuzüglich Zinsen verurteilt. Er hatte die Rechnung per E-Mail mit reiner TLS-Transportverschlüsselung geschickt, Betrüger änderten die Kontodaten, der Kunde zahlte aufs falsche Konto und dann nochmals. Das Gericht sieht einen Verstoß gegen Artikel 32 der DSGVO, weil die Firma nicht zeigen konnte, dass TLS für eine Rechnung dieser Größe geeignet war. Ob das Urteil rechtskräftig ist, nennt die Quelle nicht.",
+      "why_it_matters": "Wenn Sie Rechnungen mit höheren Beträgen per Mail verschicken, prüfen Sie Ende-zu-Ende-Verschlüsselung oder ein Kundenportal mit Download-Link. Das Gericht erwartete, dass die Firma die Eignung ihrer Schutzmaßnahme belegt. Verlassen Sie sich außerdem nie allein auf die Mail: Bitten Sie Kunden, geänderte Kontodaten telefonisch zu bestätigen. Es ist ein Einzelfall in erster Instanz, der aber die Richtung zeigt.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-12-02",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-04-2.svg",
+      "source": {
+        "name": "Jura Online",
+        "url": "https://jura-online.de/blog/2026/12/02/wer-haftet-fuer-unsichere-e-mail-rechnung/"
+      },
+      "sources": [
+        {
+          "name": "Jura Online",
+          "url": "https://jura-online.de/blog/2026/12/02/wer-haftet-fuer-unsichere-e-mail-rechnung/"
+        }
+      ],
+      "tags": [
+        "DSGVO",
+        "Rechnung",
+        "E-Mail",
+        "Verschlüsselung",
+        "Urteil"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Forms: Datei-Upload-Fragen jetzt auch in geteilten Ablagen",
+      "summary": "In Google Forms funktionieren Fragen mit Datei-Upload jetzt auch in Formularen, die in geteilten Ablagen liegen. Bisher ging das nur in Mein Laufwerk. Die hochgeladenen Dateien landen in derselben geteilten Ablage wie das Formular, in einem Antwortordner mit Unterordnern je Frage. Der Rollout begann am 2. Dezember bei Rapid-Release-Domains und startet am 6. Januar 2027 bei Scheduled-Release-Domains. Einen Admin-Schalter gibt es nicht.",
+      "why_it_matters": "Wenn Sie Bewerbungsunterlagen, Belege oder Kundendokumente per Formular einsammeln, bleiben die Dateien im Team, auch wenn Mitarbeitende wechseln. Wer ein bestehendes Formular verschiebt, muss den Upload-Ordner mitverschieben, sonst legt Forms neue Ordner an. Prüfen Sie vorher, wer Zugriff auf die geteilte Ablage hat, denn dort liegen dann auch sensible Unterlagen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-04",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-04-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Forms",
+        "Workspace",
+        "Drive",
+        "Upload"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "t3n",
+      "url": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903/"
+    },
+    {
+      "name": "Jura Online",
+      "url": "https://jura-online.de/blog/2026/12/02/wer-haftet-fuer-unsichere-e-mail-rechnung/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html"
+    }
+  ]
+}

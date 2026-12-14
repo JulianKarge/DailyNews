@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-08",
+  "date": "2026-10-08",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 08.10.2026",
+  "title": "Daily AI News, Donnerstag, 08.10.2026",
+  "issue": 120,
+  "dek": "Google stellt den Gemini Agent für die Arbeit im Unternehmen vor, Anthropic überarbeitet seine Nutzungsrichtlinie, und Claude Docs, Slides und Design sind in allen Plänen verfügbar.",
+  "summary": "Heute geht es um Agenten, die länger arbeiten, um neue Regeln für ihren Einsatz und um Werkzeuge, die für alle freigeschaltet werden. Die Fristen aus den Meldungen lohnen einen Blick in den Kalender.",
+  "mood": "alert",
+  "ball_take": "Zwei Fristen, eine neue Regel und ein Agent mit Ausgabenlimit: Heute lohnt der Blick in Kalender und Einstellungen.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Gemini Agent",
+    "Agenten",
+    "Kostenkontrolle",
+    "Anthropic",
+    "Claude",
+    "Nutzungsrichtlinie",
+    "Überwachung",
+    "Präsentationen",
+    "Design"
+  ],
+  "hero": {
+    "topic": "Google stellt den Gemini Agent für die Arbeit im Unternehmen vor, Anthropic überarbeitet seine Nutzungsrichtlinie, und Claude Docs, Slides und Design sind in allen Plänen verfügbar.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-08.svg",
+    "image_alt": "Titelbild der KI-News vom 08.10.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-08.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-08.html",
+  "items": [
+    {
+      "title": "Google stellt den Gemini Agent mit Ausgabenlimit für Unternehmen vor",
+      "summary": "Auf der Veranstaltung Gemini at Work hat Google Cloud am 8. Oktober den Gemini Agent vorgestellt. Er soll Aufgaben planen und in der Cloud über Stunden oder Tage ausführen, auch wenn der Laptop zu ist. Er läuft mit Gemini und mit Claude und ist über Web, Apps, Workspace, Microsoft 365 und Slack erreichbar. Branchenvarianten für Finanzen und Recht gibt es als Vorschau.",
+      "why_it_matters": "Für kleinere Betriebe ist interessant, dass Administratoren pro Projekt eine harte Ausgabengrenze setzen können, bei der der Agent pausiert. Jede Aktion wird dem Agenten zugeordnet und protokolliert. Einen Preis und einen Termin für die allgemeine Verfügbarkeit nannte Google nicht. Rechnen Sie also noch nicht damit, sondern beobachten Sie die Ankündigung.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-08",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-08-1.svg",
+      "source": {
+        "name": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+      },
+      "sources": [
+        {
+          "name": "Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini Agent",
+        "Agenten",
+        "Kostenkontrolle"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Anthropic überarbeitet die Nutzungsrichtlinie, gültig ab 12. November",
+      "summary": "Anthropic hat am 8. Oktober eine neue Nutzungsrichtlinie veröffentlicht, die ab dem 12. November gilt. Sie verbietet unter anderem das Verfolgen von Personen ohne Einwilligung und Empfehlungen, wen die Polizei untersuchen oder festnehmen soll. Für Hardware, die Claude autonom steuert, muss ein Mensch beobachten und stoppen können. Auch Unternehmen, die mehrheitlich aus nicht unterstützten Regionen kontrolliert werden, sind betroffen.",
+      "why_it_matters": "Wer Claude in eigene Produkte oder Abläufe einbaut, sollte bis zum 12. November prüfen, ob etwas davon berührt wird, etwa Überwachung von Beschäftigten oder Kunden. Erlaubt bleiben ausdrücklich Betrugserkennung mit Einwilligung, Moderation und juristische Recherche. Prüfen Sie außerdem, wem Ihr Unternehmen gehört, wenn Sie Kunden in Drittländern haben.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-10-08",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-08-2.svg",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/2026-usage-policy-update"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/2026-usage-policy-update"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Nutzungsrichtlinie",
+        "Überwachung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude Docs, Slides und Design sind in allen Plänen verfügbar",
+      "summary": "Anthropic hat am 8. Oktober Docs, Slides und Design aus der Beta genommen. Sie stehen in jedem Claude-Plan zur Verfügung, auch im kostenlosen. Dashboards, die Daten aus Systemen wie Salesforce zeigen, und Motion für animierte Erklärvideos bleiben Beta. Die eigenständige Seite claude.ai/design bleibt bis zum 14. Dezember erreichbar.",
+      "why_it_matters": "Wer Präsentationen und Dokumente bisher woanders baut, kann Claude dafür testen. Wer die eigenständige Design-Seite nutzt, sollte Projekte und Design-Systeme vor dem 14. Dezember migrieren, sonst enden öffentliche Links. Bei Enterprise-Plänen schalten Administratoren die Funktionen ein, spätestens am 15. Oktober gilt es standardmäßig.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-08",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-08-3.svg",
+      "source": {
+        "name": "Claude",
+        "url": "https://claude.com/resources/articles/dashboards-and-motion"
+      },
+      "sources": [
+        {
+          "name": "Claude",
+          "url": "https://claude.com/resources/articles/dashboards-and-motion"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Präsentationen",
+        "Design"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/news/2026-usage-policy-update"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.com/resources/articles/dashboards-and-motion"
+    }
+  ]
+}

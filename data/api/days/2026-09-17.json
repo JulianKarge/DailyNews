@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-17",
+  "date": "2026-09-17",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 17.09.2026",
+  "title": "Daily AI News, Donnerstag, 17.09.2026",
+  "issue": 99,
+  "dek": "KfW sieht KI-Nutzer im Mittelstand erfolgreicher, Workspace Studio bekommt Webhooks und eigene Auslöser, und Gmail beantwortet Suchfragen jetzt weltweit mit KI-Übersichten.",
+  "summary": "Heute treffen eine Studie und zwei Werkzeug-Neuerungen aufeinander. Die KfW liefert ein Argument für den Einstieg, Google liefert die Bausteine, um Abläufe selbst zu automatisieren.",
+  "mood": "happy",
+  "ball_take": "Die KfW sagt: Wer KI nutzt, steht besser da. Zusammenhang ist aber nicht Beweis, also kurz gegenprüfen.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "KfW",
+    "Mittelstand",
+    "Studie",
+    "Produktivität",
+    "Google",
+    "Workspace Studio",
+    "Webhooks",
+    "Automatisierung",
+    "Gmail",
+    "KI-Suche",
+    "Workspace"
+  ],
+  "hero": {
+    "topic": "KfW sieht KI-Nutzer im Mittelstand erfolgreicher, Workspace Studio bekommt Webhooks und eigene Auslöser, und Gmail beantwortet Suchfragen jetzt weltweit mit KI-Übersichten.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-17.svg",
+    "image_alt": "Titelbild der KI-News vom 17.09.2026: der KIFlowstate-Ball, gut gelaunt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-17.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-17.html",
+  "items": [
+    {
+      "title": "KfW Research: Mittelständische KI-Nutzer sind erfolgreicher",
+      "summary": "Die KfW hat in ihrer Reihe Fokus Volkswirtschaft untersucht, wie KI-Nutzung und Unternehmenserfolg im Mittelstand zusammenhängen. Auch nach Berücksichtigung der wichtigsten Einflussgrößen zeigen Firmen mit KI mehr Umsatzwachstum, höhere Renditen und eine höhere Produktivität als Firmen ohne KI.",
+      "why_it_matters": "Die Studie legt nahe, dass sich der Einstieg lohnen kann. Sie belegt aber keinen Ursache-Wirkungs-Zusammenhang, denn gut aufgestellte Firmen probieren neue Technik oft früher aus. Nutzen Sie das Ergebnis als Anstoß, nicht als Versprechen, und messen Sie bei Ihrem ersten Einsatz selbst, welche Zeit oder Kosten Sie sparen.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-09-15",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-17-1.svg",
+      "source": {
+        "name": "KfW Research",
+        "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_907072.html"
+      },
+      "sources": [
+        {
+          "name": "KfW Research",
+          "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_907072.html"
+        }
+      ],
+      "tags": [
+        "KfW",
+        "Mittelstand",
+        "Studie",
+        "Produktivität"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Workspace Studio bekommt eigene Auslöser, Webhooks und Anbindungen",
+      "summary": "Google erweitert Workspace Studio um vier Bausteine: eigene Auslöser, die einen Ablauf bei einem Ereignis in einer anderen Anwendung starten, eigene Schritte mit Apps Script, Anbindungen an Asana, HubSpot, Jira, QuickBooks, Salesforce, Slack und weitere in der Beta sowie Webhooks, also Anfragen an externe Adressen.",
+      "why_it_matters": "Damit lassen sich zum Beispiel neue Anfragen aus einem Webformular direkt in einen Ablauf in Workspace einspeisen. Die Funktionen sind standardmäßig aus, Administratoren schalten sie in der Admin-Konsole ein und legen Freigaben fest. Eine Liste erlaubter Webhook-Adressen gibt es nur in höheren Tarifen wie Business Plus.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-17-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/automate-workflows-with-custom-starters-and-steps-third-party-integrations-and-webhooks-in-Workspace-Studio.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/automate-workflows-with-custom-starters-and-steps-third-party-integrations-and-webhooks-in-Workspace-Studio.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace Studio",
+        "Webhooks",
+        "Automatisierung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Gmail-Suche mit KI-Übersichten gibt es jetzt weltweit, aber nur auf Englisch",
+      "summary": "Google hat die KI-Übersichten in der Gmail-Suche über die USA hinaus ausgeweitet. Nutzer stellen eine Frage in der Suchleiste und bekommen eine Zusammenfassung, ohne einzelne Mails zu öffnen. Voraussetzung sind ein kostenpflichtiger Tarif und Englisch als Gmail-Sprache.",
+      "why_it_matters": "Deutsche Gmail-Konten sind damit vorerst außen vor, solange die Oberfläche auf Deutsch steht. In Firmen mit englischsprachigem Postfach kann es Recherche in alten Mails beschleunigen. Die Funktion setzt voraus, dass die intelligenten Funktionen aktiviert sind. Das betrifft Datenschutzabsprachen, klären Sie das vorab mit Ihrer Administration.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-15",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-17-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/gmail-searchs-ai-overviews-now-available-globally.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/gmail-searchs-ai-overviews-now-available-globally.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gmail",
+        "KI-Suche",
+        "Workspace"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "KfW Research",
+      "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_907072.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/automate-workflows-with-custom-starters-and-steps-third-party-integrations-and-webhooks-in-Workspace-Studio.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/gmail-searchs-ai-overviews-now-available-globally.html"
+    }
+  ]
+}

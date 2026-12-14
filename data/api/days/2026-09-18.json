@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-18",
+  "date": "2026-09-18",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 18.09.2026",
+  "title": "Daily AI News, Freitag, 18.09.2026",
+  "issue": 100,
+  "dek": "Apps Script hält Daten in der gewählten Region, Drive bekommt Freigabegrenzen mit Datenschutzregeln, und OpenAI stellt Astra for Law für Kanzleien vor.",
+  "summary": "Heute dreht sich vieles um Kontrolle: wo Daten liegen, wer sie teilen darf und wie vertrauliche Mandantendaten geschützt werden. Für Betriebe mit Workspace sind die Schalter schnell geprüft.",
+  "mood": "alert",
+  "ball_take": "Wo liegen Ihre Daten, und wer darf sie teilen? Heute lohnt ein Blick in die Admin-Konsole.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Apps Script",
+    "Datenregion",
+    "Datenschutz",
+    "Drive",
+    "Freigaben",
+    "OpenAI",
+    "Astra for Law",
+    "Kanzlei"
+  ],
+  "hero": {
+    "topic": "Apps Script hält Daten in der gewählten Region, Drive bekommt Freigabegrenzen mit Datenschutzregeln, und OpenAI stellt Astra for Law für Kanzleien vor.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-18.svg",
+    "image_alt": "Titelbild der KI-News vom 18.09.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-18.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-18.html",
+  "items": [
+    {
+      "title": "Google Apps Script unterstützt Datenregionen nun allgemein",
+      "summary": "Google hat die Datenregionen-Richtlinien von Workspace auf Apps Script ausgeweitet. Projektdateien, Trigger-Daten und gespeicherte Werte bleiben in der gewählten Region, und Skripte werden dort ausgeführt. Wer in den erweiterten Einstellungen die entsprechende Option aktiviert, bei dem werden ab September nicht regionalisierte Apps-Script-Dienste abgeschaltet.",
+      "why_it_matters": "Wer Workspace mit festgelegtem Datenstandort in Europa nutzt und eigene Skripte oder Automatisierungen betreibt, schließt eine Lücke bei der Einhaltung der Datenschutzvorgaben. Gelten soll das für Enterprise Plus und Frontline Plus mit Speicherung und Verarbeitung in der Region. Prüfen Sie, ob Ihre Skripte nach einer Abschaltung weiterlaufen.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-09-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-18-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/data-regions-support-for-google-apps-script-now-generally-available.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/data-regions-support-for-google-apps-script-now-generally-available.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Apps Script",
+        "Datenregion",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Drive: Freigabegrenzen lassen sich mit Datenschutzregeln koppeln",
+      "summary": "Administratoren können in Google Drive eine einzige Regel anlegen, die Zielgruppen für das Teilen mit der Sensibilität von Dateien verbindet, also mit Klassifizierungsetiketten oder Regeln zur Verhinderung von Datenabfluss. Möglich sind das Sperren aller externen Freigaben, eine Erlaubnisliste und eine Sperrliste für bestimmte Nutzer.",
+      "why_it_matters": "So lässt sich zum Beispiel festlegen, dass als vertraulich markierte Dateien nie an Externe gehen, ohne jeden Ordner einzeln zu prüfen. Die Funktion richtet sich an Administratoren und steht in Tarifen wie Enterprise Standard und Plus oder Frontline Standard bereit, nicht in den kleineren Business-Tarifen. Prüfen Sie, ob Ihr Tarif dazugehört.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-15",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-18-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/set-up-sharing-boundaries-for-google-Drive-with-unified-data-protection-rules.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/set-up-sharing-boundaries-for-google-Drive-with-unified-data-protection-rules.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Drive",
+        "Datenschutz",
+        "Freigaben"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI stellt Astra for Law für Kanzleien und Legal-Tech vor",
+      "summary": "OpenAI hat Astra for Law vorgestellt, eine Grundlage für Kanzleien und Legal-Tech-Firmen. Es kombiniert GPT-6 Astra mit einem juristischen Suchindex für US-Rechtsprechung, Datenschutzkontrollen für vertrauliche Mandate und Plugins für Programme wie Clio oder iManage. ChatGPT for Word ist nun allgemein verfügbar.",
+      "why_it_matters": "Für deutsche Kanzleien ist der Index zunächst wenig hilfreich, weil er US-Recht abdeckt, und eine regionale Verfügbarkeit nennt OpenAI nicht. Interessant sind die Zusagen zu den Daten: Zero Data Retention in der API und kein Mitlesen durch Menschen bei ChatGPT Enterprise. Wer Mandantendaten verarbeitet, sollte solche Zusagen vor einer Nutzung schriftlich einfordern.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-18-3.svg",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/astra-for-law"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/astra-for-law"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Astra for Law",
+        "Kanzlei",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/data-regions-support-for-google-apps-script-now-generally-available.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/set-up-sharing-boundaries-for-google-Drive-with-unified-data-protection-rules.html"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/astra-for-law"
+    }
+  ]
+}

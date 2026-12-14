@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-20",
+  "date": "2026-09-20",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 20.09.2026",
+  "title": "Daily AI News, Sonntag, 20.09.2026",
+  "issue": 102,
+  "dek": "OpenAI zeigt, wie sich KI-Nutzung im Unternehmen an Geschäftsergebnissen messen lässt, Epoch AI und Ipsos sehen die tägliche KI-Nutzung in den USA mehr als verdoppelt, und Gemini Notebook bekommt Bücher als Quelle.",
+  "summary": "Heute geht es ums Messen: Was bringt KI im Betrieb, wie oft wird sie genutzt, und welche Quellen darf sie lesen. Gerade für Teams, die schon Lizenzen bezahlen, sind die Fragen praktisch.",
+  "mood": "curious",
+  "ball_take": "Wer bezahlt, sollte auch nachrechnen. OpenAI liefert dafür eine Anleitung, auch wenn sie aus eigener Feder stammt.",
+  "fact": {
+    "value": "19 %",
+    "label": "der US-Erwachsenen nutzten KI im August an sechs oder sieben Tagen pro Woche, im März waren es 8 Prozent (Epoch AI, Ipsos)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT Work",
+    "ROI",
+    "Auswertung",
+    "Epoch AI",
+    "Ipsos",
+    "Umfrage",
+    "KI-Nutzung",
+    "Google",
+    "Gemini Notebook",
+    "E-Books",
+    "Weiterbildung"
+  ],
+  "hero": {
+    "topic": "OpenAI zeigt, wie sich KI-Nutzung im Unternehmen an Geschäftsergebnissen messen lässt, Epoch AI und Ipsos sehen die tägliche KI-Nutzung in den USA mehr als verdoppelt, und Gemini Notebook bekommt Bücher als Quelle.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-20.svg",
+    "image_alt": "Titelbild der KI-News vom 20.09.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-20.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-20.html",
+  "items": [
+    {
+      "title": "OpenAI erklärt, wie sich KI-Nutzung mit Geschäftswert verbinden lässt",
+      "summary": "OpenAI beschreibt in einem Leitfaden, wie Firmen mit der Admin-Konsole von ChatGPT Work und Codex ihre Nutzung auswerten: aktive Nutzer, Kosten, Aufgabenarten, Modelleinstellungen und Schulungslücken. Als Beispielrechnung nennt der Beitrag 20 Vertriebsmitarbeitende, die Zeit sparen, und weist darauf hin, dass die Zahlen hypothetisch sind.",
+      "why_it_matters": "Auch ohne die Werkzeuge von OpenAI ist der Rat brauchbar: eine Alltagsaufgabe wählen, Ausgangswert und Zielgröße festlegen, Prüf- und Korrekturzeit mitrechnen und erst dann ausweiten. Die Beispielzahlen sind vom Anbieter und kein Beleg für Ihren Betrieb. Rechnen Sie mit Ihren eigenen Stundensätzen und Lizenzkosten.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-09-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-20-1.svg",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT Work",
+        "ROI",
+        "Auswertung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Umfrage: Tägliche KI-Nutzung in den USA hat sich in sechs Monaten mehr als verdoppelt",
+      "summary": "Laut Epoch AI und dem Marktforscher Ipsos nutzten im August 19 Prozent der US-Erwachsenen KI an sechs oder sieben Tagen pro Woche, im März waren es 8 Prozent. Befragt wurden 2.017 Personen im März und 1.016 im August. The Decoder berichtet, die beiden Erhebungen seien nur teilweise vergleichbar.",
+      "why_it_matters": "Die Zahlen gelten für die USA, nicht für Deutschland, und die Fragen wurden in den beiden Runden unterschiedlich gestellt. Sie zeigen trotzdem, dass sich aus gelegentlicher Nutzung eine Gewohnheit entwickelt. Für Betriebe heißt das: Mitarbeitende nutzen KI oft ohnehin, also lohnt es sich, klare Regeln zu Daten und Werkzeugen festzulegen.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-09-20",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-20-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/taegliche-ki-nutzung-in-den-usa-hat-sich-in-nur-sechs-monaten-mehr-als-verdoppelt/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/taegliche-ki-nutzung-in-den-usa-hat-sich-in-nur-sechs-monaten-mehr-als-verdoppelt/"
+        }
+      ],
+      "tags": [
+        "Epoch AI",
+        "Ipsos",
+        "Umfrage",
+        "KI-Nutzung"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Gemini Notebook nutzt über 100.000 Bücher als Wissensquelle",
+      "summary": "Google hat Expert Intelligence in Gemini Notebook vorgestellt. Nutzer können passende E-Books aus Google Play Books in ein Notebook legen, Fragen aus dem Buchtext stellen und Infografiken, Audio-Zusammenfassungen oder Quizze erzeugen. Das Angebot umfasst über 100.000 Bücher großer Verlage.",
+      "why_it_matters": "Für Weiterbildung im Betrieb kann ein Fachbuch zum Gesprächspartner werden, den Sie nach Kapiteln befragen. Es funktionieren nur gekaufte, geeignete E-Books, und in geteilten Notebooks müssen Empfänger das Buch ebenfalls besitzen. Ein Gratis-Buch gibt es laut Google nur für Nutzer in den USA ab 18 Jahren.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-20-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/introducing-expert-intelligence-in-Gemini-Notebook.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/introducing-expert-intelligence-in-Gemini-Notebook.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini Notebook",
+        "E-Books",
+        "Weiterbildung"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/taegliche-ki-nutzung-in-den-usa-hat-sich-in-nur-sechs-monaten-mehr-als-verdoppelt/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/introducing-expert-intelligence-in-Gemini-Notebook.html"
+    }
+  ]
+}

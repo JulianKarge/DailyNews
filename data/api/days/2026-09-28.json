@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-28",
+  "date": "2026-09-28",
+  "weekday": "Montag",
+  "date_label": "Montag, 28.09.2026",
+  "title": "Daily AI News, Montag, 28.09.2026",
+  "issue": 110,
+  "dek": "Mistral eröffnet einen Standort in München, Meta gründet eine Unternehmenssparte für KI-Dienste, und ein Bericht zeigt, wie KI-Agenten Onlineshops für Kartendiebstahl angreifen.",
+  "summary": "Zwei Anbieter rücken stärker auf Geschäftskunden zu, und Angreifer nutzen KI-Agenten, um Schwachstellen in Shops zu suchen. Für Betriebe heißt das: Auswahl und Absicherung gehören zusammen.",
+  "mood": "alert",
+  "ball_take": "Neue Anbieter für Firmen, neue Methoden für Angreifer. Wer einen Onlineshop betreibt, prüft heute besser seine Skripte.",
+  "fact": {
+    "value": "600.000",
+    "label": "Kartendatensätze wurden laut Gambit-Bericht in einer KI-gestützten Angriffswelle auf Händler gestohlen (The Next Web)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Mistral",
+    "München",
+    "Industrie",
+    "Datensouveränität",
+    "Meta",
+    "Muse",
+    "Business Agent",
+    "Unternehmenskunden",
+    "Sicherheit",
+    "Onlineshop",
+    "Skimming",
+    "KI-Agenten",
+    "Gambit"
+  ],
+  "hero": {
+    "topic": "Mistral eröffnet einen Standort in München, Meta gründet eine Unternehmenssparte für KI-Dienste, und ein Bericht zeigt, wie KI-Agenten Onlineshops für Kartendiebstahl angreifen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-28.svg",
+    "image_alt": "Titelbild der KI-News vom 28.09.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-28.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-28.html",
+  "items": [
+    {
+      "title": "Mistral eröffnet einen Standort in München für Industrie-KI",
+      "summary": "Mistral AI hat einen Standort in München eröffnet. Dort arbeiten Forschungsteams zu Physics AI und Industrial AI sowie Ingenieure, die direkt mit Unternehmenskunden zusammenarbeiten. Mistral nennt Projekte mit BMW und Siemens Energy sowie eine Kooperation mit der TU München. Die Modelle sollen sich auf eigener Infrastruktur betreiben lassen.",
+      "why_it_matters": "Für deutsche Firmen mit Datenschutzbedenken ist ein Anbieter mit Sitz und Ansprechpartnern vor Ort ein Argument, vor allem wenn Daten das Haus nicht verlassen sollen. Der Beitrag richtet sich an Industrie und große Organisationen, Preise nennt er nicht. Fragen Sie nach Mindestgrößen, bevor Sie Aufwand in ein Gespräch stecken.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-09-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-28-1.svg",
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/hallo-deutschland/"
+      },
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/hallo-deutschland/"
+        }
+      ],
+      "tags": [
+        "Mistral",
+        "München",
+        "Industrie",
+        "Datensouveränität"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Meta gründet eine Unternehmenssparte für KI-Dienste",
+      "summary": "Meta startet die Meta Enterprise Platform als neue Säule des Geschäfts. Erste Angebote sind der Muse-Agent, der Meta Business Agent, die Muse-API und Muse Code. Leiten soll sie Chirantan Desai, zuvor Chef von MongoDB, der direkt an Mark Zuckerberg berichtet. Verfügbarkeit, Preise und Regionen nennt Meta nicht.",
+      "why_it_matters": "Für Betriebe ist das vorerst eine Ankündigung ohne Produkt zum Kaufen. Wer WhatsApp oder Instagram für Kundenkontakt nutzt, sollte beobachten, ob der Business Agent dort Antworten übernehmen kann. Prüfen Sie dann vor einer Nutzung die Datenschutzangaben, denn zum europäischen Angebot macht Meta bisher keine Aussage.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-28-2.svg",
+      "source": {
+        "name": "Meta Newsroom",
+        "url": "https://about.fb.com/news/2026/09/launching-meta-enterprise-platform/"
+      },
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/09/launching-meta-enterprise-platform/"
+        }
+      ],
+      "tags": [
+        "Meta",
+        "Muse",
+        "Business Agent",
+        "Unternehmenskunden"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "KI-Agenten stehlen 600.000 Kartendaten bei Onlinehändlern",
+      "summary": "Laut einem Bericht von Gambit Security, über den The Next Web berichtet, hat ein Angreifer mit drei Open-Source-KI-Agenten mindestens 27 Firmen gehackt und mehr als 600.000 Kreditkartendatensätze erbeutet. Auf über 100 weiteren Webseiten fanden sich Skimmer, also Schadcode, der Zahlungsdaten an der Kasse abgreift. The Next Web hat die Angaben nicht unabhängig geprüft.",
+      "why_it_matters": "Wer einen Onlineshop betreibt, sollte Skripte von Drittanbietern und Tags prüfen, geplante Aufgaben auf dem Server kontrollieren, die sich nach einem Neustart selbst wieder installieren, und Backups getrennt vor Löschung schützen. Zahlungsseiten bei einem Dienstleister auszulagern, verringert das Risiko. Lassen Sie sich von Ihrer Agentur bestätigen, welche Skripte auf der Kasse laufen.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-09-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-28-3.svg",
+      "source": {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/ai-agents-600000-credit-card-records-gambit"
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/ai-agents-600000-credit-card-records-gambit"
+        }
+      ],
+      "tags": [
+        "Sicherheit",
+        "Onlineshop",
+        "Skimming",
+        "KI-Agenten",
+        "Gambit"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/hallo-deutschland/"
+    },
+    {
+      "name": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/09/launching-meta-enterprise-platform/"
+    },
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/ai-agents-600000-credit-card-records-gambit"
+    }
+  ]
+}

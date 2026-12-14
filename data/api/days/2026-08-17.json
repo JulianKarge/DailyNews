@@ -52,7 +52,8 @@
   "hero": {
     "topic": "OpenAI-Agenten, Google Sheets canvas, Workspace-Triggers, Mistral Vibe, LeRobot-Datenloops und zuverlässige Coding-Agenten",
     "accent": "#8b5cf6",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 17.08.2026"
+    "image_alt": "Titelbild der KI-News vom 17.08.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-17.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-17.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-17.html",
@@ -83,7 +84,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-17-1.svg"
     },
     {
       "title": "OpenAI beschreibt den Sprung von Assistenz zu echter Ausführung im Unternehmen",
@@ -111,7 +115,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-17-2.svg"
     },
     {
       "title": "Google macht aus Tabellen kleine Apps statt nur bunte Zellen",
@@ -136,7 +143,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/products-and-platforms/products/workspace/sheets-canvas-for-google-sheets-spreadsheets/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-17-3.svg"
     },
     {
       "title": "OpenAI lässt Workspace-Agenten von Backend-Systemen anstoßen",
@@ -164,7 +174,10 @@
       "source": {
         "name": "OpenAI Developers",
         "url": "https://developers.openai.com/workspace-agents"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-17-4.svg"
     },
     {
       "title": "Mistral Vibe will den Coding-Agenten direkt in Terminal, IDE und Hintergrundarbeit bringen",
@@ -192,7 +205,10 @@
       "source": {
         "name": "Mistral Vibe for code",
         "url": "https://mistral.ai/products/vibe/code/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-17-5.svg"
     },
     {
       "title": "Hugging Face, Amazon und LeRobot schließen die Lücke zwischen Roboter-Daten und Deployment",
@@ -217,7 +233,10 @@
       "source": {
         "name": "Hugging Face / Amazon",
         "url": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-17-6.svg"
     },
     {
       "title": "Ein neues arXiv-Paper sagt leise das Offensichtliche: Coding-Agenten sind Systeme, nicht nur Modelle",
@@ -241,7 +260,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2608.13867v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-17-7.svg"
     }
   ],
   "sources": [
@@ -285,5 +307,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2608.13867v1"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 68
 }

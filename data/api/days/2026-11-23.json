@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-23",
+  "date": "2026-11-23",
+  "weekday": "Montag",
+  "date_label": "Montag, 23.11.2026",
+  "title": "Daily AI News, Montag, 23.11.2026",
+  "issue": 166,
+  "dek": "GPT-6.2 kommt in den ChatGPT-Chat, Google Meet sendet für alle Nutzer 1080p-Video, und Agenten in Google Chat können Tabellen und Überschriften schicken.",
+  "summary": "Drei Updates für die tägliche Arbeit: ein neues Chat-Modell für ChatGPT-Tarife, schärferes Video in Meet und lesbarere Nachrichten von Agenten in Chat. Nichts davon muss man sofort umstellen, aber alles verändert den Alltag ein Stück.",
+  "mood": "happy",
+  "ball_take": "Schärferes Bild, bessere Antworten, lesbarere Tabellen. Kleine Verbesserungen, die sich im Alltag bemerkbar machen.",
+  "fact": {
+    "value": "1080p",
+    "label": "Videoauflösung können laut Google jetzt alle Meet-Nutzer im Web senden, bisher nur ausgewählte Tarife."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "GPT-6.2",
+    "Tarife",
+    "Google",
+    "Meet",
+    "Video",
+    "Workspace",
+    "Chat",
+    "Agenten"
+  ],
+  "hero": {
+    "topic": "GPT-6.2 kommt in den ChatGPT-Chat, Google Meet sendet für alle Nutzer 1080p-Video, und Agenten in Google Chat können Tabellen und Überschriften schicken.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-23.svg",
+    "image_alt": "Titelbild der KI-News vom 23.11.2026: der KIFlowstate-Ball, gut gelaunt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-23.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-23.html",
+  "items": [
+    {
+      "title": "ChatGPT bringt GPT-6.2 in den Chat-Tab für Plus, Pro, Business und Enterprise",
+      "summary": "OpenAI rollt GPT-6.2 weltweit im Chat von ChatGPT aus, in einer Fassung für Alltagsgespräche. Laut OpenAI versteht es Bilder und schwierige Anweisungen besser, sucht genauer im Web und fragt häufiger nach. Zudem soll es in schwierigen Gesprächen Sicherheitsregeln häufiger einhalten. Das Modell steht in Plus, Pro, Business und Enterprise bereit, in Enterprise steuern Administratoren den Zugang.",
+      "why_it_matters": "Wer ChatGPT im Team nutzt, bekommt ohne Zusatzkosten ein neues Standardmodell. Die genannten Verbesserungen stammen aus OpenAIs eigenen Tests. Prüfen Sie wichtige Ergebnisse weiterhin selbst, vor allem bei Zahlen und Recherche. In Enterprise sollten Administratoren festlegen, ob und wann das neue Modell für alle freigegeben wird.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-23-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/grosses-chatgpt-update-bessere-antworten-sicherere-gespraeche-und-genauere-websuche/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/grosses-chatgpt-update-bessere-antworten-sicherere-gespraeche-und-genauere-websuche/"
+        },
+        {
+          "name": "OpenAI ChatGPT Release Notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-6.2",
+        "Tarife"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Meet im Web sendet jetzt für alle Nutzer 1080p-Video",
+      "summary": "Google Meet im Web unterstützt das Senden von Video in 1080p jetzt für alle Nutzer. Bisher war das auf ausgewählte kostenpflichtige Tarife begrenzt. Die Funktion ist standardmäßig an, wenn Kamera, Prozessor und Bandbreite ausreichen. Meet sendet die hohe Auflösung nur, wenn die Kachel groß genug ist, und regelt bei knapper Leistung automatisch herunter.",
+      "why_it_matters": "Für Kundentermine per Video ist ein klareres Bild ein einfacher Gewinn. Administratoren können die Standardqualität pro Organisationseinheit oder Gruppe festlegen, bestehende Bandbreitenlimits gelten weiter. Haben Sie Standorte mit schwacher Leitung, lohnt ein Blick auf diese Einstellung, bevor sich Beschwerden über ruckelnde Konferenzen häufen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-23-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Meet",
+        "Video",
+        "Workspace"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Chat: Apps und Agenten können Nachrichten mit Tabellen und Überschriften senden",
+      "summary": "Apps und Agenten in Google Chat können Nachrichten jetzt mit Tabellen und Überschriften in drei Ebenen schicken. Entwickler fügen sie über die Chat-API im Markdown-Format hinzu. Im Web lassen sich breite Tabellen scrollen, auf Smartphones öffnet ein Tipp auf Tabelle anzeigen die Ansicht. Nutzer selbst können Tabellen und Überschriften im Eingabefeld nicht erstellen.",
+      "why_it_matters": "Wenn Sie Berichte oder Statusübersichten von einem Bot im Chat posten lassen, werden diese lesbarer, etwa Vergleiche, Aufgabenlisten oder Tagesübersichten. Es gibt keine Einstellung für Administratoren oder Nutzer, die Funktion ist einfach verfügbar. Ihre Entwickler oder Ihr Dienstleister müssen bestehende Bots dafür anpassen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-23-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Chat",
+        "Agenten",
+        "Workspace"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/grosses-chatgpt-update-bessere-antworten-sicherere-gespraeche-und-genauere-websuche/"
+    },
+    {
+      "name": "OpenAI ChatGPT Release Notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html"
+    }
+  ]
+}

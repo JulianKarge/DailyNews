@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-11",
+  "date": "2026-11-11",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 11.11.2026",
+  "title": "Daily AI News, Mittwoch, 11.11.2026",
+  "issue": 154,
+  "dek": "Fast alle Grok-Apps ohne Anmeldung offen, Skills für Gemini in Google Workspace und DeepL Voice übernimmt Tonfall und Tempo.",
+  "summary": "Zwei Meldungen betreffen Werkzeuge, die Teams selbst einrichten: Wer Apps oder Anweisungen für KI baut, entscheidet auch über Zugriff und Regeln. Dazu kommt ein Update bei der Übersetzung gesprochener Sprache, das für Kundengespräche über Sprachgrenzen hinweg interessant ist.",
+  "mood": "alert",
+  "ball_take": "Ein Link, der für alle offen ist, ist kein Geheimnis mehr. Schauen Sie heute nach, was Ihre KI-Apps freigeben.",
+  "fact": {
+    "value": "94,7 %",
+    "label": "der noch erreichbaren Grok-Apps ließen sich laut Sicherheitsfirma Claroc ohne Anmeldung öffnen."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Grok",
+    "Datenschutz",
+    "Sicherheit",
+    "Apps",
+    "Google",
+    "Workspace",
+    "Gemini",
+    "Skills",
+    "DeepL",
+    "Übersetzung",
+    "Sprache",
+    "Deutschland"
+  ],
+  "hero": {
+    "topic": "Fast alle Grok-Apps ohne Anmeldung offen, Skills für Gemini in Google Workspace und DeepL Voice übernimmt Tonfall und Tempo.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-11.svg",
+    "image_alt": "Titelbild der KI-News vom 11.11.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-11.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-11.html",
+  "items": [
+    {
+      "title": "Grok-Apps standen fast alle ohne Anmeldung offen, auch mit Patientendaten",
+      "summary": "Die Sicherheitsfirma Claroc hat Apps untersucht, die mit dem KI-Dienst Grok gebaut wurden. Von 37.571 noch erreichbaren Apps ließen sich 35.578 ohne Anmeldung öffnen, weil im Test die Freigabe für jeden mit dem Link voreingestellt war. Darunter lagen interne Firmendokumente, Mitarbeiterlisten und Patientenwerte. Claroc schätzt, dass 650 bis 800 Apps private Daten enthielten.",
+      "why_it_matters": "Das Muster gilt für jedes Werkzeug, mit dem Mitarbeitende schnell kleine Apps bauen. Fragen Sie nach, wer in Ihrem Betrieb solche Apps veröffentlicht hat, und stellen Sie die Freigabe auf eingeladene Nutzer statt auf jeden mit dem Link. Öffnen Sie die App einmal im privaten Browserfenster ohne Anmeldung: Zeigt sie Daten, ist sie nicht geschützt. Nicht mehr gebrauchte Apps sollten Sie abschalten.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-11-10",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-11-1.svg",
+      "source": {
+        "name": "Claroc Research",
+        "url": "https://blog.claroc.io/ghostshares-grok-build-apps/"
+      },
+      "sources": [
+        {
+          "name": "Claroc Research",
+          "url": "https://blog.claroc.io/ghostshares-grok-build-apps/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/grok-apps-legen-interna-von-spacexsi-und-x-sowie-patientendaten-offen/"
+        }
+      ],
+      "tags": [
+        "Grok",
+        "Datenschutz",
+        "Sicherheit",
+        "Apps"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Workspace bekommt Skills: wiederverwendbare Anweisungen für Gemini",
+      "summary": "Google hat Skills für Workspace und Workspace Studio angekündigt. Das sind wiederverwendbare Anweisungen, mit denen Gemini die Regeln, Vorlagen und Referenzdateien eines Teams beachtet. Skills lassen sich in Workspace Studio und Docs erstellen und in Gmail, Docs, Slides, Drive und Chat nutzen. Sie sind zunächst nur auf Englisch verfügbar und für Business- und Enterprise-Tarife vorgesehen.",
+      "why_it_matters": "Wer immer wieder dieselben Vorgaben in Prompts tippt, etwa Tonfall, Angebotsaufbau oder Prüfschritte, kann sie einmal als Skill hinterlegen und im Team teilen. Administratoren können Skills für die ganze Domain oder einzelne Gruppen ein- und ausschalten. Für deutschsprachige Teams ist die Einschränkung auf Englisch zunächst ein Dämpfer, ein erster Test mit einer einfachen Vorlage lohnt trotzdem.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-10",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-11-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace",
+        "Gemini",
+        "Skills"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "DeepL Voice überträgt mit dem Modell Aure Tonfall und Sprechtempo",
+      "summary": "DeepL hat mit Aure ein neues Stimmmodell für seine Sprachübersetzung vorgestellt. Es passt die übersetzte Stimme laufend an Tonfall, Betonung und Tempo des Sprechenden an, statt nur eine feste Stimmprobe vom Gesprächsbeginn zu nutzen. Zum Start unterstützt es Deutsch, Englisch, Spanisch, Französisch, Italienisch, Japanisch, Portugiesisch und Koreanisch.",
+      "why_it_matters": "Für Betriebe mit internationalen Kunden oder Lieferanten kann das Gespräche über Sprachgrenzen natürlicher machen. Aure arbeitet automatisch in DeepL Voice für Online-Meetings und für Gespräche vor Ort. DeepL gibt an, Transkripte und Übersetzungen nicht dauerhaft zu speichern. Das ist für den Datenschutz ein gutes Argument, das Sie in Ihrer Verfahrensdokumentation festhalten sollten.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-11",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-11-3.svg",
+      "source": {
+        "name": "DeepL",
+        "url": "https://www.deepl.com/en/press-release/aure-voice-ai-model"
+      },
+      "sources": [
+        {
+          "name": "DeepL",
+          "url": "https://www.deepl.com/en/press-release/aure-voice-ai-model"
+        }
+      ],
+      "tags": [
+        "DeepL",
+        "Übersetzung",
+        "Sprache",
+        "Deutschland"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claroc Research",
+      "url": "https://blog.claroc.io/ghostshares-grok-build-apps/"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/grok-apps-legen-interna-von-spacexsi-und-x-sowie-patientendaten-offen/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html"
+    },
+    {
+      "name": "DeepL",
+      "url": "https://www.deepl.com/en/press-release/aure-voice-ai-model"
+    }
+  ]
+}

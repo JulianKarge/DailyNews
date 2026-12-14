@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-18",
+  "date": "2026-11-18",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 18.11.2026",
+  "title": "Daily AI News, Mittwoch, 18.11.2026",
+  "issue": 161,
+  "dek": "Italiens Datenschutzbehörde ahndet offene Mail-Konten ehemaliger Mitarbeiter, Mistral bringt Vibe als Desktop-App, und KPMG testet KI-Agenten in einer Jahresabschlussprüfung.",
+  "summary": "Heute liegt der Schwerpunkt auf Pflichten und Praxis: Eine Datenschutzentscheidung zeigt, was mit Postfächern ausgeschiedener Beschäftigter passieren darf. Dazu kommen ein europäischer Agent für den Desktop und ein Praxistest aus der Wirtschaftsprüfung.",
+  "mood": "alert",
+  "ball_take": "Das Postfach des Ex-Kollegen ist kein Archiv. Heute lohnt ein Blick in Ihre Regel für ausgeschiedene Konten.",
+  "fact": {
+    "value": "25.500 €",
+    "label": "Bußgeld verhängte Italiens Datenschutzbehörde gegen eine Firma wegen offener Mail-Konten Ausgeschiedener, laut EDPB."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Datenschutz",
+    "DSGVO",
+    "E-Mail",
+    "Beschäftigtendaten",
+    "Mistral",
+    "Vibe",
+    "Agenten",
+    "Desktop",
+    "KPMG",
+    "Wirtschaftsprüfung",
+    "Praxis"
+  ],
+  "hero": {
+    "topic": "Italiens Datenschutzbehörde ahndet offene Mail-Konten ehemaliger Mitarbeiter, Mistral bringt Vibe als Desktop-App, und KPMG testet KI-Agenten in einer Jahresabschlussprüfung.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-18.svg",
+    "image_alt": "Titelbild der KI-News vom 18.11.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-18.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-18.html",
+  "items": [
+    {
+      "title": "Datenschutzbehörde bestraft Firma für offene Mail-Konten ausgeschiedener Mitarbeiter",
+      "summary": "Italiens Datenschutzbehörde hat gegen eine Firma 25.500 Euro Bußgeld verhängt. Sie hatte die Auskunftsanfrage eines früheren Mitarbeiters erst nach etwa neun Monaten beantwortet und ehemalige Mail-Konten drei bis sechs Monate lang offen gehalten, sodass die Firma eingehende Nachrichten mitlesen konnte. Die Behörde sah Verstöße gegen Rechtmäßigkeit, Datensparsamkeit und Speicherbegrenzung. Die Meldung stammt vom Europäischen Datenschutzausschuss.",
+      "why_it_matters": "Das Prinzip gilt in der ganzen EU und damit auch in Deutschland. Legen Sie fest, wie lange Postfächer ausgeschiedener Mitarbeiter bestehen, wer sie lesen darf und wann sie gelöscht werden, und richten Sie bei Bedarf eine Weiterleitung mit klarer Frist ein. Beantworten Sie Auskunftsanfragen innerhalb der gesetzlichen Frist. Das ist besonders wichtig, wenn KI-Assistenten Mails auswerten.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-11-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-18-1.svg",
+      "source": {
+        "name": "Europäischer Datenschutzausschuss",
+        "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en"
+      },
+      "sources": [
+        {
+          "name": "Europäischer Datenschutzausschuss",
+          "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en"
+        }
+      ],
+      "tags": [
+        "Datenschutz",
+        "DSGVO",
+        "E-Mail",
+        "Beschäftigtendaten"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Mistral bringt den KI-Agenten Vibe als Desktop-App für macOS und Windows",
+      "summary": "Der europäische Anbieter Mistral hat seinen Agenten Vibe als eigene Desktop-App veröffentlicht. Er arbeitet mehrere Aufgaben parallel ab, entweder auf lokalen Dateien oder in einer abgeschotteten Cloud-Umgebung, und zeigt den Fortschritt in der App. Zum Start gibt es macOS und Windows, laut The Decoder soll Linux folgen. Zu Preisen und Tarifen macht der Bericht keine Angaben.",
+      "why_it_matters": "Für Betriebe, die einen europäischen Anbieter bevorzugen, wird Mistral damit im Alltag greifbarer, vor allem bei Programmier- und Büroaufgaben auf lokalen Dateien. Klären Sie vor dem Einsatz, welche Dateien der Agent sehen darf und wo die Cloud-Sitzungen laufen. Zu Datenhaltung und Kosten sind in den öffentlichen Angaben noch Fragen offen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-18-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/mistral-bringt-vibe-als-desktop-app-fuer-macos-und-windows/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/mistral-bringt-vibe-als-desktop-app-fuer-macos-und-windows/"
+        },
+        {
+          "name": "Mistral Dokumentation",
+          "url": "https://docs.mistral.ai/vibe/code/desktop/overview"
+        }
+      ],
+      "tags": [
+        "Mistral",
+        "Vibe",
+        "Agenten",
+        "Desktop"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "KPMG lässt KI-Agenten parallel eine komplette Jahresabschlussprüfung begleiten",
+      "summary": "KPMG hat laut Bericht von The Decoder erstmals mehr als 100 KI-Agenten in allen Phasen einer Jahresabschlussprüfung eingesetzt, bei einem börsennotierten britischen Unternehmen. Die Agenten liefen neben der gewohnten Prüfung, das Testat beruhte auf der regulären Arbeit. Bei der Abgleichung von Vorschriften mit Firmenunterlagen musste ein Mensch eingreifen.",
+      "why_it_matters": "Für Steuerberater, Buchhaltungen und Betriebe mit viel Belegarbeit zeigt das, wo die Reise hingeht: Agenten prüfen einzelne Fragen gründlich, Menschen entscheiden. Wer solche Werkzeuge einführt, sollte ebenfalls zunächst parallel zur bewährten Arbeit testen und nicht sofort ersetzen. Fragen Sie Ihre Steuerberatung, ob und wie sie KI bei Prüfungen nutzt.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-11-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-18-3.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/kpmg-laesst-erstmals-ki-agenten-eine-komplette-jahresabschlusspruefung-durchfuehren-regulierer-warnen-vor-risiken/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/kpmg-laesst-erstmals-ki-agenten-eine-komplette-jahresabschlusspruefung-durchfuehren-regulierer-warnen-vor-risiken/"
+        }
+      ],
+      "tags": [
+        "KPMG",
+        "Wirtschaftsprüfung",
+        "Agenten",
+        "Praxis"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Europäischer Datenschutzausschuss",
+      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/mistral-bringt-vibe-als-desktop-app-fuer-macos-und-windows/"
+    },
+    {
+      "name": "Mistral Dokumentation",
+      "url": "https://docs.mistral.ai/vibe/code/desktop/overview"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/kpmg-laesst-erstmals-ki-agenten-eine-komplette-jahresabschlusspruefung-durchfuehren-regulierer-warnen-vor-risiken/"
+    }
+  ]
+}

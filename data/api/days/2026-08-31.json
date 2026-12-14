@@ -42,7 +42,8 @@
   "hero": {
     "topic": "AI wird praktischer: Reiseplanung, multimodale Workflows, offene Modelle und Agenten-Audits",
     "accent": "#0ea5e9",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 31.08.2026"
+    "image_alt": "Titelbild der KI-News vom 31.08.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-31.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-31.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-31.html",
@@ -70,7 +71,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-31-1.svg"
     },
     {
       "title": "DeepMinds August-Liste zeigt: Gemini wird breiter, nicht nur größer",
@@ -95,7 +99,10 @@
       "source": {
         "name": "Google DeepMind Blog",
         "url": "https://deepmind.google/discover/blog/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-31-2.svg"
     },
     {
       "title": "Zhipu bringt offene Modelle wieder stärker in die Agenten-Debatte",
@@ -120,7 +127,10 @@
       "source": {
         "name": "Zhipu AI",
         "url": "https://www.zhipuai.cn/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-31-3.svg"
     },
     {
       "title": "Ein neues Paper fragt, wer bei Agentenarbeit später noch Beweise hat",
@@ -145,7 +155,12 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2608.28542v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-31-4.svg"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 82
 }

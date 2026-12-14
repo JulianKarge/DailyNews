@@ -55,7 +55,8 @@
   "hero": {
     "topic": "Grok in Enterprise-Plattformen, Qwen3Guard, Mistral Agentic Search, schnelle lokale Modelle, Voice-Benchmarks und API-Datenschutz",
     "accent": "#8b5cf6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 23.08.2026"
+    "image_alt": "Titelbild der KI-News vom 23.08.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-23.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-23.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-23.html",
@@ -83,7 +84,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-23-1.svg"
     },
     {
       "title": "Qwen baut Sicherheitsprüfung direkt in den Token-Strom ein",
@@ -108,7 +112,10 @@
       "source": {
         "name": "Qwen Blog",
         "url": "https://qwenlm.github.io/blog/qwen3guard/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-23-2.svg"
     },
     {
       "title": "Mistral macht Unternehmenssuche agentischer, nicht nur semantischer",
@@ -134,7 +141,10 @@
       "source": {
         "name": "Mistral AI",
         "url": "https://mistral.ai/news/agentic-search/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-23-3.svg"
     },
     {
       "title": "Schnellere kleine Modelle machen lokale Agenten realistischer",
@@ -160,7 +170,10 @@
       "source": {
         "name": "Hugging Face / LiquidAI",
         "url": "https://huggingface.co/blog/LiquidAI/lfm25-dspark"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-23-4.svg"
     },
     {
       "title": "Sprachmodelle für Audio bekommen ein Benchmark-Problem, das sehr menschlich ist",
@@ -185,7 +198,10 @@
       "source": {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/asr-benchmark-optimization"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-23-5.svg"
     },
     {
       "title": "OpenAI macht Datenschutz wieder zum Enterprise-Verkaufsargument",
@@ -214,7 +230,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-23-6.svg"
     }
   ],
   "sources": [
@@ -246,5 +265,7 @@
       "name": "OpenAI News RSS",
       "url": "https://openai.com/news/rss.xml"
     }
-  ]
+  ],
+  "mood": "skeptical",
+  "issue": 74
 }

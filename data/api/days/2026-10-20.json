@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-20",
+  "date": "2026-10-20",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 20.10.2026",
+  "title": "Daily AI News, Dienstag, 20.10.2026",
+  "issue": 132,
+  "dek": "WhatsApp entfernt versteckte Anweisungen, die seinem Support-Chatbot Hinweise auf Datenschutzbehörden verbieten sollten, Microsoft streicht Copilot-Aktionen im OneDrive-Kontextmenü, und Gemini in Sheets fragt BigQuery-Daten ab.",
+  "summary": "Heute geht es um Kleingedrucktes mit Folgen: versteckte Chatbot-Anweisungen, ein Menü, das sich ändert, und eine Funktion, die ohne Adminschalter aktiv wird. Wer Tools verwaltet, sollte solche Änderungen im Blick behalten.",
+  "mood": "calm",
+  "ball_take": "Ein Menü weniger, eine Funktion mehr, ein Chatbot mit Maulkorb: Das Kleingedruckte ist heute spannender als die Schlagzeile.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "WhatsApp",
+    "Datenschutz",
+    "DSGVO",
+    "Chatbot",
+    "Microsoft",
+    "Copilot",
+    "OneDrive",
+    "Message Center",
+    "Google",
+    "Sheets",
+    "BigQuery",
+    "Gemini"
+  ],
+  "hero": {
+    "topic": "WhatsApp entfernt versteckte Anweisungen, die seinem Support-Chatbot Hinweise auf Datenschutzbehörden verbieten sollten, Microsoft streicht Copilot-Aktionen im OneDrive-Kontextmenü, und Gemini in Sheets fragt BigQuery-Daten ab.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-20.svg",
+    "image_alt": "Titelbild der KI-News vom 20.10.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-20.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-20.html",
+  "items": [
+    {
+      "title": "WhatsApp entfernt versteckte Anweisungen, die Hinweise auf Datenschutzbehörden unterbinden sollten",
+      "summary": "Das Sicherheitsunternehmen Redact hat am 19. Oktober berichtet, dass WhatsApp-Hilfeseiten für KI unsichtbare Anweisungen enthielten. Auf der Seite zum Löschen eines Kontos sollte ein Chatbot keine Datenschutzbehörde empfehlen, anderswo keine DSGVO nennen, sobald Anwälte erwähnt werden. WhatsApp erklärte, ein Fehler habe die Notizen sichtbar gemacht, und entfernte sie bis zum 18. Oktober.",
+      "why_it_matters": "Ihre Rechte bleiben bestehen: Wer ein Konto nicht löschen kann, darf eine Löschung verlangen und sich bei der Datenschutzbehörde beschweren. Für Ihren Betrieb ist die Lehre, Support-Chatbots auf Ihrer Website sorgfältig zu konfigurieren. Sie sollten Kunden bei Datenschutzfragen nie am Zugang zu ihren Rechten hindern. Prüfen Sie Ihre Chatbot-Anweisungen auf solche Lücken.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-10-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-20-1.svg",
+      "source": {
+        "name": "Redact",
+        "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions"
+      },
+      "sources": [
+        {
+          "name": "Redact",
+          "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions"
+        }
+      ],
+      "tags": [
+        "WhatsApp",
+        "Datenschutz",
+        "DSGVO",
+        "Chatbot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Microsoft streicht Copilot-Aktionen aus dem OneDrive-Kontextmenü",
+      "summary": "Microsoft hat am 19. Oktober im Message Center angekündigt, mehrere Copilot-Aktionen aus dem Rechtsklick-Menü des Windows-Datei-Explorers zu entfernen, etwa Zusammenfassen, FAQ erstellen und Dateien vergleichen. Die Entfernung beginnt Mitte November und soll Anfang Dezember abgeschlossen sein. Über Frage an Copilot und das OneDrive-Aktivitätscenter bleiben die Funktionen erreichbar.",
+      "why_it_matters": "Administratoren müssen nichts tun. Wenn Sie Mitarbeitende oder Anleitungen auf diese Menüpunkte verwiesen haben, sollten Sie Schulungsunterlagen und interne Hilfen anpassen. Sonst gibt es nach dem Update Rückfragen. Ein kurzer Hinweis im Team vorab genügt.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-20-2.svg",
+      "source": {
+        "name": "Microsoft 365 Message Center (MC1515940)",
+        "url": "https://mc.merill.net/message/MC1515940"
+      },
+      "sources": [
+        {
+          "name": "Microsoft 365 Message Center (MC1515940)",
+          "url": "https://mc.merill.net/message/MC1515940"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "OneDrive",
+        "Message Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Gemini in Google Sheets beantwortet Fragen zu BigQuery-Daten",
+      "summary": "Google hat am 19. Oktober angekündigt, dass Gemini in Google Sheets Daten aus BigQuery per natürlicher Sprache abfragen kann. Die Abfragen laufen gegen den vollständigen Datensatz und nicht nur gegen die sichtbaren Zeilen. Auf Wunsch baut Gemini einen Tabellenreiter mit Pivot-Tabellen und Diagrammen für ein Dashboard. Die Funktion gilt für Business Standard und Plus sowie Enterprise Standard und Plus.",
+      "why_it_matters": "Wer Daten aus BigQuery nutzt, etwa aus Shop- oder Webanalyse, kann Auswertungen per Frage erstellen. Die Funktion ist standardmäßig an, einen Admin-Schalter dafür gibt es laut Google nicht. Prüfen Sie daher über die Zugriffsrechte in BigQuery, wer welche Daten sehen darf, und lesen Sie Gemini-Ergebnisse gegen, bevor Sie Zahlen weitergeben.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-20-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/analyze-bigquery-data-using-natural-language-with-Gemini-in-Google-Sheets.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/10/analyze-bigquery-data-using-natural-language-with-Gemini-in-Google-Sheets.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Sheets",
+        "BigQuery",
+        "Gemini"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Redact",
+      "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions"
+    },
+    {
+      "name": "Microsoft 365 Message Center (MC1515940)",
+      "url": "https://mc.merill.net/message/MC1515940"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/analyze-bigquery-data-using-natural-language-with-Gemini-in-Google-Sheets.html"
+    }
+  ]
+}

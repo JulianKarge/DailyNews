@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-28",
+  "date": "2026-10-28",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 28.10.2026",
+  "title": "Daily AI News, Mittwoch, 28.10.2026",
+  "issue": 140,
+  "dek": "Claude Enterprise zeigt Teams, was ihre KI-Ausgaben gebracht haben, Google Sheets nennt bei Gemini-Ergebnissen die Webquellen, und ein Test zeigt, wie schlecht KI-Agenten echte Steueraufträge lösen.",
+  "summary": "Der rote Faden ist Nachprüfbarkeit: Zwei Werkzeuge liefern Belege für Kosten und Quellen, und ein Test zeigt, wo KI-Agenten ohne menschliche Kontrolle noch scheitern.",
+  "mood": "skeptical",
+  "ball_take": "Quellen in Zellen, Berichte zu Kosten, ein Steuertest mit 10,8 Prozent: Vertrauen ist gut, nachprüfen ist besser.",
+  "fact": {
+    "value": "10,8 %",
+    "label": "der echten Steueraufträge löste der beste getestete Agent laut Surge AI (DAYJOB: Tax, 27. Oktober)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Claude",
+    "Enterprise",
+    "Kosten",
+    "Budgets",
+    "Google",
+    "Gemini",
+    "Sheets",
+    "Quellen",
+    "Steuern",
+    "Surge AI",
+    "Test",
+    "Agenten"
+  ],
+  "hero": {
+    "topic": "Claude Enterprise zeigt Teams, was ihre KI-Ausgaben gebracht haben, Google Sheets nennt bei Gemini-Ergebnissen die Webquellen, und ein Test zeigt, wie schlecht KI-Agenten echte Steueraufträge lösen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-28.svg",
+    "image_alt": "Titelbild der KI-News vom 28.10.2026: der KIFlowstate-Ball, skeptisch"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-28.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-28.html",
+  "items": [
+    {
+      "title": "Claude Enterprise zeigt mit Smart Reports, was KI-Ausgaben bringen",
+      "summary": "Anthropic hat Smart Reports, Umfragen in der App und gemeinsame Gruppenbudgets für Claude Enterprise allgemein verfügbar gemacht. Smart Reports werten Stichproben aus Gesprächen eines Teams aus, gruppieren die Arbeit und nennen Kosten, Ergebnisse und Reibungspunkte. Gruppenbudgets gelten zusätzlich zum persönlichen Limit, Warnungen kommen bei 50, 75, 95 und 100 Prozent.",
+      "why_it_matters": "Wer Claude im Team bezahlt, kann besser erkennen, wo sich der Einsatz lohnt und wo nur Geld verbraucht wird. Die Berichte sind laut Anthropic nicht zur Leistungsbewertung einzelner Personen gedacht, binden Sie daher den Betriebsrat oder die Belegschaft früh ein, wenn Gespräche ausgewertet werden. Für kleinere Tarife gilt die Funktion nicht, sie betrifft nur Enterprise.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-28-1.svg",
+      "source": {
+        "name": "Claude",
+        "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets"
+      },
+      "sources": [
+        {
+          "name": "Claude",
+          "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets"
+        }
+      ],
+      "tags": [
+        "Claude",
+        "Enterprise",
+        "Kosten",
+        "Budgets"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Gemini in Google Sheets nennt jetzt Webquellen je Zelle",
+      "summary": "Google hat die Funktion Fill with Gemini in Sheets erweitert. Wenn Gemini Zellen füllt, zeigt es die genutzten Webquellen in jeder einzelnen Zelle und verarbeitet bis zu 3.000 Zellen pro Anfrage. Die Quellen gibt es nur in Sheets im Web. Laut Google haben die Business- und Enterprise-Tarife Zugriff, die Einführung läuft seit dem 20. Oktober und ist standardmäßig aktiv.",
+      "why_it_matters": "Wer Adresslisten, Produktdaten oder Marktrecherchen per KI ergänzen lässt, kann die Ergebnisse nun stichprobenartig gegen die Quelle prüfen. Das ersetzt keine Kontrolle, macht sie aber schneller. Prüfen Sie vor allem Zahlen und Namen, bevor Sie sie in Angebote oder Kundenlisten übernehmen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-28-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Sheets",
+        "Quellen"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Test mit 50 Steueraufträgen: Bester KI-Agent besteht nur jeden zehnten",
+      "summary": "Das Unternehmen Surge AI hat den Test DAYJOB: Tax veröffentlicht, mit 50 Aufgaben aus acht Steuerbereichen und knapp 1.800 Dateien. Ein Versuch gilt nur als bestanden, wenn mindestens 95 Prozent der Prüfpunkte erfüllt sind. Das beste Modell, Claude Sonnet 5.5, schaffte 10,8 Prozent, GPT-6 Astra 4,8 Prozent. Typische Fehler waren übersehene Fristen und ungeprüfte Annahmen, etwa zum Familienstand.",
+      "why_it_matters": "Für Kanzleien und Betriebe mit eigener Buchhaltung heißt das: KI taugt als Entwurfshilfe, nicht als Ersatz für Steuerprüfung. Die Fehler betrafen Urteilsfragen und Fristen, nicht das Rechnen, also genau das, was bei Fehlern teuer wird. Lassen Sie steuerliche Ergebnisse immer von Fachleuten gegenlesen.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-10-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-28-3.svg",
+      "source": {
+        "name": "Surge AI",
+        "url": "https://surgehq.ai/blog/dayjob-tax"
+      },
+      "sources": [
+        {
+          "name": "Surge AI",
+          "url": "https://surgehq.ai/blog/dayjob-tax"
+        }
+      ],
+      "tags": [
+        "Steuern",
+        "Surge AI",
+        "Test",
+        "Agenten"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude",
+      "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html"
+    },
+    {
+      "name": "Surge AI",
+      "url": "https://surgehq.ai/blog/dayjob-tax"
+    }
+  ]
+}

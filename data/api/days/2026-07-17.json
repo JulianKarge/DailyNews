@@ -43,7 +43,8 @@
   "hero": {
     "topic": "Google Vids, Gemini Grounding, Hugging Face Security, Nemotron Embeddings und OpenAI Cars24",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 17.07.2026"
+    "image_alt": "Titelbild der KI-News vom 17.07.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-17.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-17.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-17.html",
@@ -71,7 +72,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/products-and-platforms/products/workspace/gemini-omni-personal-avatars/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-17-1.svg"
     },
     {
       "title": "Gemini-Agenten bekommen frischere Webdaten, ohne alles selbst zu scrapen",
@@ -96,7 +100,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/expanding-choice-in-gemini-enterprise-agent-platform-introducing-grounding-with-parallel-web-search/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-17-2.svg"
     },
     {
       "title": "Hugging Face meldet einen Security Incident, und genau deshalb sind Token-Regeln kein Papierkram",
@@ -120,7 +127,10 @@
       "source": {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/security-incident-july-2026"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-17-3.svg"
     },
     {
       "title": "NVIDIAs Nemotron-Embedding zeigt, warum Agenten gute Suchmaschinen im Bauch brauchen",
@@ -145,7 +155,10 @@
       "source": {
         "name": "NVIDIA auf Hugging Face",
         "url": "https://huggingface.co/blog/nvidia/nemotron-3-embed-wins-rteb"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-17-4.svg"
     },
     {
       "title": "OpenAI zeigt an Cars24, wohin Voice- und Chat-Agenten im Alltag rutschen",
@@ -174,7 +187,10 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/cars24"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-17-5.svg"
     }
   ],
   "sources": [
@@ -203,5 +219,7 @@
       "url": "https://openai.com/news/rss.xml"
     }
   ],
-  "updated_at": "2026-07-17T04:49:43Z"
+  "updated_at": "2026-07-17T04:49:43Z",
+  "mood": "curious",
+  "issue": 37
 }

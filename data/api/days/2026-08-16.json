@@ -60,7 +60,8 @@
   "hero": {
     "topic": "GPT-5.6 Sol, Daybreak, AMIE, Google Ads AI, North Micro Vision, QuoteBench, Gemini Enterprise Evals, GLM-5.2 und Open Models",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 16.08.2026"
+    "image_alt": "Titelbild der KI-News vom 16.08.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-16.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-16.html",
@@ -91,7 +92,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16-1.svg"
     },
     {
       "title": "Daybreak kommt zu AWS, und Cyber-AI rückt näher an normale Security-Teams",
@@ -119,7 +123,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16-2.svg"
     },
     {
       "title": "Google testet medizinische Video-AI dort, wo Chatbots nicht hinreichen",
@@ -143,7 +150,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16-3.svg"
     },
     {
       "title": "Google packt mehr AI in Werbung und Analytics, also genau dorthin, wo KMU täglich kämpfen",
@@ -167,7 +177,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/products/ads-commerce/google-ads-analytics-ai-updates/"
-      }
+      },
+      "category": "practice",
+      "category_label": "Praxis",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16-4.svg"
     },
     {
       "title": "CohereLabs bringt ein kleines Vision-Modell für Bilder, die nicht erst klein gerechnet werden wollen",
@@ -191,7 +204,10 @@
       "source": {
         "name": "Hugging Face / CohereLabs",
         "url": "https://huggingface.co/blog/CohereLabs/meet-north-micro-vision-instruct"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16-5.svg"
     },
     {
       "title": "QuoteBench erinnert Coding-Agenten an ein unangenehmes Detail: Der Befehl muss heil ankommen",
@@ -215,7 +231,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2608.13547v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16-6.svg"
     },
     {
       "title": "Google macht Agenten-Evaluation zur Pflichtübung statt zur Bauchgefühl-Demo",
@@ -239,7 +258,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/agent-and-model-evaluations-in-gemini-enterprise-agent-platform-are-now-ga/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16-7.svg"
     },
     {
       "title": "Z.ai schiebt GLM-5.2 in den offenen Spitzenmodell-Wettbewerb",
@@ -264,7 +286,10 @@
       "source": {
         "name": "Z.ai / Zhipu AI",
         "url": "https://www.zhipuai.cn/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16-8.svg"
     },
     {
       "title": "Hugging Face zeigt, warum offene Modelle gleichzeitig riesig und brutal ungleich verteilt sind",
@@ -288,7 +313,10 @@
       "source": {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/state-of-open-models-summer-2026"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-16-9.svg"
     }
   ],
   "sources": [
@@ -332,5 +360,7 @@
       "name": "Hugging Face",
       "url": "https://huggingface.co/blog/state-of-open-models-summer-2026"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 67
 }

@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-09",
+  "date": "2026-12-09",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 09.12.2026",
+  "title": "Daily AI News, Mittwoch, 09.12.2026",
+  "issue": 182,
+  "dek": "Das Kabinett will, dass ein Antrag bei Schweigen der Behörde als genehmigt gilt, der Dezember-Patchday bringt 1.331 Fixes und einen Exchange-Zero-Day ohne Patch, und Claude schaltet Schreibrechte im Microsoft-365-Connector ein.",
+  "summary": "Heute geht es um Fristen und um Rechte: eine Behörde, die antworten muss, ein Server, der abgesichert werden muss, und ein Assistent, der künftig mehr schreiben darf.",
+  "mood": "alert",
+  "ball_take": "Fristen, Patches und Schreibrechte: Heute lohnt ein Rundgang durch Admin-Bereich und Server.",
+  "fact": {
+    "value": "1.331",
+    "label": "So viele Schwachstellen schloss Microsoft am Patchday vom 8. Dezember laut ChannelPartner."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Bundesregierung",
+    "Verwaltung",
+    "Genehmigung",
+    "Gesetz",
+    "Bürokratieabbau",
+    "Microsoft",
+    "Patchday",
+    "Exchange",
+    "Zero-Day",
+    "Sicherheit",
+    "Anthropic",
+    "Claude",
+    "Microsoft 365",
+    "Admin",
+    "Berechtigungen"
+  ],
+  "hero": {
+    "topic": "Das Kabinett will, dass ein Antrag bei Schweigen der Behörde als genehmigt gilt, der Dezember-Patchday bringt 1.331 Fixes und einen Exchange-Zero-Day ohne Patch, und Claude schaltet Schreibrechte im Microsoft-365-Connector ein.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-09.svg",
+    "image_alt": "Titelbild der KI-News vom 09.12.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-09.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-09.html",
+  "items": [
+    {
+      "title": "Kabinett: Bei Schweigen der Behörde soll der Antrag als genehmigt gelten",
+      "summary": "Das Bundeskabinett hat am 9. Dezember einen Gesetzentwurf zur Änderung des Verwaltungsverfahrensgesetzes beschlossen. Die Genehmigungsfiktion soll Regelfall werden: Antwortet die Behörde nicht innerhalb der Frist, meist drei Monate, gilt der Antrag als genehmigt. Unterlagen gelten als vollständig, wenn die Behörde nicht binnen eines Monats widerspricht. Ausnahmen gibt es etwa bei EU-Recht oder Schutzpflichten des Staates, zum Beispiel bei waffenrechtlichen Erlaubnissen. Außerdem sollen vollautomatische Verwaltungsakte, auch mit KI, in begünstigenden Standardverfahren möglich werden.",
+      "why_it_matters": "Für Betriebe, die Genehmigungen beantragen, kann das Planbarkeit bringen. Noch ist es ein Entwurf, ein Datum für das Inkrafttreten nennt die Bundesregierung nicht. Reichen Sie Anträge vollständig ein und dokumentieren Sie Eingang und Fristen, denn die Fristen laufen ab dem vollständigen Antrag. Behalten Sie die Ausnahmen im Blick.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-12-09",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-09-1.svg",
+      "source": {
+        "name": "Bundesregierung",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/schnellere-behoerden-bescheide-2464384"
+      },
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/schnellere-behoerden-bescheide-2464384"
+        }
+      ],
+      "tags": [
+        "Bundesregierung",
+        "Verwaltung",
+        "Genehmigung",
+        "Gesetz",
+        "Bürokratieabbau"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Dezember-Patchday: 1.331 Lücken, Exchange-Zero-Day ohne Patch",
+      "summary": "Microsoft hat am Patchday vom 8. Dezember 1.331 Schwachstellen behoben, davon 108 als kritisch eingestuft. Zwei werden bereits ausgenutzt, eine in Exchange Server und eine in Azure. Die Exchange-Lücke CVE-2026-145693 ist eine Spoofing-Lücke mit Schweregrad 9,3. Microsoft machte sie am 6. Dezember ohne Patch bekannt und veröffentlichte nur Schutzmaßnahmen. Betroffen sind laut Netzwoche Exchange Server SE sowie 2016 und 2019, Exchange Online nicht.",
+      "why_it_matters": "Wenn Sie Exchange selbst betreiben, wenden Sie die Schutzmaßnahme sofort an: Der Notfall-Dienst von Microsoft setzt sie auf Servern mit aktuellem Stand automatisch, sonst hilft ein Werkzeug von Microsoft von Hand. Sie kann Funktionen wie eingebettete Bilder in Mails einschränken. Für Exchange 2016 und 2019 gibt es keinen Patch. Spielen Sie außerdem die Windows- und SharePoint-Updates zügig ein.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-12-09",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-09-2.svg",
+      "source": {
+        "name": "ChannelPartner",
+        "url": "https://www.channelpartner.de/article/4258430/microsoft-schliest-mit-dezember-patch-day-auch-zero-day-luecke-in-exchange.html"
+      },
+      "sources": [
+        {
+          "name": "ChannelPartner",
+          "url": "https://www.channelpartner.de/article/4258430/microsoft-schliest-mit-dezember-patch-day-auch-zero-day-luecke-in-exchange.html"
+        },
+        {
+          "name": "Netzwoche",
+          "url": "https://www.netzwoche.ch/news/2026-12-09/microsoft-warnt-vor-aktiv-ausgenutzter-zero-day-luecke-in-exchange-server"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Patchday",
+        "Exchange",
+        "Zero-Day",
+        "Sicherheit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Claude: Schreibwerkzeuge im Microsoft-365-Connector schalten sich standardmäßig ein",
+      "summary": "Anthropic schaltet ab dem 9. Dezember schrittweise Schreibwerkzeuge im Microsoft-365-Connector ein, die bisher aus waren, mit der Einstellung Immer fragen. Es betrifft Team- und Enterprise-Organisationen, die den Connector vor dem 9. November hinzugefügt haben. Gesperrte Werkzeuge und Connectoren bleiben gesperrt. Werkzeuge mit der Einstellung Immer erlauben laufen ohne Rückfrage, auch im Modus Automatisch genehmigen und in manchen geplanten Aufgaben.",
+      "why_it_matters": "Als Admin sollten Sie unter Connectoren prüfen, welche Schreibwerkzeuge Sie nicht wollen, und diese sperren. Speichern wirkt sofort: Nicht gesperrte Werkzeuge schalten sich ein, und frühere Entscheidungen auf Immer erlauben können dazu führen, dass Claude nicht mehr nachfragt. Prüfen Sie diese Einstellungen für Ihr Team, bevor Claude Dateien oder Inhalte in Microsoft 365 verändert.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-09",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-09-3.svg",
+      "source": {
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+      },
+      "sources": [
+        {
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Microsoft 365",
+        "Admin",
+        "Berechtigungen"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bundesregierung",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/schnellere-behoerden-bescheide-2464384"
+    },
+    {
+      "name": "ChannelPartner",
+      "url": "https://www.channelpartner.de/article/4258430/microsoft-schliest-mit-dezember-patch-day-auch-zero-day-luecke-in-exchange.html"
+    },
+    {
+      "name": "Netzwoche",
+      "url": "https://www.netzwoche.ch/news/2026-12-09/microsoft-warnt-vor-aktiv-ausgenutzter-zero-day-luecke-in-exchange-server"
+    },
+    {
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 02.12.2026",
+  "title": "Daily AI News, Mittwoch, 02.12.2026",
+  "issue": 175,
+  "dek": "OpenAI bringt die persönlichen KI-Agenten Dots nach Deutschland, und das Bundeskabinett will die Datenschutzaufsicht für Unternehmen beim Bund bündeln.",
+  "summary": "Ein neuer Assistent mit Zugriff auf Mail und Kalender und eine Reform der Aufsicht über den Datenschutz: Beides berührt, wem ein Betrieb seine Daten anvertraut und wer das kontrolliert.",
+  "mood": "curious",
+  "ball_take": "Ein Agent mit Mailzugriff und eine neue Aufsicht: beides will gut erklärt und sauber eingestellt sein.",
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Dots",
+    "Agenten",
+    "Datenschutz",
+    "Bundesregierung",
+    "BfDI",
+    "Aufsicht",
+    "Reform"
+  ],
+  "hero": {
+    "topic": "OpenAI bringt die persönlichen KI-Agenten Dots nach Deutschland, und das Bundeskabinett will die Datenschutzaufsicht für Unternehmen beim Bund bündeln.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-02.svg",
+    "image_alt": "Titelbild der KI-News vom 02.12.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-02.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-02.html",
+  "items": [
+    {
+      "title": "OpenAI bringt die persönlichen KI-Agenten Dots nach Deutschland",
+      "summary": "OpenAI führt seine persönlichen KI-Agenten Dots schrittweise in Deutschland ein. Zugang haben ChatGPT Plus und Pro, in den Tarifen Business Standard und Premium sind sie enthalten, bei Enterprise standardmäßig eingeschaltet. Dots erledigen mehrere Aufgaben im Hintergrund, etwa Preiserhöhungen oder Terminüberschneidungen erkennen. Sie brauchen Zugriff auf Mail, Kalender oder Dateien und fragen vor wichtigen Aktionen wie dem Versand einer Mail nach. Startpartner in Deutschland sind Check24, Kleinanzeigen, Knuspr und Myhammer.",
+      "why_it_matters": "Wer ChatGPT Business nutzt, sollte entscheiden, wer Dots verwenden darf und auf welche Postfächer und Ordner sie zugreifen. Ein Datenschutzbereich in den Einstellungen steuert, was Dots sehen und tun dürfen. Verbinden Sie keine Postfächer mit Kundendaten, bevor Sie geklärt haben, wie diese verarbeitet werden. Nutzer müssen mindestens 18 Jahre alt sein.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-12-02",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-02-1.svg",
+      "source": {
+        "name": "t3n",
+        "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630/"
+      },
+      "sources": [
+        {
+          "name": "t3n",
+          "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630/"
+        },
+        {
+          "name": "OpenAI, ChatGPT Release Notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Dots",
+        "Agenten",
+        "Datenschutz"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Bundeskabinett will Datenschutzaufsicht für Firmen beim Bund bündeln",
+      "summary": "Das Bundeskabinett hat am 2. Dezember Eckpunkte zur Reform der Datenschutzaufsicht beschlossen. Die Aufsicht über Unternehmen soll weitgehend beim Bundesbeauftragten für den Datenschutz liegen. Bisher legen 16 Landesbehörden und der Bund dieselben Regeln teils unterschiedlich aus. Der Bundesbeauftragte soll einen Präsidenten des Bundestags, einen Vizepräsidenten des Bundesrats und einen Beirat aus Wirtschaft, Beschäftigten, Wissenschaft und Zivilgesellschaft bekommen.",
+      "why_it_matters": "Für Betriebe, die in mehreren Bundesländern arbeiten, könnte das eine einheitlichere Auslegung bringen. Kurzfristig ändert sich nichts: Es ist zunächst ein Eckpunktepapier, ein Gesetzentwurf wird erarbeitet und soll bis spätestens Ende 2027 verabschiedet sein. Ihre bisherige Aufsichtsbehörde bleibt bis dahin zuständig, behalten Sie die Entwicklung im Blick.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-12-02",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-02-2.svg",
+      "source": {
+        "name": "Bundesregierung",
+        "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/reform-der-datenschutzaufsicht-2463366"
+      },
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/reform-der-datenschutzaufsicht-2463366"
+        }
+      ],
+      "tags": [
+        "Datenschutz",
+        "Bundesregierung",
+        "BfDI",
+        "Aufsicht",
+        "Reform"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "t3n",
+      "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630/"
+    },
+    {
+      "name": "OpenAI, ChatGPT Release Notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "name": "Bundesregierung",
+      "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/reform-der-datenschutzaufsicht-2463366"
+    }
+  ]
+}

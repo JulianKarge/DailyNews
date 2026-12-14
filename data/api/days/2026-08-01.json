@@ -43,7 +43,8 @@
   "hero": {
     "topic": "Gemini Robotics 2, Hugging-Face-Agentenangriff, OpenAI-Scam-Operation und Copilot-Modell-Policies",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Samstag, 01.08.2026"
+    "image_alt": "Titelbild der KI-News vom 01.08.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-01.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-01.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-01.html",
@@ -79,7 +80,10 @@
       "source": {
         "name": "Google DeepMind",
         "url": "https://deepmind.google/models/gemini-robotics/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-01-1.svg"
     },
     {
       "title": "Hugging Face zeigt, wie ein Agenten-Angriff durch echte Infrastruktur wandert",
@@ -104,7 +108,10 @@
       "source": {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-01-2.svg"
     },
     {
       "title": "OpenAI macht sichtbar, wie AI in Scam-Operationen zur Arbeitsmaschine wird",
@@ -133,7 +140,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "security",
+      "category_label": "Sicherheit",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-01-3.svg"
     },
     {
       "title": "GitHub macht Modellzugriff in Copilot zur Team-Entscheidung",
@@ -158,7 +168,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-07-31-enterprise-teams-model-policy-targeting-in-public-preview"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-01-4.svg"
     }
   ],
   "sources": [
@@ -190,5 +203,7 @@
       "name": "GitHub Changelog",
       "url": "https://github.blog/changelog/2026-07-31-enterprise-teams-model-policy-targeting-in-public-preview"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 52
 }

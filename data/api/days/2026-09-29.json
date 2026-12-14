@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-29",
+  "date": "2026-09-29",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 29.09.2026",
+  "title": "Daily AI News, Dienstag, 29.09.2026",
+  "issue": 111,
+  "dek": "OpenAI bringt GPT-6.1 Sol zu einem Fünftel des Astra-Preises, öffnet das Pro-Abo für 200 Dollar wieder bei halbiertem API-Guthaben, und Google Vids spricht natürlicher.",
+  "summary": "Preise und Abrechnung bewegen sich: günstigere Modelle auf der einen Seite, weniger API-Guthaben im Abo auf der anderen. Wer mit ChatGPT rechnet, sollte die Zahlen neu durchgehen.",
+  "mood": "alert",
+  "ball_take": "Ein Modell wird billiger, ein Abo bekommt weniger Guthaben. Zeit für einen Blick auf die Rechnung.",
+  "fact": {
+    "value": "1/5",
+    "label": "des Preises von GPT-6 Astra kostet GPT-6.1 Sol laut OpenAI bei Token-Preisen."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "GPT-6.1 Sol",
+    "Preise",
+    "API",
+    "ChatGPT Pro",
+    "API-Guthaben",
+    "Google",
+    "Vids",
+    "Sprachausgabe",
+    "Gemini"
+  ],
+  "hero": {
+    "topic": "OpenAI bringt GPT-6.1 Sol zu einem Fünftel des Astra-Preises, öffnet das Pro-Abo für 200 Dollar wieder bei halbiertem API-Guthaben, und Google Vids spricht natürlicher.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-29.svg",
+    "image_alt": "Titelbild der KI-News vom 29.09.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-29.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-29.html",
+  "items": [
+    {
+      "title": "OpenAI bringt GPT-6.1 Sol für ein Fünftel des Astra-Preises",
+      "summary": "OpenAI hat GPT-6.1 Sol vorgestellt, das bei Programmieren, Computerbedienung und Büroaufgaben nahe an GPT-6 Astra herankommen soll, bei einem Fünftel der Token-Preise. Es steht in ChatGPT Work und Codex für Plus, Pro, Business, Enterprise und Edu sowie in der API bereit, im normalen Chat noch nicht. Die Leistungswerte stammen von OpenAI selbst.",
+      "why_it_matters": "Wer über die API Automatisierungen betreibt, kann prüfen, ob das günstigere Modell für seine Aufgaben reicht, und so die laufenden Kosten senken. Testen Sie es an Ihren eigenen Beispielen, bevor Sie umstellen, denn Herstellerangaben gelten für ausgewählte Tests. Für Spitzenaufgaben bleibt laut OpenAI Astra die Empfehlung.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-09-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-29-1.svg",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-1-sol"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-1-sol"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "GPT-6.1 Sol",
+        "Preise",
+        "API"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI öffnet das Pro-Abo wieder, halbiert aber das API-Guthaben pro Dollar",
+      "summary": "OpenAI nimmt wieder neue Abonnenten für das 200-Dollar-Pro-Abo auf. Pro-Nutzer erhalten allerdings nur noch halb so viel API-Guthaben pro Dollar wie zuvor. Die 5-Stunden-Grenze kommt nicht zurück, das Wochenkontingent lässt sich frei einteilen. So berichtet The Decoder unter Berufung auf einen OpenAI-Mitarbeiter auf X.",
+      "why_it_matters": "Wer das Pro-Abo vor allem wegen des API-Guthabens genutzt hat, bekommt dafür weniger. Rechnen Sie nach, ob das Abo oder direkte API-Nutzung günstiger ist. Genaue Zahlen zum Guthaben nennt der Bericht nicht, sehen Sie also in Ihrem Konto nach, bevor Sie verlängern oder neu abschließen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-29-2.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/openai-oeffnet-sein-200-dollar-pro-abo-wieder-halbiert-aber-das-api-guthaben-pro-dollar/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/openai-oeffnet-sein-200-dollar-pro-abo-wieder-halbiert-aber-das-api-guthaben-pro-dollar/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT Pro",
+        "Preise",
+        "API-Guthaben"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Vids bekommt natürlichere KI-Stimmen mit Gemini 3.8 Flash Lite TTS",
+      "summary": "Google Vids nutzt für KI-Sprecher und Avatar-Erzählungen jetzt das Sprachmodell Gemini 3.8 Flash Lite TTS. Die Stimmen sollen natürlicher und ausdrucksvoller klingen, und Vorschauen entstehen schneller. Welche Sprachen unterstützt werden, nennt der Beitrag nicht. Es gibt keine Einstellung für Administratoren.",
+      "why_it_matters": "Für Erklärvideos, Schulungen oder kurze Produktclips klingt die Vertonung weniger nach Automat. Hören Sie bei deutschen Texten genau hin, denn die Sprachabdeckung ist nicht beschrieben. Verfügbar ist es in den Business-, Enterprise- und weiteren Tarifen mit Vids.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-29-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/create-more-natural-expressive-ai-voiceovers-in-Google-Vids-with-upgraded-Gemini-3.8-Flash-Lite-TTS.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/create-more-natural-expressive-ai-voiceovers-in-Google-Vids-with-upgraded-Gemini-3.8-Flash-Lite-TTS.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Vids",
+        "Sprachausgabe",
+        "Gemini"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-1-sol"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/openai-oeffnet-sein-200-dollar-pro-abo-wieder-halbiert-aber-das-api-guthaben-pro-dollar/"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/create-more-natural-expressive-ai-voiceovers-in-Google-Vids-with-upgraded-Gemini-3.8-Flash-Lite-TTS.html"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-16",
+  "date": "2026-10-16",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 16.10.2026",
+  "title": "Daily AI News, Freitag, 16.10.2026",
+  "issue": 128,
+  "dek": "Claroty zeigt, wie schnell ein KI-Agent eine bekannte Sicherheitslücke nachbaut, und Anthropic beschreibt, wie sich die Arbeit im eigenen Haus durch Agenten verändert.",
+  "summary": "Beide Meldungen zeigen die Kehrseite schneller KI-Agenten: Sie beschleunigen Angriffe auf ungepatchte Geräte und verschieben Arbeit hin zum Prüfen und Steuern. Beides spricht für klare Prozesse im Betrieb.",
+  "mood": "skeptical",
+  "ball_take": "Eine Lücke in knapp einer halben Stunde nachgebaut: Updates aufzuschieben wird damit teurer.",
+  "fact": {
+    "value": "28 Minuten",
+    "label": "So lange brauchte ein KI-Agent laut Claroty von der Analyse bis zum funktionierenden Exploit."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Claroty",
+    "Sicherheitslücken",
+    "Agenten",
+    "Industriesteuerung",
+    "Anthropic",
+    "Arbeitswelt",
+    "Ausbildung"
+  ],
+  "hero": {
+    "topic": "Claroty zeigt, wie schnell ein KI-Agent eine bekannte Sicherheitslücke nachbaut, und Anthropic beschreibt, wie sich die Arbeit im eigenen Haus durch Agenten verändert.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-16.svg",
+    "image_alt": "Titelbild der KI-News vom 16.10.2026: der KIFlowstate-Ball, skeptisch"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-16.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-16.html",
+  "items": [
+    {
+      "title": "Claroty: KI-Agent baut bekannte Lücke in Kältesteuerung in 28 Minuten nach",
+      "summary": "Das Forschungsteam Team82 von Claroty hat am 13. Oktober beschrieben, wie ein KI-Agent mit Claude Sonnet 4.6 drei bereits gemeldete Schwachstellen in Danfoss-Steuerungen für Kälteanlagen nachbaute. Aus öffentlichen Kennnummern und Firmware entstand in etwa 28 Minuten für rund 6 Dollar ein funktionierender Angriff. Ein Mensch musste den Agenten an einer Stelle korrigieren.",
+      "why_it_matters": "Zwischen der Veröffentlichung einer Lücke und einem brauchbaren Angriff vergeht immer weniger Zeit. Wer Kühl-, Heizungs- oder Gebäudesteuerungen betreibt, etwa im Lebensmittelhandel oder Handwerk, sollte Geräte nicht ungeschützt ins Internet stellen und Herstellerupdates rasch einspielen. Fragen Sie Ihren Dienstleister, welche Geräte von außen erreichbar sind.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-10-13",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-16-1.svg",
+      "source": {
+        "name": "Claroty Team82",
+        "url": "https://claroty.com/team82/research/firmware-to-root-in-30-minutes-how-ai-is-changing-threat-intelligence"
+      },
+      "sources": [
+        {
+          "name": "Claroty Team82",
+          "url": "https://claroty.com/team82/research/firmware-to-root-in-30-minutes-how-ai-is-changing-threat-intelligence"
+        }
+      ],
+      "tags": [
+        "Claroty",
+        "Sicherheitslücken",
+        "Agenten",
+        "Industriesteuerung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Anthropic: Agenten arbeiten bei Anthropic sechsmal so viele Stunden wie Menschen",
+      "summary": "Anthropic hat am 16. Oktober eine Auswertung zur Arbeit im eigenen Unternehmen veröffentlicht. Bis August leisteten Agenten sechsmal so viele Stunden wie Menschen. Der Anteil junger Beschäftigter in den technischen Abteilungen sank von 21 auf 14 Prozent. Menschliche Aufmerksamkeit wird zum Engpass, weil Beschäftigte mehrere Agenten steuern und deren Ergebnisse prüfen müssen.",
+      "why_it_matters": "Das ist ein KI-Anbieter, kein typischer Betrieb, doch die Richtung ist lehrreich: Mit Agenten wächst die Arbeit des Prüfens. Planen Sie dafür Zeit ein und legen Sie fest, wer Ergebnisse freigibt. Beachten Sie auch die Folgen für den Nachwuchs: Einfache Einstiegsaufgaben fallen weg, Ausbildung braucht dann bewusst gestaltete Lernaufgaben.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-10-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-16-2.svg",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/employment-at-anthropic"
+      },
+      "sources": [
+        {
+          "name": "Anthropic Research",
+          "url": "https://www.anthropic.com/research/employment-at-anthropic"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Arbeitswelt",
+        "Agenten",
+        "Ausbildung"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claroty Team82",
+      "url": "https://claroty.com/team82/research/firmware-to-root-in-30-minutes-how-ai-is-changing-threat-intelligence"
+    },
+    {
+      "name": "Anthropic Research",
+      "url": "https://www.anthropic.com/research/employment-at-anthropic"
+    }
+  ]
+}

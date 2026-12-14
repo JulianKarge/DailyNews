@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-20",
+  "date": "2026-11-20",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 20.11.2026",
+  "title": "Daily AI News, Freitag, 20.11.2026",
+  "issue": 163,
+  "dek": "Workspace Studio unterstützt Datenregionen in der EU, Gemini bedient auf dem Mac selbstständig Programme, und die erste europäische Norm zum Cyber Resilience Act ist erschienen.",
+  "summary": "Heute geht es um Kontrolle: wo Daten verarbeitet werden, was ein Agent am Rechner anfassen darf und welche Sicherheitsregeln für vernetzte Produkte gelten werden. Wer in der EU arbeitet, bekommt dazu gute und praktische Anhaltspunkte.",
+  "mood": "happy",
+  "ball_take": "Daten bleiben in Europa, Agenten fragen nach Erlaubnis, Normen werden konkret. Das sind die Meldungen, die ich gern lese.",
+  "fact": {
+    "value": "über 30",
+    "label": "Normen für den Cyber Resilience Act sind laut EU-Kommission in Arbeit, die erste ist jetzt veröffentlicht."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Workspace Studio",
+    "Datenregion",
+    "EU",
+    "Gemini",
+    "Computer Use",
+    "Mac",
+    "Cyber Resilience Act",
+    "Norm",
+    "Sicherheit"
+  ],
+  "hero": {
+    "topic": "Workspace Studio unterstützt Datenregionen in der EU, Gemini bedient auf dem Mac selbstständig Programme, und die erste europäische Norm zum Cyber Resilience Act ist erschienen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-20.svg",
+    "image_alt": "Titelbild der KI-News vom 20.11.2026: der KIFlowstate-Ball, gut gelaunt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-20.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-20.html",
+  "items": [
+    {
+      "title": "Workspace Studio: Automatisierungen folgen jetzt EU- oder US-Datenregionen",
+      "summary": "Google hat die Unterstützung von Datenregionen in Workspace Studio allgemein verfügbar gemacht. Speicherung und Verarbeitung der Abläufe für Gmail, Drive, Docs, Sheets, Kalender, Meet und Chat folgen der zugewiesenen Richtlinie, EU oder USA. Eine neue Einstellung bestimmt, ob Nutzer einer Region Schritte ohne Regionsbindung und generative KI verwenden dürfen.",
+      "why_it_matters": "Wer Kundendaten mit Workspace automatisiert und Wert auf Verarbeitung in der EU legt, bekommt dafür jetzt einen Schalter. Die Funktion ist standardmäßig an. Ist die Verarbeitung ohne Regionsbindung ausgeschaltet, werden etwa Google Tasks, Forms, Gemini Notebook und Webhooks gesperrt. Prüfen Sie als Administrator, welche Schritte Ihre Abläufe tatsächlich brauchen, und achten Sie auf Ihre Lizenz, denn nicht jede Stufe verarbeitet in der Region.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-20",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-20-1.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace Studio",
+        "Datenregion",
+        "EU"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Gemini-App für den Mac bedient Programme im Hintergrund, zunächst nur in den USA",
+      "summary": "Google hat Computer Use für die Gemini-App auf dem Mac vorgestellt. Gemini erledigt mehrstufige Aufgaben mit lokalen Dateien, Programmen und Webseiten selbst, klickt, tippt und füllt Formulare aus. Die Arbeit läuft in einem abgeschotteten Hintergrundfenster mit Live-Ansicht. Nutzer wählen die erlaubten Apps und geben wichtige Schritte vorher frei. Der Start gilt für englischsprachige Nutzer in den USA.",
+      "why_it_matters": "Für deutsche Betriebe ist das noch nicht nutzbar, es zeigt aber, wie Agenten am Arbeitsplatz aussehen werden: Sie sehen jeden Schritt, können pausieren und müssen wichtige Aktionen bestätigen. Das ist ein guter Maßstab für jedes Werkzeug, das Sie einmal ausprobieren möchten. Die Funktion erfordert ein persönliches Google-Konto mit AI-Plus-, Pro- oder Ultra-Abo und einen Mac mit Apple Silicon.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-20-2.svg",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Computer Use",
+        "Mac"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Erste europäische Norm für den Cyber Resilience Act veröffentlicht",
+      "summary": "Die EU-Kommission meldet, dass die erste von über 30 Normen zur Unterstützung des Cyber Resilience Act erschienen ist. Sie legt allgemeine Grundsätze für Produkte mit digitalen Elementen fest und beschreibt einen Rahmen für Cybersicherheit über den gesamten Lebenszyklus, von Entwicklung bis Außerbetriebnahme. Beispiele sind Router, Betriebssysteme, Browser und vernetzte Türschlösser.",
+      "why_it_matters": "Hersteller und Händler vernetzter Produkte in der EU können sich damit an einem festen Maßstab orientieren, um die Anforderungen nachzuweisen. Auch Betriebe, die eigene Software oder Geräte mit Internetanbindung anbieten, sollten ihre Prozesse prüfen. Fragen Sie Ihre Zulieferer, ob sie sich an dieser Norm ausrichten. Weitere Normen für einzelne Produktgruppen sollen folgen.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-11-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-20-3.svg",
+      "source": {
+        "name": "Europäische Kommission",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act"
+      },
+      "sources": [
+        {
+          "name": "Europäische Kommission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act"
+        }
+      ],
+      "tags": [
+        "EU",
+        "Cyber Resilience Act",
+        "Norm",
+        "Sicherheit"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html"
+    },
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+    },
+    {
+      "name": "Europäische Kommission",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act"
+    }
+  ]
+}

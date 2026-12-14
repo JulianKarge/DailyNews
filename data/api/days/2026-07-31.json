@@ -49,7 +49,8 @@
   "hero": {
     "topic": "Perplexity Windows-Agent, OpenAI Agenten-Kontext, DeepSeek-V4-Flash, GPU-Auslastung, OSReward und GitHub Models",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Freitag, 31.07.2026"
+    "image_alt": "Titelbild der KI-News vom 31.07.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-31.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-31.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-31.html",
@@ -76,7 +77,10 @@
       "source": {
         "name": "Perplexity Blog",
         "url": "https://www.perplexity.ai/hub/blog"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-31-1.svg"
     },
     {
       "title": "OpenAI zeigt, wie viel Agenten an kleinen Einstellungen hängen",
@@ -104,7 +108,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-31-2.svg"
     },
     {
       "title": "DeepSeek macht V4-Flash leichter in Codex-ähnlichen Workflows nutzbar",
@@ -133,7 +140,10 @@
       "source": {
         "name": "DeepSeek",
         "url": "https://www.deepseek.com/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-31-3.svg"
     },
     {
       "title": "Ungenutzte GPUs werden zum neuen AI-Kostenleck",
@@ -157,7 +167,10 @@
       "source": {
         "name": "Hugging Face / Dharma-AI",
         "url": "https://huggingface.co/blog/Dharma-AI/gpu-management"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-31-4.svg"
     },
     {
       "title": "Neue Agenten-Benchmark fragt: Kann die AI den AI-Agenten überhaupt bewerten?",
@@ -182,7 +195,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2607.28609v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-31-5.svg"
     },
     {
       "title": "GitHub schaltet GitHub Models ab, und das ist mehr als Aufräumen",
@@ -206,7 +222,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-07-30-github-models-is-now-retired"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-31-6.svg"
     }
   ],
   "sources": [
@@ -242,5 +261,7 @@
       "name": "GitHub Changelog",
       "url": "https://github.blog/changelog/2026-07-30-github-models-is-now-retired"
     }
-  ]
+  ],
+  "mood": "skeptical",
+  "issue": 51
 }

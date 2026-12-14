@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-21",
+  "date": "2026-08-21",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 21.08.2026",
+  "title": "Daily AI News, Freitag, 21.08.2026",
+  "issue": 72,
+  "dek": "Bitkom zeigt, wie zögerlich Firmen KI im Personalbereich einsetzen, OpenAI senkt den Preis für GPT-5.6 Sol, die API wählt die Verarbeitungsregion pro Anfrage, und Cloudflare gleicht robots.txt mit KI-Crawler-Regeln ab.",
+  "summary": "Heute geht es ums Ausprobieren mit Augenmaß: Wo KI schon genutzt wird, was ein Modell zeitweise weniger kostet und wie Sie festlegen, wohin Daten und Crawler dürfen. Ein guter Tag, um eigene Einstellungen und Annahmen zu prüfen.",
+  "mood": "curious",
+  "ball_take": "Zahlen, Preise, Einstellungen: heute lohnt sich der nüchterne Blick auf das, was Sie wirklich nutzen.",
+  "fact": {
+    "value": "14 %",
+    "label": "der Unternehmen schreiben laut Bitkom Arbeitszeugnisse mit KI (Befragung von 602 Firmen)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Bitkom",
+    "Personal",
+    "Umfrage",
+    "Arbeitszeugnisse",
+    "OpenAI",
+    "GPT-5.6 Sol",
+    "Preise",
+    "API",
+    "Datenresidenz",
+    "Datenschutz",
+    "EU",
+    "Cloudflare",
+    "robots.txt",
+    "KI-Crawler",
+    "Website"
+  ],
+  "hero": {
+    "topic": "Bitkom zeigt, wie zögerlich Firmen KI im Personalbereich einsetzen, OpenAI senkt den Preis für GPT-5.6 Sol, die API wählt die Verarbeitungsregion pro Anfrage, und Cloudflare gleicht robots.txt mit KI-Crawler-Regeln ab.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-21.svg",
+    "image_alt": "Titelbild der KI-News vom 21.08.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-21.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-21.html",
+  "items": [
+    {
+      "title": "Bitkom: Jedes siebte Unternehmen schreibt Arbeitszeugnisse mit KI",
+      "summary": "Der Digitalverband Bitkom hat eine repräsentative Befragung von 602 Unternehmen mit mindestens drei Beschäftigten veröffentlicht. Danach nutzen 14 Prozent KI für Arbeitszeugnisse, 16 Prozent für individuelle Weiterbildung und 14 Prozent beim Onboarding neuer Beschäftigter. Weitere 52 Prozent können sich KI bei Zeugnissen vorstellen.",
+      "why_it_matters": "Personalarbeit ist für viele Betriebe der Einstieg mit hohem Nutzen, aber auch mit sensiblen Daten. Bitkom nennt Datenschutz und Unsicherheit bei der EU-KI-Verordnung als Gründe fürs Zögern. Wenn Sie KI für Zeugnisse oder Onboarding testen, klären Sie vorher, welche Personaldaten in welches Werkzeug dürfen, und lassen Sie jedes Ergebnis von einem Menschen prüfen.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-08-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-21-1.svg",
+      "source": {
+        "name": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Jedes-siebte-Unternehmen-schreibt-Arbeitszeugnisse-mit-KI"
+      },
+      "sources": [
+        {
+          "name": "Bitkom",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/Jedes-siebte-Unternehmen-schreibt-Arbeitszeugnisse-mit-KI"
+        }
+      ],
+      "tags": [
+        "Bitkom",
+        "Personal",
+        "Umfrage",
+        "Arbeitszeugnisse"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI senkt den Preis von GPT-5.6 Sol für drei Monate um mehr als 20 Prozent",
+      "summary": "OpenAI hat im Entwicklerforum angekündigt, den Preis für GPT-5.6 Sol zu senken. Eine Million Eingabe-Token kosten nun 4 statt 5 US-Dollar, die Ausgabe 20 statt 30 Dollar. Der Nachlass gilt für die API, für Codex-Credits und für ChatGPT Work und ist laut Ankündigung zunächst auf drei Monate angelegt.",
+      "why_it_matters": "Wer über die API automatisiert, etwa Angebote, Zusammenfassungen oder Agenten, zahlt für dieselbe Arbeit weniger. Die Abopreise für Pro, Plus und Business bleiben unverändert. Rechnen Sie Ihre Workflows nicht auf den Aktionspreis hoch: Es ist eine befristete Aktion, und was danach gilt, steht noch nicht fest.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-21-2.svg",
+      "source": {
+        "name": "OpenAI Developer Community",
+        "url": "https://community.openai.com/t/20-price-reduction-for-gpt-5-6-sol-api-codex-credits-and-chatgpt-work/1391726"
+      },
+      "sources": [
+        {
+          "name": "OpenAI Developer Community",
+          "url": "https://community.openai.com/t/20-price-reduction-for-gpt-5-6-sol-api-codex-credits-and-chatgpt-work/1391726"
+        },
+        {
+          "name": "OpenAI API Changelog",
+          "url": "https://developers.openai.com/api/docs/changelog"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "GPT-5.6 Sol",
+        "Preise",
+        "API"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "OpenAI-API: Verarbeitungsregion lässt sich pro Anfrage wählen",
+      "summary": "OpenAI erlaubt API-Kunden, die Region der Verarbeitung für einzelne Anfragen zu wählen. Dafür wird eine regionale Adresse genutzt, etwa eu.api.openai.com, und der Schlüssel stammt aus einem Projekt mit globaler Einstellung. Die bisherigen Anforderungen an Berechtigung, Datenaufbewahrung sowie unterstützte Schnittstellen und Modelle gelten weiter.",
+      "why_it_matters": "Wer Kundendaten über die OpenAI-API verarbeitet, kann damit Anfragen aus Europa getrennt behandeln, ohne dafür mehrere Projekte pflegen zu müssen. Das ersetzt keine Prüfung: Klären Sie mit Ihrem Datenschutzbeauftragten, ob Ihr Modell und Ihre Schnittstelle die Region wirklich unterstützen und ob ein Vertrag zur Auftragsverarbeitung vorliegt. Meist ist vorab eine Freischaltung durch OpenAI nötig.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-08-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-21-3.svg",
+      "source": {
+        "name": "OpenAI API Changelog",
+        "url": "https://developers.openai.com/api/docs/changelog"
+      },
+      "sources": [
+        {
+          "name": "OpenAI API Changelog",
+          "url": "https://developers.openai.com/api/docs/changelog"
+        },
+        {
+          "name": "OpenAI Datenresidenz-Leitfaden",
+          "url": "https://developers.openai.com/api/docs/guides/data-residency"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "API",
+        "Datenresidenz",
+        "Datenschutz",
+        "EU"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Cloudflare gleicht robots.txt mit den eigenen KI-Crawler-Regeln ab",
+      "summary": "Cloudflare hat Bot Preference Sync vorgestellt. Die Funktion schreibt die Regeln, die Sie im Dashboard für Suche, Agenten und KI-Training festlegen, automatisch in die robots.txt Ihrer Website, ohne bestehende Sperren zu löschen. Sie ist für alle Tarife angekündigt, auch den kostenlosen.",
+      "why_it_matters": "Mit der robots.txt legen Sie fest, ob KI-Firmen Ihre Inhalte zum Training nutzen dürfen. Bisher musste man Regel und Datei getrennt pflegen. Wenn Ihre Website über Cloudflare läuft, können Sie jetzt an einer Stelle entscheiden. Beachten Sie: Die Funktion arbeitet nur nach Kategorien, Ausnahmen für einzelne Firmen erfordern weiter Handarbeit.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-21-4.svg",
+      "source": {
+        "name": "Cloudflare",
+        "url": "https://blog.cloudflare.com/bot-preference-sync/"
+      },
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "url": "https://blog.cloudflare.com/bot-preference-sync/"
+        }
+      ],
+      "tags": [
+        "Cloudflare",
+        "robots.txt",
+        "KI-Crawler",
+        "Website"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bitkom",
+      "url": "https://www.bitkom.org/Presse/Presseinformation/Jedes-siebte-Unternehmen-schreibt-Arbeitszeugnisse-mit-KI"
+    },
+    {
+      "name": "OpenAI Developer Community",
+      "url": "https://community.openai.com/t/20-price-reduction-for-gpt-5-6-sol-api-codex-credits-and-chatgpt-work/1391726"
+    },
+    {
+      "name": "OpenAI API Changelog",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "name": "OpenAI Datenresidenz-Leitfaden",
+      "url": "https://developers.openai.com/api/docs/guides/data-residency"
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://blog.cloudflare.com/bot-preference-sync/"
+    }
+  ]
+}

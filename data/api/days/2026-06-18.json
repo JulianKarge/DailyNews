@@ -30,7 +30,8 @@
   "hero": {
     "topic": "Enterprise-Modelle, Medical AI und Research Agents",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Donnerstag, 18.06.2026"
+    "image_alt": "Titelbild der KI-News vom 18.06.2026: der KIFlowstate-Ball, skeptisch",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-18.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-06-18.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-06-18.html",
@@ -61,7 +62,10 @@
         "Cloud",
         "API"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-18-1.svg"
     },
     {
       "title": "Google beschreibt AMIE als medizinischen AI-Assistenten für komplexes Disease Management",
@@ -88,7 +92,10 @@
         "Healthcare",
         "Evaluation"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-18-2.svg"
     },
     {
       "title": "OpenAI veröffentlicht LifeSciBench für realitätsnähere Life-Science-Evaluationen",
@@ -115,7 +122,10 @@
         "Evaluation",
         "Research"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-18-3.svg"
     },
     {
       "title": "OpenAI und Molecule.one zeigen nahezu autonomen AI-Chemie-Workflow",
@@ -142,7 +152,10 @@
         "Research Automation",
         "Life Sciences"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-06-18-4.svg"
     }
   ],
   "item_count": 4,
@@ -182,5 +195,7 @@
   "legacy": {
     "markdown_url": "news/2026-06-18.md",
     "html_url": "pages/2026-06-18.html"
-  }
+  },
+  "mood": "skeptical",
+  "issue": 8
 }

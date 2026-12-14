@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-10-31",
+  "date": "2026-10-31",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 31.10.2026",
+  "title": "Daily AI News, Samstag, 31.10.2026",
+  "issue": 143,
+  "dek": "Wiz zählt neun Angriffe auf Plattformen für KI-Entwickler im Oktober, eine ChatGPT-Lücke ließ sich per Klick auf einen geteilten Chat ausnutzen, und Gemini bearbeitet in Slides ganze Präsentationen.",
+  "summary": "Zwei der drei Meldungen betreffen gestohlene oder missbrauchte Zugänge. Die dritte zeigt eine praktische Neuerung, die Sie am Wochenende in Ruhe ausprobieren können.",
+  "mood": "alert",
+  "ball_take": "Zugangsschlüssel erneuern, geteilte Chats mit Vorsicht öffnen, und danach vielleicht eine Präsentation umbauen lassen.",
+  "fact": {
+    "value": "9",
+    "label": "Plattformen für KI-Entwickler meldeten laut Wiz zwischen dem 6. und 30. Oktober Sicherheitsvorfälle."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Wiz",
+    "Zugangsschlüssel",
+    "KI-Plattformen",
+    "Sicherheit",
+    "ChatGPT",
+    "OpenAI",
+    "Sicherheitslücke",
+    "Chats teilen",
+    "Google",
+    "Gemini",
+    "Slides",
+    "Präsentationen"
+  ],
+  "hero": {
+    "topic": "Wiz zählt neun Angriffe auf Plattformen für KI-Entwickler im Oktober, eine ChatGPT-Lücke ließ sich per Klick auf einen geteilten Chat ausnutzen, und Gemini bearbeitet in Slides ganze Präsentationen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-31.svg",
+    "image_alt": "Titelbild der KI-News vom 31.10.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-10-31.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-10-31.html",
+  "items": [
+    {
+      "title": "Wiz: Neun Plattformen für KI-Entwickler im Oktober angegriffen",
+      "summary": "Das Sicherheitsunternehmen Wiz beschreibt eine Angriffsserie auf Plattformen für KI-Entwickler, darunter Fireworks AI, Railway, Warp und Northflank. Die Täter hatten es auf gespeicherte Umgebungsvariablen abgesehen, vor allem auf Zugangsschlüssel zu KI-Diensten. Zwei gestohlene Schlüssel verursachten laut Wiz Nutzung im Listenpreiswert von über 100.000 Dollar. Der Missbrauch begann binnen 30 Minuten nach dem Zugriff auf die Schlüssel.",
+      "why_it_matters": "Wenn bei Ihnen oder Ihrer Agentur KI-Schlüssel auf Hosting-Plattformen liegen, sollten Sie sie erneuern und Ausgabenlimits beim KI-Anbieter setzen. Prüfen Sie die Abrechnung auf unerklärte Nutzung. Eine Beschränkung der Schlüssel auf bestimmte Regionen und Modelle hat in einem der von Wiz beschriebenen Fälle den Schaden deutlich gebremst.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-10-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-31-1.svg",
+      "source": {
+        "name": "Wiz",
+        "url": "https://www.wiz.io/blog/black-october-for-ai-developer-platforms"
+      },
+      "sources": [
+        {
+          "name": "Wiz",
+          "url": "https://www.wiz.io/blog/black-october-for-ai-developer-platforms"
+        }
+      ],
+      "tags": [
+        "Wiz",
+        "Zugangsschlüssel",
+        "KI-Plattformen",
+        "Sicherheit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "ChatGPT-Lücke: Ein Klick auf einen geteilten Chat genügte für Kontozugriff",
+      "summary": "Forscher der Firma Parameter haben eine Kette von Schwachstellen in ChatGPT beschrieben. Wer einen manipulierten öffentlichen, geteilten Chat öffnete, ließ fremden Code in seiner angemeldeten Sitzung laufen. Die Forscher zeigten Zugriff auf einen privaten Chat. OpenAI stufte die Lücke als hohe Priorität ein, bestätigte die Behebung am 26. Oktober und zahlte 5.000 Dollar Prämie.",
+      "why_it_matters": "Die Lücke ist laut dem Bericht geschlossen, es sind keine Maßnahmen nötig. Sie zeigt aber, dass Links zu geteilten Chats wie andere Links behandelt werden sollten: nur von Absendern öffnen, denen Sie vertrauen. Teilen Sie selbst keine Chats mit Kundendaten öffentlich.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-10-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-31-2.svg",
+      "source": {
+        "name": "Parameter",
+        "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai"
+      },
+      "sources": [
+        {
+          "name": "Parameter",
+          "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai"
+        }
+      ],
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "Sicherheitslücke",
+        "Chats teilen"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Gemini in Google Slides bearbeitet ganze Präsentationen mit einem Auftrag",
+      "summary": "Google hat Gemini in Slides erweitert: Ein Auftrag in der Seitenleiste kann mehrere Folien oder ganze Präsentationen ändern, etwa Schriften und Farben vereinheitlichen, Inhalte aus Drive-Dateien aktualisieren oder Folien zusammenfassen. Änderungen lassen sich über Rückgängig oder den Versionsverlauf zurücknehmen. Die Funktion gibt es zunächst nur auf Englisch und in Business-, Enterprise- und Google-AI-Tarifen.",
+      "why_it_matters": "Für Angebotsunterlagen, Schulungsfolien und Kundenpräsentationen spart das Handarbeit beim Anpassen an ein Design. Bis mindestens 1. Dezember gelten für Workspace-Kunden höhere Limits, danach pro Nutzer begrenzte. Prüfen Sie nach einer Massenänderung die Folien, besonders Zahlen aus Drive-Dateien.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-10-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-10-31-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Slides",
+        "Präsentationen"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wiz",
+      "url": "https://www.wiz.io/blog/black-october-for-ai-developer-platforms"
+    },
+    {
+      "name": "Parameter",
+      "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html"
+    }
+  ]
+}

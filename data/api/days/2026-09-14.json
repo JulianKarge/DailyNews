@@ -43,7 +43,8 @@
   "hero": {
     "topic": "Operative Agenten, Business-Daten, neue Frontier-Modelle, Browser-Automation und nachvollziehbare Workflows",
     "accent": "#6d28d9",
-    "image_alt": "Abstrakte AI-News-Karte für Montag, 14.09.2026"
+    "image_alt": "Titelbild der KI-News vom 14.09.2026: der KIFlowstate-Ball, staunend",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-14.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-14.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-14.html",
@@ -70,7 +71,10 @@
       "source": {
         "name": "OpenAI RSS / kanonischer Artikel",
         "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-14-1.svg"
     },
     {
       "title": "ChatGPT rückt näher an Finanzmodelle, Dashboards und die Excel-Zone",
@@ -98,7 +102,10 @@
       "source": {
         "name": "OpenAI RSS / ChatGPT for Financial Services",
         "url": "https://openai.com/index/introducing-chatgpt-financial-services"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-14-2.svg"
     },
     {
       "title": "Anthropic legt bei Fable und Mythos nach, mit Forschung als Verkaufsargument",
@@ -122,7 +129,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-14-3.svg"
     },
     {
       "title": "Zhipu packt Browser-Agent und Coding-Harness enger zusammen",
@@ -147,7 +157,10 @@
       "source": {
         "name": "Zhipu/Z.ai",
         "url": "https://www.zhipuai.cn/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-14-4.svg"
     },
     {
       "title": "Ein Agenten-Paper fragt: Was passiert nach dem letzten Klick?",
@@ -171,7 +184,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2609.13136v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-14-5.svg"
     }
   ],
   "sources": [
@@ -199,5 +215,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2609.13136v1"
     }
-  ]
+  ],
+  "mood": "amazed",
+  "issue": 96
 }

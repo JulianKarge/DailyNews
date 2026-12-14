@@ -45,7 +45,8 @@
   "hero": {
     "topic": "Claude Opus 5, ChatGPT Small Business, Grok in Google Workspace, Cohere North Mini Code und Qwen3Guard",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Samstag, 25.07.2026"
+    "image_alt": "Titelbild der KI-News vom 25.07.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-25.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-25.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-25.html",
@@ -77,7 +78,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/claude-opus-5"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-25-1.svg"
     },
     {
       "title": "OpenAI verpackt ChatGPT für kleine Unternehmen nicht mehr nur als Tool, sondern als Lernprogramm",
@@ -106,7 +110,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-25-2.svg"
     },
     {
       "title": "Grok rückt tiefer in Google Workspace, also in die echte Büroarbeit",
@@ -131,7 +138,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-25-3.svg"
     },
     {
       "title": "Cohere zielt mit North Mini Code auf Coding-Agenten im Unternehmen",
@@ -160,7 +170,10 @@
       "source": {
         "name": "Cohere",
         "url": "https://cohere.com/blog/north-mini-code"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-25-4.svg"
     },
     {
       "title": "Qwen3Guard prüft AI-Ausgaben, während sie noch entstehen",
@@ -185,7 +198,10 @@
       "source": {
         "name": "Qwen",
         "url": "https://qwenlm.github.io/blog/qwen3guard/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-25-5.svg"
     }
   ],
   "sources": [
@@ -221,5 +237,7 @@
       "name": "Qwen",
       "url": "https://qwenlm.github.io/blog/qwen3guard/"
     }
-  ]
+  ],
+  "mood": "happy",
+  "issue": 45
 }

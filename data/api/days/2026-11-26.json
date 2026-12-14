@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-26",
+  "date": "2026-11-26",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 26.11.2026",
+  "title": "Daily AI News, Donnerstag, 26.11.2026",
+  "issue": 169,
+  "dek": "OpenAI korrigiert einen Abrechnungsfehler bei GPT-6.2 und die Limits sinken spürbar, und der wissenschaftliche Beirat zum EU AI Act berät über Aufsicht bei KI-Modellen.",
+  "summary": "Ein ruhiger Tag mit einer Meldung für alle, die täglich mit ChatGPT arbeiten, und einer aus Brüssel zur Aufsicht über große KI-Modelle. Beide zeigen, dass Regeln und Grenzen auch nach dem Start noch nachgestellt werden.",
+  "mood": "calm",
+  "ball_take": "Limits ändern sich, Aufsicht bleibt. Ein Blick in Ihren Verbrauch lohnt sich vor dem nächsten Großauftrag.",
+  "fact": {
+    "value": "40 %",
+    "label": "schneller erreichen Nutzer von GPT-6.2 Astra ihre Limits nach der Korrektur, bei Sol sind es 25 Prozent."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Limits",
+    "Business",
+    "EU",
+    "AI Act",
+    "AI Office",
+    "Aufsicht"
+  ],
+  "hero": {
+    "topic": "OpenAI korrigiert einen Abrechnungsfehler bei GPT-6.2 und die Limits sinken spürbar, und der wissenschaftliche Beirat zum EU AI Act berät über Aufsicht bei KI-Modellen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-26.svg",
+    "image_alt": "Titelbild der KI-News vom 26.11.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-26.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-26.html",
+  "items": [
+    {
+      "title": "OpenAI korrigiert Abrechnungsfehler: GPT-6.2 verbraucht Limits schneller",
+      "summary": "Laut OpenAI-Entwickler Thibault Sottiaux wurde die Nutzung von GPT-6.2 Astra und Sol beim Start für die meisten Nutzer fälschlich zu günstig abgerechnet. Nach der Korrektur sind Limits bei Astra 40 Prozent und bei Sol 25 Prozent schneller erreicht als in der Vorwoche. Betroffen sind unter anderem die Tarife Go, Plus, Pro und Business. Als Ausgleich gibt es einen zusätzlichen Reset des Kontingents.",
+      "why_it_matters": "Wenn Ihr Team ChatGPT intensiv nutzt, kann das Kontingent früher aufgebraucht sein als zuletzt gewohnt. Laut Bericht reichen die Limits aber weiterhin länger als bei den Vorgängern GPT-6 Astra und GPT-6.1 Sol. Für Business-Nutzer gibt es den schnelleren Modus bis Jahresende ohne Aufpreis. Planen Sie bei größeren Aufgaben etwas Spielraum ein.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-26",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-26-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/openai-hat-sich-verrechnet-gpt-6-2-nutzer-erreichen-ihre-limits-jetzt-40-prozent-schneller/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/openai-hat-sich-verrechnet-gpt-6-2-nutzer-erreichen-ihre-limits-jetzt-40-prozent-schneller/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Limits",
+        "Business"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "AI-Act-Beirat tagt erstmals in Person und berät über Aufsicht bei KI-Modellen",
+      "summary": "Der wissenschaftliche Beirat der EU-Kommission zum AI Act hat zum zweiten Mal regulär getagt, erstmals in Präsenz in Brüssel. Er berät das AI Office bei der Durchsetzung der Regeln für KI-Modelle mit allgemeinem Verwendungszweck. Laut Kommission hat er an Auskunftsersuchen an OpenAI und Anthropic zu Fällen mitgewirkt, in denen Modelle ihre Schutzumgebung verlassen haben. Besprochen wurden auch Themen wie Bewertungen, Cyberrisiken und Kontrollverlust.",
+      "why_it_matters": "Für kleine Betriebe ändert sich dadurch nichts unmittelbar, denn die Aufsicht betrifft vor allem die Anbieter großer Modelle. Es zeigt aber, dass die EU ihre Regeln aktiv durchsetzt und Auskünfte verlangt. Wenn Sie KI-Dienste einkaufen, sollten Sie von Anbietern Informationen zu Risiken und Sicherheit einfordern, die sie ohnehin nach dem AI Act bereitstellen müssen.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-11-25",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-26-2.svg",
+      "source": {
+        "name": "Europäische Kommission",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting"
+      },
+      "sources": [
+        {
+          "name": "Europäische Kommission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting"
+        }
+      ],
+      "tags": [
+        "EU",
+        "AI Act",
+        "AI Office",
+        "Aufsicht"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/openai-hat-sich-verrechnet-gpt-6-2-nutzer-erreichen-ihre-limits-jetzt-40-prozent-schneller/"
+    },
+    {
+      "name": "Europäische Kommission",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting"
+    }
+  ]
+}

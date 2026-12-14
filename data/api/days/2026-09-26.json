@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-09-26",
+  "date": "2026-09-26",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 26.09.2026",
+  "title": "Daily AI News, Samstag, 26.09.2026",
+  "issue": 108,
+  "dek": "Bitkom meldet, dass 90 Prozent der Firmen eine gezielte Reform der DSGVO für nötig halten, und Gemini lässt sich in Google Docs auf eigene Notebook-Quellen stützen.",
+  "summary": "Zwischen Datenschutzfrust und praktischem Werkzeug liegt heute der rote Faden: Firmen wollen KI nutzen und dabei rechtssicher bleiben. Für die Rechtslage ändert sich noch nichts, es ist eine Umfrage und eine Forderung.",
+  "mood": "skeptical",
+  "ball_take": "Die Firmen wünschen sich Entlastung beim Datenschutz. Wünschen ist noch kein Beschluss, bis dahin gelten die heutigen Regeln.",
+  "fact": {
+    "value": "50 %",
+    "label": "der Firmen sagen, Datenschutz behindere den KI-Einsatz bei ihnen, laut Bitkom-Umfrage unter 605 Unternehmen."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Bitkom",
+    "DSGVO",
+    "Datenschutz",
+    "Umfrage",
+    "KI",
+    "Google",
+    "Gemini",
+    "Docs",
+    "Notebook"
+  ],
+  "hero": {
+    "topic": "Bitkom meldet, dass 90 Prozent der Firmen eine gezielte Reform der DSGVO für nötig halten, und Gemini lässt sich in Google Docs auf eigene Notebook-Quellen stützen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-26.svg",
+    "image_alt": "Titelbild der KI-News vom 26.09.2026: der KIFlowstate-Ball, skeptisch"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-09-26.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-09-26.html",
+  "items": [
+    {
+      "title": "Bitkom-Umfrage: Wirtschaft will Entlastung beim Datenschutz",
+      "summary": "Laut Bitkom halten 90 Prozent der Unternehmen eine gezielte Reform der DSGVO für nötig, 93 Prozent wollen die Aufsicht reformieren. 92 Prozent bewerten den Datenschutzaufwand als hoch, 84 Prozent nennen die Dokumentationspflichten als größte Last. Die Hälfte sagt, Datenschutz bremse den KI-Einsatz. Befragt wurden 605 Firmen ab 20 Beschäftigten.",
+      "why_it_matters": "Die Zahlen zeigen die Stimmung, ändern aber nichts an den geltenden Pflichten. Wer KI-Werkzeuge einsetzt, muss weiter Verarbeitungsverzeichnis, Auftragsverarbeitung und Information der Betroffenen sauber halten. Nutzen Sie die Debatte als Anlass, Ihre Unterlagen für KI-Anwendungen zu ordnen, statt auf Erleichterungen zu warten.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-09-25",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-26-1.svg",
+      "source": {
+        "name": "Bitkom",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Wirtschaft-will-Entlastung-beim-Datenschutz"
+      },
+      "sources": [
+        {
+          "name": "Bitkom",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/Wirtschaft-will-Entlastung-beim-Datenschutz"
+        }
+      ],
+      "tags": [
+        "Bitkom",
+        "DSGVO",
+        "Datenschutz",
+        "Umfrage",
+        "KI"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Gemini in Google Docs stützt sich auf Ihre Notebook-Quellen",
+      "summary": "Google macht Gemini Notebook in Google Docs als Kontextquelle nutzbar. Mit dem At-Zeichen in der Seitenleiste verweist man auf ein bestehendes Notebook, Gemini stützt seine Antwort auf diese Quellen und gibt Fußnoten an. Voraussetzung ist, dass Gemini für Workspace in Drive und die intelligenten Funktionen aktiviert sind.",
+      "why_it_matters": "Wer Angebote, Berichte oder Handbücher aus gesammelten Unterlagen schreibt, kann Entwürfe direkt auf diese Unterlagen stützen und anhand der Quellenangaben prüfen. Die Funktion steht in Business Standard und Plus, Enterprise Standard und Plus sowie weiteren Tarifen bereit. Kontrollieren Sie die Angaben trotzdem, bevor etwas an Kunden geht.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-09-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-09-26-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/09/ground-ai-prompts-in-google-docs-on-existing-sources-from-Gemini-Notebook.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/ground-ai-prompts-in-google-docs-on-existing-sources-from-Gemini-Notebook.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Docs",
+        "Notebook"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bitkom",
+      "url": "https://www.bitkom.org/Presse/Presseinformation/Wirtschaft-will-Entlastung-beim-Datenschutz"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/ground-ai-prompts-in-google-docs-on-existing-sources-from-Gemini-Notebook.html"
+    }
+  ]
+}

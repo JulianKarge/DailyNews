@@ -40,7 +40,8 @@
   "hero": {
     "topic": "DeepSeek-V4, GLM-5.2, Mistral OCR 4, North Mini Code, Gemini Computer Use und Perplexity Personal Computer",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Samstag, 04.07.2026"
+    "image_alt": "Titelbild der KI-News vom 04.07.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-04.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-04.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-04.html",
@@ -66,7 +67,10 @@
       "source": {
         "name": "DeepSeek",
         "url": "https://www.deepseek.com/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-04-1.svg"
     },
     {
       "title": "Zhipu AI bewirbt GLM-5.2 als neues Open-Weight-Flaggschiff mit langem Kontext",
@@ -89,7 +93,10 @@
       "source": {
         "name": "Zhipu AI",
         "url": "https://www.zhipuai.cn/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-04-2.svg"
     },
     {
       "title": "Mistral OCR 4 verbindet Dokumentenextraktion mit agentenfähiger Struktur",
@@ -112,7 +119,10 @@
       "source": {
         "name": "Mistral AI",
         "url": "https://mistral.ai/news/ocr-4"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-04-3.svg"
     },
     {
       "title": "Cohere bringt North Mini Code als agentisches Coding-Modell für Entwickler",
@@ -135,7 +145,10 @@
       "source": {
         "name": "Cohere",
         "url": "https://cohere.com/blog/north-mini-code"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-04-4.svg"
     },
     {
       "title": "Google beschreibt Computer Use in Gemini 3.5 Flash",
@@ -158,7 +171,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-04-5.svg"
     },
     {
       "title": "Perplexity stellt Personal Computer für lokale, app-übergreifende Agentenarbeit vor",
@@ -181,7 +197,10 @@
       "source": {
         "name": "Perplexity Blog",
         "url": "https://www.perplexity.ai/hub/blog/personal-computer-is-here"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-04-6.svg"
     }
   ],
   "item_count": 6,
@@ -217,5 +236,7 @@
   "legacy": {
     "markdown_url": "news/2026-07-04.md",
     "html_url": "pages/2026-07-04.html"
-  }
+  },
+  "mood": "curious",
+  "issue": 24
 }

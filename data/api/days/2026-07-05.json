@@ -34,7 +34,8 @@
   "hero": {
     "topic": "Leanstral 1.5, AI-Adoption, Cohere Command und Agenten-Governance",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 05.07.2026"
+    "image_alt": "Titelbild der KI-News vom 05.07.2026: der KIFlowstate-Ball, gut gelaunt",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-05.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-05.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-05.html",
@@ -68,7 +69,10 @@
       "source": {
         "name": "Mistral AI Docs",
         "url": "https://docs.mistral.ai/models/model-cards/leanstral-1-5"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-05-1.svg"
     },
     {
       "title": "GitHub öffnet Streaming und API für Copilot-Agentensitzungen",
@@ -91,7 +95,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-07-02-copilot-agent-session-streaming-is-now-in-public-preview"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-05-2.svg"
     },
     {
       "title": "pxpipe zeigt Token-Kompression per Bild-Kontext für Claude-Code-Workflows",
@@ -122,7 +129,10 @@
       "source": {
         "name": "GitHub: pxpipe",
         "url": "https://github.com/teamchong/pxpipe"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-05-3.svg"
     },
     {
       "title": "OpenAI zeigt, wie breit ChatGPT inzwischen in Arbeit und Alltag angekommen ist",
@@ -145,7 +155,10 @@
       "source": {
         "name": "OpenAI News",
         "url": "https://openai.com/index/how-chatgpt-adoption-has-expanded"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-05-4.svg"
     },
     {
       "title": "Cohere positioniert Command als Modellfamilie für agentische und mehrsprachige Workflows",
@@ -168,7 +181,10 @@
       "source": {
         "name": "Cohere Command",
         "url": "https://cohere.com/command"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-05-5.svg"
     }
   ],
   "item_count": 5,
@@ -216,5 +232,7 @@
   "legacy": {
     "markdown_url": "news/2026-07-05.md",
     "html_url": "pages/2026-07-05.html"
-  }
+  },
+  "mood": "happy",
+  "issue": 25
 }

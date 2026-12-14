@@ -49,7 +49,8 @@
   "hero": {
     "topic": "Grok 4.6, ChatGPT-Ads, DeepSeek-V4-Pro, Claude-Wasserzeichen, Magpie TTS und Gemini-Spezialmodelle",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Samstag, 15.08.2026"
+    "image_alt": "Titelbild der KI-News vom 15.08.2026: der KIFlowstate-Ball, wachsam",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-15.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-15.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-15.html",
@@ -80,7 +81,10 @@
       "source": {
         "name": "xAI News",
         "url": "https://x.ai/news"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-15-1.svg"
     },
     {
       "title": "ChatGPT bekommt Werbung, und damit wird AI-Suche erwachsen unangenehm",
@@ -108,7 +112,10 @@
       "source": {
         "name": "OpenAI News RSS",
         "url": "https://openai.com/news/rss.xml"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-15-2.svg"
     },
     {
       "title": "DeepSeek-V4-Pro zielt direkt auf Agenten- und Codex-Workflows",
@@ -136,7 +143,10 @@
       "source": {
         "name": "DeepSeek API Docs",
         "url": "https://api-docs.deepseek.com/zh-cn/updates/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-15-3.svg"
     },
     {
       "title": "Anthropic zeigt, wie Claude-Texte künftig erkennbarer werden sollen",
@@ -160,7 +170,10 @@
       "source": {
         "name": "Anthropic",
         "url": "https://www.anthropic.com/news/claude-text-watermark"
-      }
+      },
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-15-4.svg"
     },
     {
       "title": "NVIDIA Magpie TTS macht Voice-Agenten weniger abhängig von Blackbox-Stimmen",
@@ -184,7 +197,10 @@
       "source": {
         "name": "Hugging Face / NVIDIA",
         "url": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-15-5.svg"
     },
     {
       "title": "Google sortiert Gemini stärker nach Tempo, Kosten und Sicherheitsaufgaben",
@@ -208,7 +224,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-15-6.svg"
     }
   ],
   "sources": [
@@ -248,5 +267,7 @@
       "name": "Google Blog",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/"
     }
-  ]
+  ],
+  "mood": "alert",
+  "issue": 66
 }

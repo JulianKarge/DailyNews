@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-19",
+  "date": "2026-11-19",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 19.11.2026",
+  "title": "Daily AI News, Donnerstag, 19.11.2026",
+  "issue": 162,
+  "dek": "Google bringt Gemini 4 Neon als Spitzenmodell, Gemini in Apps Script ist allgemein verfügbar, und Google Meet teilt Dateilinks aus Präsentationen.",
+  "summary": "Googles Tag dreht sich um Werkzeuge: ein starkes, aber nicht billiges Modell für anspruchsvolle Aufgaben, ein Helfer für kleine Automatisierungen in Workspace und eine Funktion, die Meetings nachvollziehbarer macht. Was davon für Sie zählt, hängt weniger vom Modell als von Ihrem Alltag ab.",
+  "mood": "curious",
+  "ball_take": "Das große Modell ist teuer, das kleine Skript nützlich. Ich fange mit dem kleinen an.",
+  "fact": {
+    "value": "3 $",
+    "label": "pro Million Eingabe-Token kostet Gemini 4 Neon, Ausgabe 15 Dollar, laut Google AI Studio."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Google",
+    "Gemini",
+    "Neon",
+    "Preise",
+    "Apps Script",
+    "Automatisierung",
+    "Meet",
+    "Workspace",
+    "Freigabe"
+  ],
+  "hero": {
+    "topic": "Google bringt Gemini 4 Neon als Spitzenmodell, Gemini in Apps Script ist allgemein verfügbar, und Google Meet teilt Dateilinks aus Präsentationen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-19.svg",
+    "image_alt": "Titelbild der KI-News vom 19.11.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-19.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-19.html",
+  "items": [
+    {
+      "title": "Google veröffentlicht Gemini 4 Neon als Modell für komplexe Aufgaben",
+      "summary": "Google hat Gemini 4 Neon vorgestellt, ein Modell für anspruchsvolle Aufgaben in Softwareentwicklung, Wissensarbeit und Wissenschaft. Es verarbeitet Text, Bilder, Audio, Video und PDFs und kann Programme am Rechner bedienen. Über die Schnittstelle kostet es 3 Dollar pro Million Eingabe-Token und 15 Dollar pro Million Ausgabe-Token. Einen kostenlosen Zugang gibt es laut Google nicht.",
+      "why_it_matters": "Neon ist teurer als das günstigere Hydrogen und lohnt sich nur bei schwierigen Aufgaben. Wer Gemini in eigene Abläufe einbaut, sollte Kosten und Qualität an einer echten Aufgabe vergleichen und die vergünstigten Stapelverarbeitungs-Optionen prüfen, die laut Dokumentation die Hälfte kosten. Ob das Modell in Workspace und der Gemini-App erscheint, ist bisher nicht angekündigt.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-11-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-19-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/google-veroeffentlicht-gemini-4-neon-als-neues-frontier-modell-fuer-komplexe-aufgaben/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/google-veroeffentlicht-gemini-4-neon-als-neues-frontier-modell-fuer-komplexe-aufgaben/"
+        },
+        {
+          "name": "Google AI Studio Dokumentation",
+          "url": "https://aistudio.google.com/docs/models/gemini-4-neon"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Neon",
+        "Preise"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Gemini in Apps Script ist allgemein verfügbar und schreibt Skripte nach Beschreibung",
+      "summary": "Google hat die Gemini-Seitenleiste in Apps Script aus der Beta geholt. Nutzer beschreiben eine Automatisierung in normaler Sprache, Gemini erzeugt das Skript samt zeitgesteuerten Auslösern. Änderungen lassen sich Block für Block prüfen, und bei Fehlern erklärt Gemini die Ursache und schlägt eine Korrektur vor.",
+      "why_it_matters": "Damit können Sie kleine Abläufe in Sheets, Docs oder Gmail selbst bauen, etwa das Zusammenführen von Rückmeldungen oder wiederkehrende Berichte, auch ohne Programmierkenntnisse. Die Skripte laufen mit den Rechten des Nutzers. Administratoren behalten über Freigaben und Protokolle die Kontrolle. Prüfen Sie erzeugten Code, bevor er mit Kundendaten arbeitet.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-19-2.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Apps Script",
+        "Gemini",
+        "Automatisierung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Google Meet: Präsentierende teilen Links zu Docs, Sheets und Slides",
+      "summary": "Google Meet erlaubt Präsentierenden, Links zu Docs, Sheets und Slides während des Anrufs zu teilen, die Zuhörer auch danach öffnen können. Es gibt drei Optionen: den Link einmal teilen, die Datei dauerhaft anzeigen oder die Zugriffsrechte anpassen. Das Teilen eines Links ändert die Drive-Berechtigungen nicht. Die Funktion ist standardmäßig aus und hat keine Administratoreinstellung.",
+      "why_it_matters": "Wer in Kundenterminen Unterlagen zeigt, muss den Link nicht mehr in den Chat kopieren. Achten Sie darauf, dass Teilnehmer die Datei auch öffnen dürfen: Der Link allein gibt keinen Zugriff, dafür gibt es die Option zur Rechteanpassung. Bei externen Gästen sollten Sie vorher entscheiden, welche Dokumente tatsächlich freigegeben werden.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-11-19",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-19-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Meet",
+        "Workspace",
+        "Freigabe"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/google-veroeffentlicht-gemini-4-neon-als-neues-frontier-modell-fuer-komplexe-aufgaben/"
+    },
+    {
+      "name": "Google AI Studio Dokumentation",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-neon"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html"
+    }
+  ]
+}

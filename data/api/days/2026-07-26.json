@@ -39,7 +39,8 @@
   "hero": {
     "topic": "Gemini Web-Grounding, Copilot-Agenten, AI Mode in Search und Office-Agent-Benchmarks",
     "accent": "#3b82f6",
-    "image_alt": "Abstrakte AI-News-Karte für Sonntag, 26.07.2026"
+    "image_alt": "Titelbild der KI-News vom 26.07.2026: der KIFlowstate-Ball, neugierig",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-26.svg"
   },
   "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-07-26.json",
   "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-07-26.html",
@@ -67,7 +68,10 @@
       "source": {
         "name": "Google Developers Blog",
         "url": "https://developers.googleblog.com/en/expanding-choice-in-gemini-enterprise-agent-platform-introducing-grounding-with-parallel-web-search/"
-      }
+      },
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-26-1.svg"
     },
     {
       "title": "Copilot bekommt mehr Leine, aber auch mehr Kontrollknöpfe",
@@ -96,7 +100,10 @@
       "source": {
         "name": "GitHub Changelog",
         "url": "https://github.blog/changelog/2026-07-23-copilot-cloud-agent-for-linear-is-now-generally-available"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-26-2.svg"
     },
     {
       "title": "AI Mode in Google Search soll näher an die eigenen Apps rücken",
@@ -121,7 +128,10 @@
       "source": {
         "name": "Google Blog",
         "url": "https://blog.google/products-and-platforms/products/search/connected-apps/"
-      }
+      },
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-26-3.svg"
     },
     {
       "title": "Neue Papers zeigen, warum Office-Agenten noch nicht einfach „fertig“ sind",
@@ -150,7 +160,10 @@
       "source": {
         "name": "arXiv",
         "url": "https://arxiv.org/abs/2607.19865v1"
-      }
+      },
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-07-26-4.svg"
     }
   ],
   "sources": [
@@ -178,5 +191,7 @@
       "name": "arXiv",
       "url": "https://arxiv.org/abs/2607.21503v1"
     }
-  ]
+  ],
+  "mood": "curious",
+  "issue": 46
 }

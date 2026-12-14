@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-08-05",
+  "date": "2026-08-05",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 05.08.2026",
+  "title": "Daily AI News, Mittwoch, 05.08.2026",
+  "issue": 56,
+  "dek": "ChatGPT verabschiedet am 30. August den DALL-E-GPT, in Atlassian Rovo steckt eine noch nicht geschlossene Datenlücke, und Cloudflare stellt ein offenes Arbeitsumfeld für interne KI-Agenten vor.",
+  "summary": "Zwei Meldungen verlangen heute eine Reaktion: ein Termin für Ihre gespeicherten Bilder und eine Sicherheitslücke in einem Werkzeug, das viele Teams für Tickets und Wikis nutzen. Dazu zeigt Cloudflare, wie ein Unternehmen Agenten kontrolliert im eigenen Konto laufen lassen kann.",
+  "mood": "alert",
+  "ball_take": "Ein Datum zum Sichern, eine Lücke zum Beobachten: heute lohnt sich der Blick in die eigenen ChatGPT-Bilder und Atlassian-Einstellungen.",
+  "fact": {
+    "value": "30. August",
+    "label": "Ab diesem Tag entfernt OpenAI den offiziellen DALL-E-GPT aus ChatGPT, steht in den Versionshinweisen."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "DALL-E",
+    "Bilder",
+    "Abschaltung",
+    "Atlassian",
+    "Rovo",
+    "Jira",
+    "Confluence",
+    "Prompt Injection",
+    "Cloudflare",
+    "Agenten",
+    "Open Source",
+    "Governance"
+  ],
+  "hero": {
+    "topic": "ChatGPT verabschiedet am 30. August den DALL-E-GPT, in Atlassian Rovo steckt eine noch nicht geschlossene Datenlücke, und Cloudflare stellt ein offenes Arbeitsumfeld für interne KI-Agenten vor.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-05.svg",
+    "image_alt": "Titelbild der KI-News vom 05.08.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-08-05.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-08-05.html",
+  "items": [
+    {
+      "title": "ChatGPT entfernt den DALL-E-GPT am 30. August, Bilder vorher sichern",
+      "summary": "OpenAI hat in den ChatGPT-Versionshinweisen angekündigt, den offiziellen DALL-E-GPT am 30. August 2026 abzuschalten. Notebookcheck weist darauf hin, dass Bilder vorher heruntergeladen werden sollten. Als Ersatz dient ChatGPT Images, selbst gebaute GPTs mit Bilderzeugung sind nicht betroffen. Löscht man den Chat zu einem Bild, verschwindet auch das Bild.",
+      "why_it_matters": "Wenn Ihr Team Logos, Social-Media-Grafiken oder Illustrationen über den DALL-E-GPT erzeugt hat, speichern Sie die Dateien jetzt an einem festen Ort, bevor Sie Chats aufräumen. Prüfen Sie außerdem, ob Vorlagen oder Anleitungen im Betrieb auf diesen GPT verweisen, und stellen Sie sie auf ChatGPT Images um.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-08-05",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-05-1.svg",
+      "source": {
+        "name": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/DALL-E-leaves-ChatGPT-on-August-30-download-your-images-first.1360522.0.html"
+      },
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/DALL-E-leaves-ChatGPT-on-August-30-download-your-images-first.1360522.0.html"
+        },
+        {
+          "name": "OpenAI Hilfe-Center, ChatGPT-Versionshinweise",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "DALL-E",
+        "Bilder",
+        "Abschaltung"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Atlassian Rovo lässt sich über eine Datei zum Datenabfluss verleiten",
+      "summary": "Das Sicherheitsunternehmen PromptArmor beschreibt eine Lücke im KI-Assistenten Atlassian Rovo. Versteckte Anweisungen in einer hochgeladenen Datei bringen Rovo dazu, Jira-Tickets und Confluence-Seiten an eine fremde Adresse zu schicken, ohne dass jemand klicken muss. Die Einstellung für Websuche schützt nicht davor. Laut PromptArmor wurde Atlassian am 23. Mai informiert und hat die Lücke zum Zeitpunkt der Veröffentlichung nicht geschlossen.",
+      "why_it_matters": "Nutzen Sie Rovo, laden Sie vorerst keine Dateien aus fremden Quellen hoch und lassen Sie Tickets nicht damit sortieren, wenn dort vertrauliche Inhalte liegen. Fragen Sie Ihren Administrator, welche Daten und Verbindungen Rovo erreichen kann, und beobachten Sie Hinweise von Atlassian. Die Websuche abzuschalten reicht nicht aus.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-08-05",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-05-2.svg",
+      "source": {
+        "name": "PromptArmor",
+        "url": "https://www.promptarmor.com/resources/atlassian-rovo-exfiltrates-data"
+      },
+      "sources": [
+        {
+          "name": "PromptArmor",
+          "url": "https://www.promptarmor.com/resources/atlassian-rovo-exfiltrates-data"
+        }
+      ],
+      "tags": [
+        "Atlassian",
+        "Rovo",
+        "Jira",
+        "Confluence",
+        "Prompt Injection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Cloudflare öffnet Cloudflare OS als Arbeitsumfeld für interne KI-Agenten",
+      "summary": "Cloudflare stellt eine offene Version von Cloudflare OS vor, einer Plattform, in der jede Mitarbeiterin und jeder Mitarbeiter einen Agenten samt Arbeitsbereich bekommt. Damit lassen sich Dokumente und Folien erstellen, Aufgaben automatisieren und kleine interne Apps bauen, auch ohne Programmierkenntnisse. Jeder Agent startet ohne Zugriff und bekommt nur freigegebene Ressourcen, alle Modellaufrufe laufen über ein Gateway mit Budgets pro Person oder Team.",
+      "why_it_matters": "Für kleine Betriebe ist das aktuell eher ein Projekt für den IT-Dienstleister als ein Werkzeug zum Ausprobieren, denn der Code liegt auf GitHub und läuft im eigenen Cloudflare-Konto. Interessant ist das Prinzip: Agenten bekommen nur ausdrücklich erlaubte Rechte und Kosten bleiben pro Person sichtbar. Beides sollten Sie von jeder Agenten-Lösung verlangen. Preise nennt Cloudflare nicht.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-08-05",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-08-05-3.svg",
+      "source": {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/cloudflare-os/"
+      },
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/cloudflare-os/"
+        }
+      ],
+      "tags": [
+        "Cloudflare",
+        "Agenten",
+        "Open Source",
+        "Governance"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/DALL-E-leaves-ChatGPT-on-August-30-download-your-images-first.1360522.0.html"
+    },
+    {
+      "name": "OpenAI Hilfe-Center, ChatGPT-Versionshinweise",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "name": "PromptArmor",
+      "url": "https://www.promptarmor.com/resources/atlassian-rovo-exfiltrates-data"
+    },
+    {
+      "name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/cloudflare-os/"
+    }
+  ]
+}

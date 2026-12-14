@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-11-29",
+  "date": "2026-11-29",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 29.11.2026",
+  "title": "Daily AI News, Sonntag, 29.11.2026",
+  "issue": 172,
+  "dek": "Die Bundesregierung schlägt eine Vergütung für Urheber vor, wenn KI Inhalte erzeugt, und der Black Friday war laut Stripe der bisher stärkste Tag für KI-Shopping-Agenten.",
+  "summary": "Aus der Sicht von Betrieben geht es bei beiden Meldungen um den Markt von morgen: Wer zahlt für KI-Inhalte, und wer kauft künftig über KI-Agenten ein. Beides ist erst im Anfang, aber die Richtung ist sichtbar.",
+  "mood": "curious",
+  "ball_take": "Ein Vorschlag, eine Rekordzahl: Beobachten lohnt, panisch werden nicht.",
+  "fact": {
+    "value": "36 %",
+    "label": "So viel höher lag das Transaktionsvolumen von KI-Shopping-Agenten am Black Friday als am bisherigen Spitzentag (Stripe, The Decoder)."
+  },
+  "backfilled": true,
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-14T19:42:04Z",
+  "tags": [
+    "Stripe",
+    "KI-Agenten",
+    "Onlinehandel",
+    "Black Friday",
+    "Zahlen",
+    "Urheberrecht",
+    "Bundesregierung",
+    "EU",
+    "Generative KI",
+    "Vergütung"
+  ],
+  "hero": {
+    "topic": "Die Bundesregierung schlägt eine Vergütung für Urheber vor, wenn KI Inhalte erzeugt, und der Black Friday war laut Stripe der bisher stärkste Tag für KI-Shopping-Agenten.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-29.svg",
+    "image_alt": "Titelbild der KI-News vom 29.11.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-11-29.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-11-29.html",
+  "items": [
+    {
+      "title": "Black Friday: Rekordtag für KI-Shopping-Agenten laut Stripe",
+      "summary": "Der Black Friday war laut Daten des Zahlungsdienstes Stripe der bisher geschäftigste Tag für KI-Shopping-Agenten. Das Transaktionsvolumen lag 36 Prozent über dem bisherigen Spitzentag, und ein Drittel der Käufer nutzte einen KI-Agenten zum ersten Mal. Gegenüber dem Freitag der Vorwoche stiegen die Ausgaben um 95 Prozent. Stripe nennt keine absoluten Umsätze, das tatsächliche Volumen dürfte noch klein sein. Berichtet hat The Decoder.",
+      "why_it_matters": "Für Händler bedeutet das: Kunden lassen sich zunehmend von Agenten Produkte suchen und kaufen. Prüfen Sie, ob Ihre Produktseiten klare Titel, Preise, Lieferzeiten und Rückgabebedingungen in lesbarer Form enthalten, denn das ist die Grundlage, auf der ein Agent vergleicht. Da die absoluten Zahlen unbekannt sind, ist Beobachten sinnvoller als ein teurer Umbau.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-11-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-29-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/black-friday-war-laut-stripe-daten-der-bisher-geschaeftigste-tag-fuer-ki-shopping-agenten/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/black-friday-war-laut-stripe-daten-der-bisher-geschaeftigste-tag-fuer-ki-shopping-agenten/"
+        }
+      ],
+      "tags": [
+        "Stripe",
+        "KI-Agenten",
+        "Onlinehandel",
+        "Black Friday",
+        "Zahlen"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Bundesregierung will KI-Anbieter an den Erlösen für Urheber beteiligen",
+      "summary": "Die Bundesregierung schlägt ein europäisches Vergütungsmodell vor: Anbieter generativer KI sollen zahlen, wenn ihre Systeme Texte, Musik oder Videos erzeugen, die mit menschlich geschaffenen Werken konkurrieren. Das Geld soll an die Rechteinhaber gehen. Deutschland und 14 weitere EU-Staaten haben die EU-Kommission gebeten, so schnell wie möglich einen Gesetzesvorschlag vorzulegen. Bisher ist das ein Vorschlag und kein Gesetz. Gemeldet hat es die Nachrichtenagentur dpa.",
+      "why_it_matters": "Für den Alltag Ihres Betriebs ändert sich vorerst nichts. Wer KI regelmäßig für Texte, Bilder oder Musik nutzt, sollte die Debatte aber beobachten, denn sie könnte die Preise der Dienste oder die Regeln für ihre Ergebnisse berühren. Ob und wie, ist offen. Als Vorsorge hilft es, die Herkunft veröffentlichter KI-Inhalte intern festzuhalten.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-11-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-11-29-2.svg",
+      "source": {
+        "name": "deutschland.de (dpa)",
+        "url": "https://www.deutschland.de/de/news/bundesregierung-will-ki-anbieter-zur-kasse-bitten"
+      },
+      "sources": [
+        {
+          "name": "deutschland.de (dpa)",
+          "url": "https://www.deutschland.de/de/news/bundesregierung-will-ki-anbieter-zur-kasse-bitten"
+        }
+      ],
+      "tags": [
+        "Urheberrecht",
+        "Bundesregierung",
+        "EU",
+        "Generative KI",
+        "Vergütung"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/black-friday-war-laut-stripe-daten-der-bisher-geschaeftigste-tag-fuer-ki-shopping-agenten/"
+    },
+    {
+      "name": "deutschland.de (dpa)",
+      "url": "https://www.deutschland.de/de/news/bundesregierung-will-ki-anbieter-zur-kasse-bitten"
+    }
+  ]
+}
