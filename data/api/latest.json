@@ -1,135 +1,146 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-14",
-  "date": "2026-12-14",
-  "weekday": "Montag",
-  "date_label": "Montag, 14.12.2026",
-  "title": "Daily AI News, Montag, 14.12.2026",
-  "issue": 187,
-  "dek": "n8n bringt seine KI-Agenten in Microsoft Teams und WhatsApp, Microsoft lässt Copilot über Konnektoren in andere Systeme schreiben, und der Bitkom legt einen Leitfaden für KI-Agenten in der Personalarbeit vor.",
-  "summary": "Heute geht es dreimal um KI-Agenten, die nicht mehr nur antworten, sondern in Ihren Werkzeugen handeln. Umso wichtiger wird die Frage, wer was freigibt und an welcher Stelle ein Mensch draufschaut.",
-  "mood": "curious",
-  "ball_take": "Agenten dürfen jetzt in Teams mitreden und in Firmendaten schreiben. Ich würde ihnen am Anfang trotzdem über die Schulter schauen.",
-  "fact": {
-    "value": "11 %",
-    "label": "der Unternehmen in Deutschland haben laut Bitkom bereits KI-Agenten im Einsatz."
-  },
+  "id": "2026-12-15",
+  "date": "2026-12-15",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 15.12.2026",
+  "title": "Daily AI News, Dienstag, 15.12.2026",
+  "issue": 188,
+  "dek": "ChatGPT führt Chat und Work in einer Oberfläche zusammen, Skydive steuert den Mac per Sprache, und Google Workspace Studio bekommt Freigaben pro Schritt.",
+  "summary": "Drei Meldungen drehen sich um die Frage, wie viel Eigenständigkeit KI-Werkzeuge im Arbeitsalltag bekommen. Gleichzeitig zeigt sich, wo Sie als Nutzer noch die Kontrolle behalten können.",
+  "mood": "alert",
+  "ball_take": "Agenten dürfen mehr, und Google baut dafür den Bestätigungsknopf gleich mit ein. Den würde ich nutzen.",
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-14T19:42:04Z",
+  "generated_at": "2026-12-15T05:07:31Z",
   "tags": [
-    "n8n",
-    "Agenten",
-    "Microsoft Teams",
-    "WhatsApp",
-    "Microsoft",
-    "Copilot",
-    "Konnektoren",
-    "Administration",
-    "Bitkom",
-    "Personal",
-    "Leitfaden"
+    "OpenAI",
+    "ChatGPT",
+    "Business",
+    "Codex",
+    "Mac",
+    "EU",
+    "Google",
+    "Workspace Studio",
+    "Gmail",
+    "Automatisierung"
   ],
   "hero": {
-    "topic": "n8n bringt seine KI-Agenten in Microsoft Teams und WhatsApp, Microsoft lässt Copilot über Konnektoren in andere Systeme schreiben, und der Bitkom legt einen Leitfaden für KI-Agenten in der Personalarbeit vor.",
+    "topic": "ChatGPT führt Chat und Work in einer Oberfläche zusammen, Skydive steuert den Mac per Sprache, und Google Workspace Studio bekommt Freigaben pro Schritt.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-14.svg",
-    "image_alt": "Titelbild der KI-News vom 14.12.2026: der KIFlowstate-Ball, neugierig"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15.svg",
+    "image_alt": "Titelbild der KI-News vom 15.12.2026: der KIFlowstate-Ball, wachsam"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-14.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-14.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-15.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-15.html",
   "items": [
     {
-      "title": "n8n bringt seine KI-Agenten in Microsoft Teams und WhatsApp",
-      "summary": "Der Automatisierungsanbieter n8n hat am 14. Dezember drei neue Kanäle für seine KI-Agenten vorgestellt: Microsoft Teams, WhatsApp und eine Schnittstelle für eigene Anwendungen. Ein Agent nutzt laut n8n in jedem Kanal dieselben Werkzeuge, dasselbe Wissen und dieselben Freigaberegeln. Die Agenten selbst führt n8n noch als Vorschau, die geführte Einrichtung für Teams ist in Version 3.6 als Beta enthalten.",
-      "why_it_matters": "Wenn Sie n8n schon nutzen, kann ein Agent dort arbeiten, wo Team und Kunden ohnehin schreiben. Planen Sie die Voraussetzungen ein: Für Teams brauchen Sie ein Azure-Abonnement und die Zustimmung Ihres Microsoft-Administrators, für WhatsApp ein Unternehmensportfolio bei Meta und eine Nummer, die noch nicht in WhatsApp genutzt wird. Betreiben Sie n8n selbst, muss es über eine öffentliche HTTPS-Adresse erreichbar sein. Was WhatsApp-Nachrichten kosten, legt Meta fest.",
+      "title": "ChatGPT führt Chat und Work in einer Oberfläche zusammen",
+      "summary": "OpenAI hat am 14. Dezember 2026 die getrennten Reiter Chat und Work in ChatGPT entfernt. ChatGPT kann bei schwierigeren Aufgaben selbst von Instant auf höheres Reasoning wechseln und ab mittlerem Reasoning Dateien in der Cloud bearbeiten sowie den eingebauten Browser nutzen. ChatGPT und Codex teilen sich künftig ein gemeinsames Nutzungskontingent.",
+      "why_it_matters": "Die Umstellung läuft laut OpenAI auf Plus, Pro und Business, bei Enterprise startet sie als Beta und Administratoren legen fest, welche Rollen Zugriff bekommen. Wenn Ihr Team Codex nutzt, prüfen Sie unter Einstellungen und Nutzung, wie sich das gemeinsame Kontingent entwickelt. Textchats auf Instant bleiben laut OpenAI auch nach Erreichen des Limits unbegrenzt.",
       "category": "tools",
       "category_label": "Werkzeuge",
       "published": "2026-12-14",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-14-1.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15-1.svg",
       "source": {
-        "name": "n8n Blog",
-        "url": "https://blog.n8n.io/agent-channels/"
+        "name": "OpenAI Hilfe: ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-14"
       },
       "sources": [
         {
-          "name": "n8n Blog",
-          "url": "https://blog.n8n.io/agent-channels/"
+          "name": "OpenAI Hilfe: ChatGPT Release Notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-14"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/openai-schafft-work-ab-chatgpt-wird-standardmaessig-zum-voll-agenten-system/"
         }
       ],
       "tags": [
-        "n8n",
-        "Agenten",
-        "Microsoft Teams",
-        "WhatsApp"
+        "OpenAI",
+        "ChatGPT",
+        "Business",
+        "Codex"
       ],
       "confidence": "high"
     },
     {
-      "title": "Copilot darf über Konnektoren jetzt auch in andere Systeme schreiben",
-      "summary": "Microsoft hat am 10. Dezember sein Konnektoren-Update für November veröffentlicht. Konnektoren verbinden Copilot mit anderer Software. Neu ist, dass Copilot darüber in Copilot Chat und Cowork Einträge anlegen, ändern und löschen kann. Jede Aktion prüfen Sie und geben sie frei, bevor sie ausgeführt wird. Dazu kommen 22 neue Konnektoren, 17 davon für den Rechtsbereich, und eine Salesforce-Anbindung als öffentliche Vorschau.",
-      "why_it_matters": "Damit wird aus dem Nachschlagen ein Eingreifen in Ihre Systeme. Klären Sie mit Ihrem Administrator, welche Konnektoren bei Ihnen überhaupt nutzbar sein sollen: Laut Microsoft lassen sich alle auf einmal sperren, dann einzeln einschalten und zunächst nur für eine kleine Gruppe ausrollen. Welche Lizenz nötig ist und ob alles schon in Europa bereitsteht, steht in dem Beitrag nicht.",
+      "title": "Skydive: ChatGPT für Mac bedient Programme auf Zuruf",
+      "summary": "OpenAI hat am 14. Dezember 2026 Skydive in der ChatGPT-App für den Mac gestartet. Die Funktion zeigt per Sprache oder Text, wie etwas in einem Programm geht, oder erledigt es selbst, nachdem Sie Zugriff auf Bildschirm und Apps erlaubt haben. Sie lässt sich jederzeit mit Stopp beenden.",
+      "why_it_matters": "Skydive kommt für Pro-Nutzer nur außerhalb des Europäischen Wirtschaftsraums, des Vereinigten Königreichs und der Schweiz. In Deutschland ist es damit nur für ChatGPT Business mit einem Premium-Platz nutzbar. Wer es testet, sollte mit unkritischen Dateien beginnen, weil die Funktion in Ihren Programmen selbst Änderungen vornimmt.",
       "category": "tools",
       "category_label": "Werkzeuge",
-      "published": "2026-12-10",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-14-2.svg",
+      "published": "2026-12-14",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15-2.svg",
       "source": {
-        "name": "Microsoft Copilot Blog",
-        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344"
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
       },
       "sources": [
         {
-          "name": "Microsoft Copilot Blog",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "name": "OpenAI Hilfe: ChatGPT Release Notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#skydive"
         }
       ],
       "tags": [
-        "Microsoft",
-        "Copilot",
-        "Konnektoren",
-        "Administration"
+        "OpenAI",
+        "ChatGPT",
+        "Mac",
+        "EU"
       ],
       "confidence": "high"
     },
     {
-      "title": "Bitkom legt Leitfaden für KI-Agenten in der Personalarbeit vor",
-      "summary": "Der Digitalverband Bitkom hat am 11. Dezember den Leitfaden „KI-Agenten in der Personalarbeit“ veröffentlicht, er steht kostenlos zum Download bereit. Er behandelt Einsatzfelder von Recruiting und Bewerberauswahl über Weiterbildung und Mitarbeiterbetreuung bis zur Personalplanung. Laut Bitkom haben 11 Prozent der Unternehmen in Deutschland solche Agenten bereits im Einsatz, 57 Prozent planen das oder diskutieren darüber. In der Personalarbeit setzen bisher 5 Prozent der Unternehmen KI ein.",
-      "why_it_matters": "Der Bitkom nennt das Personalwesen einen sensiblen Bereich. Wenn Sie dort KI einsetzen wollen, etwa in der Bewerberauswahl oder der Mitarbeiterbetreuung, gibt Ihnen der Leitfaden eine Orientierung, bevor Sie ein Werkzeug auswählen. Die Zahlen zeigen auch: Wer jetzt erst prüft, ist nicht spät dran.",
-      "category": "practice",
-      "category_label": "Praxis",
-      "published": "2026-12-11",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-14-3.svg",
+      "title": "Workspace Studio: Freigabe pro Schritt und eigene Gmail-Labels",
+      "summary": "Google hat am 14. Dezember 2026 Workspace Studio erweitert, den Baukasten für Automatisierungen in Google Workspace. Einzelne Schritte können jetzt auf Ihre Bestätigung warten, bevor sie laufen. Als Auslöser für E-Mail-Abläufe lassen sich auch selbst angelegte Gmail-Labels wählen.",
+      "why_it_matters": "Der Schalter für die Freigabe ist standardmäßig aus und wird je Schritt eingeschaltet. Sinnvoll ist er bei Aktionen wie dem Versand externer E-Mails. Die Neuerungen gelten laut Google für Business Starter, Standard und Plus sowie Enterprise Standard und Plus. Beachten Sie: Ein Label löst den Ablauf nur aus, wenn ein Gmail-Filter es bei Eingang der Mail setzt.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-14",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15-3.svg",
       "source": {
-        "name": "Bitkom",
-        "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
       },
       "sources": [
         {
-          "name": "Bitkom",
-          "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
         }
       ],
       "tags": [
-        "Bitkom",
-        "Personal",
-        "Agenten",
-        "Leitfaden"
+        "Google",
+        "Workspace Studio",
+        "Gmail",
+        "Automatisierung"
       ],
       "confidence": "high"
     }
   ],
   "sources": [
     {
-      "name": "n8n Blog",
-      "url": "https://blog.n8n.io/agent-channels/"
+      "name": "OpenAI Hilfe: ChatGPT Release Notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-14"
     },
     {
-      "name": "Microsoft Copilot Blog",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344"
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/openai-schafft-work-ab-chatgpt-wird-standardmaessig-zum-voll-agenten-system/"
     },
     {
-      "name": "Bitkom",
-      "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "name": "OpenAI Hilfe: ChatGPT Release Notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#skydive"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
     }
   ]
 }

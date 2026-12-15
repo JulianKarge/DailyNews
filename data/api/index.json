@@ -4,11 +4,51 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-14T19:42:04Z",
-  "count": 187,
-  "latest_date": "2026-12-14",
+  "updated_at": "2026-12-15T05:07:31Z",
+  "count": 188,
+  "latest_date": "2026-12-15",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "weekday": "Dienstag",
+      "date_label": "Dienstag, 15.12.2026",
+      "title": "Daily AI News, Dienstag, 15.12.2026",
+      "dek": "ChatGPT führt Chat und Work in einer Oberfläche zusammen, Skydive steuert den Mac per Sprache, und Google Workspace Studio bekommt Freigaben pro Schritt.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Business",
+        "Codex",
+        "Mac",
+        "EU",
+        "Google",
+        "Workspace Studio",
+        "Gmail",
+        "Automatisierung"
+      ],
+      "hero": {
+        "topic": "ChatGPT führt Chat und Work in einer Oberfläche zusammen, Skydive steuert den Mac per Sprache, und Google Workspace Studio bekommt Freigaben pro Schritt.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15.svg",
+        "image_alt": "Titelbild der KI-News vom 15.12.2026: der KIFlowstate-Ball, wachsam"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-15.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-15.html",
+      "item_count": 3,
+      "source_count": 5,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15.svg",
+      "mood": "alert",
+      "ball_take": "Agenten dürfen mehr, und Google baut dafür den Bestätigungsknopf gleich mit ein. Den würde ich nutzen.",
+      "issue": 188,
+      "backfilled": false,
+      "categories": [
+        "tools"
+      ]
+    },
     {
       "id": "2026-12-14",
       "date": "2026-12-14",

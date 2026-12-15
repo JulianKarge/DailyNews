@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-15",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 15.12.2026",
+    "title": "Daily AI News, Dienstag, 15.12.2026",
+    "summary": "ChatGPT führt Chat und Work in einer Oberfläche zusammen, Skydive steuert den Mac per Sprache, und Google Workspace Studio bekommt Freigaben pro Schritt.",
+    "file": "pages/2026-12-15.html",
+    "markdownFile": "news/2026-12-15.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Business",
+      "Codex",
+      "Mac",
+      "EU",
+      "Google",
+      "Workspace Studio",
+      "Gmail",
+      "Automatisierung"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI Hilfe: ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-14"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/openai-schafft-work-ab-chatgpt-wird-standardmaessig-zum-voll-agenten-system/"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      },
+      {
+        "label": "OpenAI Hilfe: ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#skydive"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "weekday": "Montag",
     "dateLabel": "Montag, 14.12.2026",
