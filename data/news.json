@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-12-16",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 16.12.2026",
+    "title": "Daily AI News, Mittwoch, 16.12.2026",
+    "summary": "Microsoft macht Plugins in Word und Excel nutzbar, Claude Enterprise bekommt einen Modellwähler namens Auto in der Beta, und OpenAI zeigt eine wachsende Nutzungslücke zwischen Unternehmen.",
+    "file": "pages/2026-12-16.html",
+    "markdownFile": "news/2026-12-16.md",
+    "tags": [
+      "Microsoft",
+      "Copilot",
+      "Plugins",
+      "Word",
+      "Excel",
+      "Anthropic",
+      "Claude",
+      "Enterprise",
+      "Beta",
+      "OpenAI",
+      "ChatGPT Enterprise",
+      "Studie",
+      "Agenten"
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076"
+      },
+      {
+        "label": "Claude Changelog",
+        "url": "https://claude.com/changelog/auto-model-router-beta"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/claude-waehlt-fuer-unternehmenskunden-das-passende-ki-modell-selbst-aus/"
+      },
+      {
+        "label": "OpenAI Signals",
+        "url": "https://openai.com/signals/enterprise-data/"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/firmen-setzen-immer-mehr-ki-ein-doch-die-kluft-zwischen-vorreitern-und-dem-rest-waechst-laut-openai/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "weekday": "Dienstag",
     "dateLabel": "Dienstag, 15.12.2026",

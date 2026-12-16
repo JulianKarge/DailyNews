@@ -1,146 +1,154 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-15",
-  "date": "2026-12-15",
-  "weekday": "Dienstag",
-  "date_label": "Dienstag, 15.12.2026",
-  "title": "Daily AI News, Dienstag, 15.12.2026",
-  "issue": 188,
-  "dek": "ChatGPT führt Chat und Work in einer Oberfläche zusammen, Skydive steuert den Mac per Sprache, und Google Workspace Studio bekommt Freigaben pro Schritt.",
-  "summary": "Drei Meldungen drehen sich um die Frage, wie viel Eigenständigkeit KI-Werkzeuge im Arbeitsalltag bekommen. Gleichzeitig zeigt sich, wo Sie als Nutzer noch die Kontrolle behalten können.",
-  "mood": "alert",
-  "ball_take": "Agenten dürfen mehr, und Google baut dafür den Bestätigungsknopf gleich mit ein. Den würde ich nutzen.",
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 16.12.2026",
+  "title": "Daily AI News, Mittwoch, 16.12.2026",
+  "issue": 189,
+  "dek": "Microsoft macht Plugins in Word und Excel nutzbar, Claude Enterprise bekommt einen Modellwähler namens Auto in der Beta, und OpenAI zeigt eine wachsende Nutzungslücke zwischen Unternehmen.",
+  "summary": "Alle drei Meldungen drehen sich um die Frage, wie KI im Betrieb gesteuert wird: über zentral freigegebene Erweiterungen, über automatische Modellwahl und über die Frage, wer die Werkzeuge wirklich intensiv nutzt. Für kleine Betriebe heißt das vor allem, Freigaben und Kosten im Blick zu behalten.",
+  "mood": "curious",
+  "ball_take": "Plugins, die einmal freigegeben überall laufen, gefallen mir. Ich würde trotzdem zuerst mit einem einzigen anfangen.",
+  "fact": {
+    "value": "76 %",
+    "label": "der Ausgabe-Token in ChatGPT-Enterprise-Organisationen stammen laut OpenAI im November von Agenten-Produkten wie Codex und ChatGPT Work."
+  },
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-15T05:07:31Z",
+  "generated_at": "2026-12-16T05:07:35Z",
   "tags": [
+    "Microsoft",
+    "Copilot",
+    "Plugins",
+    "Word",
+    "Excel",
+    "Anthropic",
+    "Claude",
+    "Enterprise",
+    "Beta",
     "OpenAI",
-    "ChatGPT",
-    "Business",
-    "Codex",
-    "Mac",
-    "EU",
-    "Google",
-    "Workspace Studio",
-    "Gmail",
-    "Automatisierung"
+    "ChatGPT Enterprise",
+    "Studie",
+    "Agenten"
   ],
   "hero": {
-    "topic": "ChatGPT führt Chat und Work in einer Oberfläche zusammen, Skydive steuert den Mac per Sprache, und Google Workspace Studio bekommt Freigaben pro Schritt.",
+    "topic": "Microsoft macht Plugins in Word und Excel nutzbar, Claude Enterprise bekommt einen Modellwähler namens Auto in der Beta, und OpenAI zeigt eine wachsende Nutzungslücke zwischen Unternehmen.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15.svg",
-    "image_alt": "Titelbild der KI-News vom 15.12.2026: der KIFlowstate-Ball, wachsam"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-16.svg",
+    "image_alt": "Titelbild der KI-News vom 16.12.2026: der KIFlowstate-Ball, neugierig"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-15.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-15.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-16.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-16.html",
   "items": [
     {
-      "title": "ChatGPT führt Chat und Work in einer Oberfläche zusammen",
-      "summary": "OpenAI hat am 14. Dezember 2026 die getrennten Reiter Chat und Work in ChatGPT entfernt. ChatGPT kann bei schwierigeren Aufgaben selbst von Instant auf höheres Reasoning wechseln und ab mittlerem Reasoning Dateien in der Cloud bearbeiten sowie den eingebauten Browser nutzen. ChatGPT und Codex teilen sich künftig ein gemeinsames Nutzungskontingent.",
-      "why_it_matters": "Die Umstellung läuft laut OpenAI auf Plus, Pro und Business, bei Enterprise startet sie als Beta und Administratoren legen fest, welche Rollen Zugriff bekommen. Wenn Ihr Team Codex nutzt, prüfen Sie unter Einstellungen und Nutzung, wie sich das gemeinsame Kontingent entwickelt. Textchats auf Instant bleiben laut OpenAI auch nach Erreichen des Limits unbegrenzt.",
+      "title": "Copilot: Plugins aus der Registry laufen jetzt in Word und Excel",
+      "summary": "Microsoft hat am 15. Dezember 2026 gemeldet, dass die Plugin-Registry in Word und Excel allgemein verfügbar ist. Für PowerPoint läuft die Einführung noch, sie soll bis Ende Dezember abgeschlossen sein. Plugins, die schon in der Copilot-App und in Cowork genutzt werden, tauchen damit auch in Dateien dieser Office-Programme auf.",
+      "why_it_matters": "Die IT gibt Plugins von Microsoft, von Partnern oder selbst gebaute einmal frei, und die Freigabe gilt dann für alle genannten Oberflächen. Mitarbeitende fragen bei der Administration an, was sie brauchen. Welche Lizenz nötig ist und ob es Einschränkungen nach Region gibt, nennt der Beitrag nicht. Klären Sie das vor dem Start mit Ihrem Microsoft-Partner.",
       "category": "tools",
       "category_label": "Werkzeuge",
-      "published": "2026-12-14",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15-1.svg",
+      "published": "2026-12-15",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-16-1.svg",
       "source": {
-        "name": "OpenAI Hilfe: ChatGPT Release Notes",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-14"
+        "name": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076"
       },
       "sources": [
         {
-          "name": "OpenAI Hilfe: ChatGPT Release Notes",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-14"
+          "name": "Microsoft Copilot Blog",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Plugins",
+        "Word",
+        "Excel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude Enterprise: Auto wählt Modell und Aufwand pro Chat",
+      "summary": "Anthropic hat am 14. Dezember 2026 in der Beta eine Funktion namens Auto eingeführt. Sie wählt anhand der ersten Nachricht eines neuen Chats zwischen Haiku 5.5, Sonnet 5.5 und Opus 5.5 und legt auch den Rechenaufwand fest. Auto gibt es nur für Claude Enterprise, und ein Admin muss es in den Organisationseinstellungen einschalten.",
+      "why_it_matters": "Wer Auto aktiviert, überschreibt bestehende Modell- und Aufwandsgrenzen für diese drei Modelle. Jeder Chat wird zum Preis des gewählten Modells abgerechnet, die Wirkung auf die Kosten hängt laut Anthropic von der Organisation ab. Mitglieder können das Modell weiterhin selbst wechseln. Zur Verfügbarkeit in der EU sagt die Seite nichts, und welche Organisationen berechtigt sind, steht nur im Hilfe-Center.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-14",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-16-2.svg",
+      "source": {
+        "name": "Claude Changelog",
+        "url": "https://claude.com/changelog/auto-model-router-beta"
+      },
+      "sources": [
+        {
+          "name": "Claude Changelog",
+          "url": "https://claude.com/changelog/auto-model-router-beta"
         },
         {
           "name": "The Decoder",
-          "url": "https://the-decoder.de/openai-schafft-work-ab-chatgpt-wird-standardmaessig-zum-voll-agenten-system/"
+          "url": "https://the-decoder.de/claude-waehlt-fuer-unternehmenskunden-das-passende-ki-modell-selbst-aus/"
         }
       ],
       "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Business",
-        "Codex"
+        "Anthropic",
+        "Claude",
+        "Enterprise",
+        "Beta"
       ],
       "confidence": "high"
     },
     {
-      "title": "Skydive: ChatGPT für Mac bedient Programme auf Zuruf",
-      "summary": "OpenAI hat am 14. Dezember 2026 Skydive in der ChatGPT-App für den Mac gestartet. Die Funktion zeigt per Sprache oder Text, wie etwas in einem Programm geht, oder erledigt es selbst, nachdem Sie Zugriff auf Bildschirm und Apps erlaubt haben. Sie lässt sich jederzeit mit Stopp beenden.",
-      "why_it_matters": "Skydive kommt für Pro-Nutzer nur außerhalb des Europäischen Wirtschaftsraums, des Vereinigten Königreichs und der Schweiz. In Deutschland ist es damit nur für ChatGPT Business mit einem Premium-Platz nutzbar. Wer es testet, sollte mit unkritischen Dateien beginnen, weil die Funktion in Ihren Programmen selbst Änderungen vornimmt.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-14",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15-2.svg",
+      "title": "OpenAI: Kluft zwischen intensiven und typischen Firmen wächst",
+      "summary": "OpenAI hat am 15. Dezember 2026 eine Auswertung zu ChatGPT-Enterprise-Organisationen veröffentlicht. Die obersten zehn Prozent erzeugten im November pro aktivem Nutzer 8,1-mal so viele Ausgabe-Token wie typische Firmen, im Mai war der Faktor 4,9. Der Anteil von Agenten-Produkten an den Ausgabe-Token stieg in sechs Monaten von 38 auf 76 Prozent.",
+      "why_it_matters": "Die Zahlen stammen vom Anbieter selbst und zeigen die Nutzungstiefe, nicht den geschäftlichen Nutzen. OpenAI weist ausdrücklich darauf hin, dass Token-Menge weder Wert noch Kosten misst. Firmen aus Europa, dem Nahen Osten und Afrika sind unter den Spitzenreitern laut OpenAI unterrepräsentiert. Als Anregung taugt die Studie, etwa um zu prüfen, ob Ihr Team Agenten bisher kaum nutzt.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-12-15",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-16-3.svg",
       "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        "name": "OpenAI Signals",
+        "url": "https://openai.com/signals/enterprise-data/"
       },
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+          "name": "OpenAI Signals",
+          "url": "https://openai.com/signals/enterprise-data/"
         },
         {
-          "name": "OpenAI Hilfe: ChatGPT Release Notes",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#skydive"
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/firmen-setzen-immer-mehr-ki-ein-doch-die-kluft-zwischen-vorreitern-und-dem-rest-waechst-laut-openai/"
         }
       ],
       "tags": [
         "OpenAI",
-        "ChatGPT",
-        "Mac",
-        "EU"
-      ],
-      "confidence": "high"
-    },
-    {
-      "title": "Workspace Studio: Freigabe pro Schritt und eigene Gmail-Labels",
-      "summary": "Google hat am 14. Dezember 2026 Workspace Studio erweitert, den Baukasten für Automatisierungen in Google Workspace. Einzelne Schritte können jetzt auf Ihre Bestätigung warten, bevor sie laufen. Als Auslöser für E-Mail-Abläufe lassen sich auch selbst angelegte Gmail-Labels wählen.",
-      "why_it_matters": "Der Schalter für die Freigabe ist standardmäßig aus und wird je Schritt eingeschaltet. Sinnvoll ist er bei Aktionen wie dem Versand externer E-Mails. Die Neuerungen gelten laut Google für Business Starter, Standard und Plus sowie Enterprise Standard und Plus. Beachten Sie: Ein Label löst den Ablauf nur aus, wenn ein Gmail-Filter es bei Eingang der Mail setzt.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-14",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-15-3.svg",
-      "source": {
-        "name": "Google Workspace Updates",
-        "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
-      },
-      "sources": [
-        {
-          "name": "Google Workspace Updates",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
-        }
-      ],
-      "tags": [
-        "Google",
-        "Workspace Studio",
-        "Gmail",
-        "Automatisierung"
+        "ChatGPT Enterprise",
+        "Studie",
+        "Agenten"
       ],
       "confidence": "high"
     }
   ],
   "sources": [
     {
-      "name": "OpenAI Hilfe: ChatGPT Release Notes",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-14"
+      "name": "Microsoft Copilot Blog",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076"
+    },
+    {
+      "name": "Claude Changelog",
+      "url": "https://claude.com/changelog/auto-model-router-beta"
     },
     {
       "name": "The Decoder",
-      "url": "https://the-decoder.de/openai-schafft-work-ab-chatgpt-wird-standardmaessig-zum-voll-agenten-system/"
+      "url": "https://the-decoder.de/claude-waehlt-fuer-unternehmenskunden-das-passende-ki-modell-selbst-aus/"
     },
     {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      "name": "OpenAI Signals",
+      "url": "https://openai.com/signals/enterprise-data/"
     },
     {
-      "name": "OpenAI Hilfe: ChatGPT Release Notes",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#skydive"
-    },
-    {
-      "name": "Google Workspace Updates",
-      "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/firmen-setzen-immer-mehr-ki-ein-doch-die-kluft-zwischen-vorreitern-und-dem-rest-waechst-laut-openai/"
     }
   ]
 }
