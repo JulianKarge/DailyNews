@@ -1,154 +1,132 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-16",
-  "date": "2026-12-16",
-  "weekday": "Mittwoch",
-  "date_label": "Mittwoch, 16.12.2026",
-  "title": "Daily AI News, Mittwoch, 16.12.2026",
-  "issue": 189,
-  "dek": "Microsoft macht Plugins in Word und Excel nutzbar, Claude Enterprise bekommt einen Modellwähler namens Auto in der Beta, und OpenAI zeigt eine wachsende Nutzungslücke zwischen Unternehmen.",
-  "summary": "Alle drei Meldungen drehen sich um die Frage, wie KI im Betrieb gesteuert wird: über zentral freigegebene Erweiterungen, über automatische Modellwahl und über die Frage, wer die Werkzeuge wirklich intensiv nutzt. Für kleine Betriebe heißt das vor allem, Freigaben und Kosten im Blick zu behalten.",
-  "mood": "curious",
-  "ball_take": "Plugins, die einmal freigegeben überall laufen, gefallen mir. Ich würde trotzdem zuerst mit einem einzigen anfangen.",
-  "fact": {
-    "value": "76 %",
-    "label": "der Ausgabe-Token in ChatGPT-Enterprise-Organisationen stammen laut OpenAI im November von Agenten-Produkten wie Codex und ChatGPT Work."
-  },
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 17.12.2026",
+  "title": "Daily AI News, Donnerstag, 17.12.2026",
+  "issue": 190,
+  "dek": "Google packt den Gemini-Agenten in die Workspace-Business-Tarife, Claude for Word sammelt Änderungen an fremden Vertragsentwürfen an einer Stelle, und Microsoft Copilot bekommt Mistral Large 4 aus der EU.",
+  "summary": "Alle drei Meldungen betreffen Werkzeuge, die viele Büros schon haben: Workspace, Word und Copilot. Entscheidend ist jeweils, wer im Betrieb etwas freischalten muss und welche Bedingungen gelten.",
+  "mood": "alert",
+  "ball_take": "Bei Google heißt es: erst Haken setzen, dann loslegen. Ich würde vorher die Ausnahmen lesen.",
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-16T05:07:35Z",
+  "generated_at": "2026-12-17T05:07:39Z",
   "tags": [
-    "Microsoft",
-    "Copilot",
-    "Plugins",
-    "Word",
-    "Excel",
+    "Google",
+    "Gemini",
+    "Workspace",
+    "Administration",
     "Anthropic",
     "Claude",
-    "Enterprise",
-    "Beta",
-    "OpenAI",
-    "ChatGPT Enterprise",
-    "Studie",
-    "Agenten"
+    "Word",
+    "Verträge",
+    "Microsoft",
+    "Copilot",
+    "Mistral",
+    "EU"
   ],
   "hero": {
-    "topic": "Microsoft macht Plugins in Word und Excel nutzbar, Claude Enterprise bekommt einen Modellwähler namens Auto in der Beta, und OpenAI zeigt eine wachsende Nutzungslücke zwischen Unternehmen.",
+    "topic": "Google packt den Gemini-Agenten in die Workspace-Business-Tarife, Claude for Word sammelt Änderungen an fremden Vertragsentwürfen an einer Stelle, und Microsoft Copilot bekommt Mistral Large 4 aus der EU.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-16.svg",
-    "image_alt": "Titelbild der KI-News vom 16.12.2026: der KIFlowstate-Ball, neugierig"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17.svg",
+    "image_alt": "Titelbild der KI-News vom 17.12.2026: der KIFlowstate-Ball, wachsam"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-16.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-16.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-17.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-17.html",
   "items": [
     {
-      "title": "Copilot: Plugins aus der Registry laufen jetzt in Word und Excel",
-      "summary": "Microsoft hat am 15. Dezember 2026 gemeldet, dass die Plugin-Registry in Word und Excel allgemein verfügbar ist. Für PowerPoint läuft die Einführung noch, sie soll bis Ende Dezember abgeschlossen sein. Plugins, die schon in der Copilot-App und in Cowork genutzt werden, tauchen damit auch in Dateien dieser Office-Programme auf.",
-      "why_it_matters": "Die IT gibt Plugins von Microsoft, von Partnern oder selbst gebaute einmal frei, und die Freigabe gilt dann für alle genannten Oberflächen. Mitarbeitende fragen bei der Administration an, was sie brauchen. Welche Lizenz nötig ist und ob es Einschränkungen nach Region gibt, nennt der Beitrag nicht. Klären Sie das vor dem Start mit Ihrem Microsoft-Partner.",
+      "title": "Gemini-Agent ist in Workspace-Tarifen Business Starter bis Plus enthalten",
+      "summary": "Google hat am 16. Dezember 2026 angekündigt, dass Gemini for business in geeignete Workspace-Business-Tarife aufgenommen wird. Der Agent erledigt mehrstufige Aufgaben und arbeitet in Gmail, Docs, Drive, Kalender und Workspace Studio. Neue Kunden bekommen ihn seit dem 11. Dezember schrittweise, bestehende Kunden ab dem 16. Dezember per Opt-in des Administrators, der Ausbau läuft bis Januar 2027.",
+      "why_it_matters": "Bei bestehenden Konten bleibt der Zugang aus, bis ein Super-Administrator ihn einmalig freischaltet. Modelle von Drittanbietern und Prepaid-Guthaben bleiben standardmäßig aus. Google Vault und Datenregionen gelten zum Start nicht. Wer Kundendaten verarbeitet, sollte das vor dem Einschalten prüfen. Zur Verfügbarkeit in der EU sagt die Meldung nichts Genaues, verweist aber auf die Hilfeseite zu den Tarifen.",
       "category": "tools",
       "category_label": "Werkzeuge",
-      "published": "2026-12-15",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-16-1.svg",
+      "published": "2026-12-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17-1.svg",
       "source": {
-        "name": "Microsoft Copilot Blog",
-        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076"
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
       },
       "sources": [
         {
-          "name": "Microsoft Copilot Blog",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076"
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
         }
       ],
       "tags": [
-        "Microsoft",
-        "Copilot",
-        "Plugins",
-        "Word",
-        "Excel"
+        "Google",
+        "Gemini",
+        "Workspace",
+        "Administration"
       ],
       "confidence": "high"
     },
     {
-      "title": "Claude Enterprise: Auto wählt Modell und Aufwand pro Chat",
-      "summary": "Anthropic hat am 14. Dezember 2026 in der Beta eine Funktion namens Auto eingeführt. Sie wählt anhand der ersten Nachricht eines neuen Chats zwischen Haiku 5.5, Sonnet 5.5 und Opus 5.5 und legt auch den Rechenaufwand fest. Auto gibt es nur für Claude Enterprise, und ein Admin muss es in den Organisationseinstellungen einschalten.",
-      "why_it_matters": "Wer Auto aktiviert, überschreibt bestehende Modell- und Aufwandsgrenzen für diese drei Modelle. Jeder Chat wird zum Preis des gewählten Modells abgerechnet, die Wirkung auf die Kosten hängt laut Anthropic von der Organisation ab. Mitglieder können das Modell weiterhin selbst wechseln. Zur Verfügbarkeit in der EU sagt die Seite nichts, und welche Organisationen berechtigt sind, steht nur im Hilfe-Center.",
+      "title": "Claude for Word listet Änderungen an fremden Entwürfen gesammelt auf",
+      "summary": "Anthropic meldet im Changelog vom 16. Dezember 2026, dass Claude for Word mit der Markierung einer Gegenseite arbeiten kann. Im Modus für nachverfolgte Änderungen erscheint jede Bearbeitung von Claude als Änderung, und alle Änderungen stehen gesammelt an einer Stelle.",
+      "why_it_matters": "Für Verträge, Angebote oder Rahmenvereinbarungen mit Änderungswünschen der anderen Seite können Sie so jede Änderung einzeln annehmen oder ablehnen. Das Add-in gibt es in den Tarifen Pro, Max, Team und Enterprise. Ob es in Europa ohne Einschränkung läuft, steht in der Meldung nicht. Rechtlich heikle Texte sollte weiterhin eine Person prüfen.",
       "category": "tools",
       "category_label": "Werkzeuge",
-      "published": "2026-12-14",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-16-2.svg",
+      "published": "2026-12-16",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17-2.svg",
       "source": {
         "name": "Claude Changelog",
-        "url": "https://claude.com/changelog/auto-model-router-beta"
+        "url": "https://claude.com/changelog/claude-for-word-redlining"
       },
       "sources": [
         {
           "name": "Claude Changelog",
-          "url": "https://claude.com/changelog/auto-model-router-beta"
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.de/claude-waehlt-fuer-unternehmenskunden-das-passende-ki-modell-selbst-aus/"
+          "url": "https://claude.com/changelog/claude-for-word-redlining"
         }
       ],
       "tags": [
         "Anthropic",
         "Claude",
-        "Enterprise",
-        "Beta"
+        "Word",
+        "Verträge"
       ],
       "confidence": "high"
     },
     {
-      "title": "OpenAI: Kluft zwischen intensiven und typischen Firmen wächst",
-      "summary": "OpenAI hat am 15. Dezember 2026 eine Auswertung zu ChatGPT-Enterprise-Organisationen veröffentlicht. Die obersten zehn Prozent erzeugten im November pro aktivem Nutzer 8,1-mal so viele Ausgabe-Token wie typische Firmen, im Mai war der Faktor 4,9. Der Anteil von Agenten-Produkten an den Ausgabe-Token stieg in sechs Monaten von 38 auf 76 Prozent.",
-      "why_it_matters": "Die Zahlen stammen vom Anbieter selbst und zeigen die Nutzungstiefe, nicht den geschäftlichen Nutzen. OpenAI weist ausdrücklich darauf hin, dass Token-Menge weder Wert noch Kosten misst. Firmen aus Europa, dem Nahen Osten und Afrika sind unter den Spitzenreitern laut OpenAI unterrepräsentiert. Als Anregung taugt die Studie, etwa um zu prüfen, ob Ihr Team Agenten bisher kaum nutzt.",
-      "category": "study",
-      "category_label": "Studien und Zahlen",
+      "title": "Mistral Large 4 kommt in Copilot, Datenverarbeitung bleibt in der EU",
+      "summary": "Microsoft hat am 15. Dezember 2026 angekündigt, dass Mistral Large 4 über Copilot Cowork zunächst für Kunden im Frontier-Programm ausgerollt wird. Außerdem kommen Grok-Modelle in Copilot Chat, Cowork, Word, Excel, PowerPoint und Copilot Studio nun für mehr Organisationen.",
+      "why_it_matters": "Für Kunden in EU und EFTA verarbeitet Mistral Daten und Antworten nach Microsoft-Angaben innerhalb von EU und EFTA, als eigenständiger Auftragsverarbeiter mit eigenen Bedingungen. Beide Modelle werden nutzungsabhängig über Copilot Credits abgerechnet. Administratoren entscheiden im Microsoft 365 Admin Center, wer sie nutzen darf. Die Verfügbarkeit kann je nach Region und Organisation abweichen.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
       "published": "2026-12-15",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-16-3.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17-3.svg",
       "source": {
-        "name": "OpenAI Signals",
-        "url": "https://openai.com/signals/enterprise-data/"
+        "name": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112"
       },
       "sources": [
         {
-          "name": "OpenAI Signals",
-          "url": "https://openai.com/signals/enterprise-data/"
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.de/firmen-setzen-immer-mehr-ki-ein-doch-die-kluft-zwischen-vorreitern-und-dem-rest-waechst-laut-openai/"
+          "name": "Microsoft Copilot Blog",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112"
         }
       ],
       "tags": [
-        "OpenAI",
-        "ChatGPT Enterprise",
-        "Studie",
-        "Agenten"
+        "Microsoft",
+        "Copilot",
+        "Mistral",
+        "EU"
       ],
       "confidence": "high"
     }
   ],
   "sources": [
     {
-      "name": "Microsoft Copilot Blog",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076"
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
     },
     {
       "name": "Claude Changelog",
-      "url": "https://claude.com/changelog/auto-model-router-beta"
+      "url": "https://claude.com/changelog/claude-for-word-redlining"
     },
     {
-      "name": "The Decoder",
-      "url": "https://the-decoder.de/claude-waehlt-fuer-unternehmenskunden-das-passende-ki-modell-selbst-aus/"
-    },
-    {
-      "name": "OpenAI Signals",
-      "url": "https://openai.com/signals/enterprise-data/"
-    },
-    {
-      "name": "The Decoder",
-      "url": "https://the-decoder.de/firmen-setzen-immer-mehr-ki-ein-doch-die-kluft-zwischen-vorreitern-und-dem-rest-waechst-laut-openai/"
+      "name": "Microsoft Copilot Blog",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112"
     }
   ]
 }

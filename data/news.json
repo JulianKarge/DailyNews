@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-17",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 17.12.2026",
+    "title": "Daily AI News, Donnerstag, 17.12.2026",
+    "summary": "Google packt den Gemini-Agenten in die Workspace-Business-Tarife, Claude for Word sammelt Änderungen an fremden Vertragsentwürfen an einer Stelle, und Microsoft Copilot bekommt Mistral Large 4 aus der EU.",
+    "file": "pages/2026-12-17.html",
+    "markdownFile": "news/2026-12-17.md",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Workspace",
+      "Administration",
+      "Anthropic",
+      "Claude",
+      "Word",
+      "Verträge",
+      "Microsoft",
+      "Copilot",
+      "Mistral",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+      },
+      {
+        "label": "Claude Changelog",
+        "url": "https://claude.com/changelog/claude-for-word-redlining"
+      },
+      {
+        "label": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "weekday": "Mittwoch",
     "dateLabel": "Mittwoch, 16.12.2026",

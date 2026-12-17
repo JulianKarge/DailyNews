@@ -4,11 +4,54 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-16T05:07:35Z",
-  "count": 189,
-  "latest_date": "2026-12-16",
+  "updated_at": "2026-12-17T05:07:39Z",
+  "count": 190,
+  "latest_date": "2026-12-17",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "weekday": "Donnerstag",
+      "date_label": "Donnerstag, 17.12.2026",
+      "title": "Daily AI News, Donnerstag, 17.12.2026",
+      "dek": "Google packt den Gemini-Agenten in die Workspace-Business-Tarife, Claude for Word sammelt Änderungen an fremden Vertragsentwürfen an einer Stelle, und Microsoft Copilot bekommt Mistral Large 4 aus der EU.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Workspace",
+        "Administration",
+        "Anthropic",
+        "Claude",
+        "Word",
+        "Verträge",
+        "Microsoft",
+        "Copilot",
+        "Mistral",
+        "EU"
+      ],
+      "hero": {
+        "topic": "Google packt den Gemini-Agenten in die Workspace-Business-Tarife, Claude for Word sammelt Änderungen an fremden Vertragsentwürfen an einer Stelle, und Microsoft Copilot bekommt Mistral Large 4 aus der EU.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17.svg",
+        "image_alt": "Titelbild der KI-News vom 17.12.2026: der KIFlowstate-Ball, wachsam"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-17.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-17.html",
+      "item_count": 3,
+      "source_count": 3,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17.svg",
+      "mood": "alert",
+      "ball_take": "Bei Google heißt es: erst Haken setzen, dann loslegen. Ich würde vorher die Ausnahmen lesen.",
+      "issue": 190,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "models"
+      ]
+    },
     {
       "id": "2026-12-16",
       "date": "2026-12-16",
