@@ -1,132 +1,142 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-17",
-  "date": "2026-12-17",
-  "weekday": "Donnerstag",
-  "date_label": "Donnerstag, 17.12.2026",
-  "title": "Daily AI News, Donnerstag, 17.12.2026",
-  "issue": 190,
-  "dek": "Google packt den Gemini-Agenten in die Workspace-Business-Tarife, Claude for Word sammelt Änderungen an fremden Vertragsentwürfen an einer Stelle, und Microsoft Copilot bekommt Mistral Large 4 aus der EU.",
-  "summary": "Alle drei Meldungen betreffen Werkzeuge, die viele Büros schon haben: Workspace, Word und Copilot. Entscheidend ist jeweils, wer im Betrieb etwas freischalten muss und welche Bedingungen gelten.",
-  "mood": "alert",
-  "ball_take": "Bei Google heißt es: erst Haken setzen, dann loslegen. Ich würde vorher die Ausnahmen lesen.",
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 18.12.2026",
+  "title": "Daily AI News, Freitag, 18.12.2026",
+  "issue": 191,
+  "dek": "Claude Sheets verlässt die Beta für alle Tarife, Claude diktiert per Tastenkürzel in fast jede Anwendung, und Microsoft bringt GPT-6.3 Astra in Copilot.",
+  "summary": "Drei Werkzeuge, die den Büroalltag betreffen: Tabellen, Diktat und die Modellauswahl in Copilot. Bei allen dreien lohnt der Blick auf Tarif, Freigabe und Kosten, bevor das Team sie nutzt.",
+  "mood": "happy",
+  "ball_take": "Diktieren statt tippen klingt gut. Ich würde es erst mit einer Mail testen, die nicht an den Chef geht.",
+  "fact": {
+    "value": "60 Sprachen",
+    "label": "unterstützt das Diktat in Claude laut Anthropic jetzt, vorher waren es 23."
+  },
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-17T05:07:39Z",
+  "generated_at": "2026-12-18T05:07:25Z",
   "tags": [
-    "Google",
-    "Gemini",
-    "Workspace",
-    "Administration",
-    "Anthropic",
     "Claude",
-    "Word",
-    "Verträge",
+    "Anthropic",
+    "Tabellen",
+    "Enterprise",
+    "Diktat",
+    "Beta",
     "Microsoft",
     "Copilot",
-    "Mistral",
-    "EU"
+    "OpenAI",
+    "Kosten"
   ],
   "hero": {
-    "topic": "Google packt den Gemini-Agenten in die Workspace-Business-Tarife, Claude for Word sammelt Änderungen an fremden Vertragsentwürfen an einer Stelle, und Microsoft Copilot bekommt Mistral Large 4 aus der EU.",
+    "topic": "Claude Sheets verlässt die Beta für alle Tarife, Claude diktiert per Tastenkürzel in fast jede Anwendung, und Microsoft bringt GPT-6.3 Astra in Copilot.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17.svg",
-    "image_alt": "Titelbild der KI-News vom 17.12.2026: der KIFlowstate-Ball, wachsam"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18.svg",
+    "image_alt": "Titelbild der KI-News vom 18.12.2026: der KIFlowstate-Ball, gut gelaunt"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-17.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-17.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-18.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-18.html",
   "items": [
     {
-      "title": "Gemini-Agent ist in Workspace-Tarifen Business Starter bis Plus enthalten",
-      "summary": "Google hat am 16. Dezember 2026 angekündigt, dass Gemini for business in geeignete Workspace-Business-Tarife aufgenommen wird. Der Agent erledigt mehrstufige Aufgaben und arbeitet in Gmail, Docs, Drive, Kalender und Workspace Studio. Neue Kunden bekommen ihn seit dem 11. Dezember schrittweise, bestehende Kunden ab dem 16. Dezember per Opt-in des Administrators, der Ausbau läuft bis Januar 2027.",
-      "why_it_matters": "Bei bestehenden Konten bleibt der Zugang aus, bis ein Super-Administrator ihn einmalig freischaltet. Modelle von Drittanbietern und Prepaid-Guthaben bleiben standardmäßig aus. Google Vault und Datenregionen gelten zum Start nicht. Wer Kundendaten verarbeitet, sollte das vor dem Einschalten prüfen. Zur Verfügbarkeit in der EU sagt die Meldung nichts Genaues, verweist aber auf die Hilfeseite zu den Tarifen.",
+      "title": "Claude Sheets ist für alle Tarife verfügbar, auch Free",
+      "summary": "Anthropic hat Claude Sheets am 17. Dezember 2026 aus der Beta genommen. Im Chat erstellt Claude eine Tabelle mit Reitern und Formeln, die Sie und Ihr Team gemeinsam mit Claude weiterbearbeiten. Neu sind unter anderem Reiter, die aus einem Konnektor befüllt und per Klick aktualisiert werden, sowie Pivot-Tabellen und Filteransichten.",
+      "why_it_matters": "Sie können eine Kalkulation oder einen Tracker ausprobieren, ohne einen Tarif zu wechseln, denn die Funktion wird laut Anthropic für alle Tarife ausgerollt. In Enterprise-Tarifen schaltet sie sich am 6. Januar von selbst ein, wenn die Organisation keine Einstellung gewählt hat. Admins sollten also vorher entscheiden. Zur Verfügbarkeit in der EU macht die Seite keine Angabe.",
       "category": "tools",
       "category_label": "Werkzeuge",
-      "published": "2026-12-16",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17-1.svg",
+      "published": "2026-12-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18-1.svg",
       "source": {
-        "name": "Google Workspace Updates",
-        "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        "name": "Claude Release Notes",
+        "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
       },
       "sources": [
         {
-          "name": "Google Workspace Updates",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+          "name": "Claude Release Notes",
+          "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
         }
       ],
       "tags": [
-        "Google",
-        "Gemini",
-        "Workspace",
-        "Administration"
-      ],
-      "confidence": "high"
-    },
-    {
-      "title": "Claude for Word listet Änderungen an fremden Entwürfen gesammelt auf",
-      "summary": "Anthropic meldet im Changelog vom 16. Dezember 2026, dass Claude for Word mit der Markierung einer Gegenseite arbeiten kann. Im Modus für nachverfolgte Änderungen erscheint jede Bearbeitung von Claude als Änderung, und alle Änderungen stehen gesammelt an einer Stelle.",
-      "why_it_matters": "Für Verträge, Angebote oder Rahmenvereinbarungen mit Änderungswünschen der anderen Seite können Sie so jede Änderung einzeln annehmen oder ablehnen. Das Add-in gibt es in den Tarifen Pro, Max, Team und Enterprise. Ob es in Europa ohne Einschränkung läuft, steht in der Meldung nicht. Rechtlich heikle Texte sollte weiterhin eine Person prüfen.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-16",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17-2.svg",
-      "source": {
-        "name": "Claude Changelog",
-        "url": "https://claude.com/changelog/claude-for-word-redlining"
-      },
-      "sources": [
-        {
-          "name": "Claude Changelog",
-          "url": "https://claude.com/changelog/claude-for-word-redlining"
-        }
-      ],
-      "tags": [
-        "Anthropic",
         "Claude",
-        "Word",
-        "Verträge"
+        "Anthropic",
+        "Tabellen",
+        "Enterprise"
       ],
       "confidence": "high"
     },
     {
-      "title": "Mistral Large 4 kommt in Copilot, Datenverarbeitung bleibt in der EU",
-      "summary": "Microsoft hat am 15. Dezember 2026 angekündigt, dass Mistral Large 4 über Copilot Cowork zunächst für Kunden im Frontier-Programm ausgerollt wird. Außerdem kommen Grok-Modelle in Copilot Chat, Cowork, Word, Excel, PowerPoint und Copilot Studio nun für mehr Organisationen.",
-      "why_it_matters": "Für Kunden in EU und EFTA verarbeitet Mistral Daten und Antworten nach Microsoft-Angaben innerhalb von EU und EFTA, als eigenständiger Auftragsverarbeiter mit eigenen Bedingungen. Beide Modelle werden nutzungsabhängig über Copilot Credits abgerechnet. Administratoren entscheiden im Microsoft 365 Admin Center, wer sie nutzen darf. Die Verfügbarkeit kann je nach Region und Organisation abweichen.",
+      "title": "Claude diktiert per Tastenkürzel in fast jede Anwendung",
+      "summary": "Anthropic hat am 17. Dezember 2026 Quick Write als Beta in der Claude-Desktop-App für Mac, Windows und Linux vorgestellt. Per Kürzel diktieren Sie in fast jedes Programm, Claude bereinigt den Text, ein zweites Kürzel entwirft Antworten oder überarbeitet markierten Text. Das Diktat unterstützt jetzt 60 statt 23 Sprachen, der Sprachmodus 50 statt 15. Sprachen außer Englisch sind noch in der Beta.",
+      "why_it_matters": "Quick Write gibt es in Free, Pro, Max und Ultra, in Team und Enterprise noch nicht. Ein Betrieb mit Team-Tarif kann es also nicht flächendeckend einsetzen. Auf verwalteten Rechnern muss die IT es unter Umständen erlauben. Anthropic speichert kein Audio, aber die Anfragen und bereinigten Diktate als Text. Prüfen Sie das, bevor Sie Kundendaten diktieren.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18-2.svg",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
+        }
+      ],
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Diktat",
+        "Beta"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "GPT-6.3 Astra ist in Microsoft Copilot wählbar",
+      "summary": "Microsoft hat am 17. Dezember 2026 gemeldet, dass OpenAIs Modell GPT-6.3 Astra in Copilot verfügbar ist. Es läuft für berechtigte Nutzer in Copilot Cowork, Word, Excel und PowerPoint. In Copilot Chat kommt es über das Frontier-Programm, der Rollout läuft noch.",
+      "why_it_matters": "Astra wird nutzungsbasiert abgerechnet, es kann also zusätzliche Kosten verursachen. Welche Modelle verfügbar sind und wer sie nutzen darf, entscheiden die IT-Admins im Microsoft 365 Admin Center, auch die Ausgaben lassen sich dort steuern. Welche Lizenz nötig ist und ob die Datenverarbeitung in der EU bleibt, nennt der Beitrag nicht. Die Verfügbarkeit kann je nach Region und Organisation abweichen.",
       "category": "models",
       "category_label": "Modelle und Agenten",
-      "published": "2026-12-15",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-17-3.svg",
+      "published": "2026-12-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18-3.svg",
       "source": {
         "name": "Microsoft Copilot Blog",
-        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112"
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
       },
       "sources": [
         {
           "name": "Microsoft Copilot Blog",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112"
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
         }
       ],
       "tags": [
         "Microsoft",
         "Copilot",
-        "Mistral",
-        "EU"
+        "OpenAI",
+        "Kosten"
       ],
       "confidence": "high"
     }
   ],
   "sources": [
     {
-      "name": "Google Workspace Updates",
-      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+      "name": "Claude Release Notes",
+      "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
     },
     {
-      "name": "Claude Changelog",
-      "url": "https://claude.com/changelog/claude-for-word-redlining"
+      "name": "Anthropic",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
     },
     {
       "name": "Microsoft Copilot Blog",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112"
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
     }
   ]
 }

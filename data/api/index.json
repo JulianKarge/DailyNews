@@ -4,11 +4,52 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-17T05:07:39Z",
-  "count": 190,
-  "latest_date": "2026-12-17",
+  "updated_at": "2026-12-18T05:07:25Z",
+  "count": 191,
+  "latest_date": "2026-12-18",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "weekday": "Freitag",
+      "date_label": "Freitag, 18.12.2026",
+      "title": "Daily AI News, Freitag, 18.12.2026",
+      "dek": "Claude Sheets verlässt die Beta für alle Tarife, Claude diktiert per Tastenkürzel in fast jede Anwendung, und Microsoft bringt GPT-6.3 Astra in Copilot.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Tabellen",
+        "Enterprise",
+        "Diktat",
+        "Beta",
+        "Microsoft",
+        "Copilot",
+        "OpenAI",
+        "Kosten"
+      ],
+      "hero": {
+        "topic": "Claude Sheets verlässt die Beta für alle Tarife, Claude diktiert per Tastenkürzel in fast jede Anwendung, und Microsoft bringt GPT-6.3 Astra in Copilot.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18.svg",
+        "image_alt": "Titelbild der KI-News vom 18.12.2026: der KIFlowstate-Ball, gut gelaunt"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-18.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-18.html",
+      "item_count": 3,
+      "source_count": 4,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18.svg",
+      "mood": "happy",
+      "ball_take": "Diktieren statt tippen klingt gut. Ich würde es erst mit einer Mail testen, die nicht an den Chef geht.",
+      "issue": 191,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "models"
+      ]
+    },
     {
       "id": "2026-12-17",
       "date": "2026-12-17",

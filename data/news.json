@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-18",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 18.12.2026",
+    "title": "Daily AI News, Freitag, 18.12.2026",
+    "summary": "Claude Sheets verlässt die Beta für alle Tarife, Claude diktiert per Tastenkürzel in fast jede Anwendung, und Microsoft bringt GPT-6.3 Astra in Copilot.",
+    "file": "pages/2026-12-18.html",
+    "markdownFile": "news/2026-12-18.md",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Tabellen",
+      "Enterprise",
+      "Diktat",
+      "Beta",
+      "Microsoft",
+      "Copilot",
+      "OpenAI",
+      "Kosten"
+    ],
+    "sources": [
+      {
+        "label": "Claude Release Notes",
+        "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+      },
+      {
+        "label": "Anthropic",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
+      },
+      {
+        "label": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "weekday": "Donnerstag",
     "dateLabel": "Donnerstag, 17.12.2026",

@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 18.12.2026",
+  "title": "Daily AI News, Freitag, 18.12.2026",
+  "issue": 191,
+  "dek": "Claude Sheets verlässt die Beta für alle Tarife, Claude diktiert per Tastenkürzel in fast jede Anwendung, und Microsoft bringt GPT-6.3 Astra in Copilot.",
+  "summary": "Drei Werkzeuge, die den Büroalltag betreffen: Tabellen, Diktat und die Modellauswahl in Copilot. Bei allen dreien lohnt der Blick auf Tarif, Freigabe und Kosten, bevor das Team sie nutzt.",
+  "mood": "happy",
+  "ball_take": "Diktieren statt tippen klingt gut. Ich würde es erst mit einer Mail testen, die nicht an den Chef geht.",
+  "fact": {
+    "value": "60 Sprachen",
+    "label": "unterstützt das Diktat in Claude laut Anthropic jetzt, vorher waren es 23."
+  },
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-18T05:07:25Z",
+  "tags": [
+    "Claude",
+    "Anthropic",
+    "Tabellen",
+    "Enterprise",
+    "Diktat",
+    "Beta",
+    "Microsoft",
+    "Copilot",
+    "OpenAI",
+    "Kosten"
+  ],
+  "hero": {
+    "topic": "Claude Sheets verlässt die Beta für alle Tarife, Claude diktiert per Tastenkürzel in fast jede Anwendung, und Microsoft bringt GPT-6.3 Astra in Copilot.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18.svg",
+    "image_alt": "Titelbild der KI-News vom 18.12.2026: der KIFlowstate-Ball, gut gelaunt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-18.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-18.html",
+  "items": [
+    {
+      "title": "Claude Sheets ist für alle Tarife verfügbar, auch Free",
+      "summary": "Anthropic hat Claude Sheets am 17. Dezember 2026 aus der Beta genommen. Im Chat erstellt Claude eine Tabelle mit Reitern und Formeln, die Sie und Ihr Team gemeinsam mit Claude weiterbearbeiten. Neu sind unter anderem Reiter, die aus einem Konnektor befüllt und per Klick aktualisiert werden, sowie Pivot-Tabellen und Filteransichten.",
+      "why_it_matters": "Sie können eine Kalkulation oder einen Tracker ausprobieren, ohne einen Tarif zu wechseln, denn die Funktion wird laut Anthropic für alle Tarife ausgerollt. In Enterprise-Tarifen schaltet sie sich am 6. Januar von selbst ein, wenn die Organisation keine Einstellung gewählt hat. Admins sollten also vorher entscheiden. Zur Verfügbarkeit in der EU macht die Seite keine Angabe.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18-1.svg",
+      "source": {
+        "name": "Claude Release Notes",
+        "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+      },
+      "sources": [
+        {
+          "name": "Claude Release Notes",
+          "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+        }
+      ],
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Tabellen",
+        "Enterprise"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude diktiert per Tastenkürzel in fast jede Anwendung",
+      "summary": "Anthropic hat am 17. Dezember 2026 Quick Write als Beta in der Claude-Desktop-App für Mac, Windows und Linux vorgestellt. Per Kürzel diktieren Sie in fast jedes Programm, Claude bereinigt den Text, ein zweites Kürzel entwirft Antworten oder überarbeitet markierten Text. Das Diktat unterstützt jetzt 60 statt 23 Sprachen, der Sprachmodus 50 statt 15. Sprachen außer Englisch sind noch in der Beta.",
+      "why_it_matters": "Quick Write gibt es in Free, Pro, Max und Ultra, in Team und Enterprise noch nicht. Ein Betrieb mit Team-Tarif kann es also nicht flächendeckend einsetzen. Auf verwalteten Rechnern muss die IT es unter Umständen erlauben. Anthropic speichert kein Audio, aber die Anfragen und bereinigten Diktate als Text. Prüfen Sie das, bevor Sie Kundendaten diktieren.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18-2.svg",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
+        }
+      ],
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Diktat",
+        "Beta"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "GPT-6.3 Astra ist in Microsoft Copilot wählbar",
+      "summary": "Microsoft hat am 17. Dezember 2026 gemeldet, dass OpenAIs Modell GPT-6.3 Astra in Copilot verfügbar ist. Es läuft für berechtigte Nutzer in Copilot Cowork, Word, Excel und PowerPoint. In Copilot Chat kommt es über das Frontier-Programm, der Rollout läuft noch.",
+      "why_it_matters": "Astra wird nutzungsbasiert abgerechnet, es kann also zusätzliche Kosten verursachen. Welche Modelle verfügbar sind und wer sie nutzen darf, entscheiden die IT-Admins im Microsoft 365 Admin Center, auch die Ausgaben lassen sich dort steuern. Welche Lizenz nötig ist und ob die Datenverarbeitung in der EU bleibt, nennt der Beitrag nicht. Die Verfügbarkeit kann je nach Region und Organisation abweichen.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-12-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18-3.svg",
+      "source": {
+        "name": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Copilot Blog",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "OpenAI",
+        "Kosten"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude Release Notes",
+      "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
+    },
+    {
+      "name": "Microsoft Copilot Blog",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+    }
+  ]
+}
