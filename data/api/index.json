@@ -4,11 +4,54 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-18T05:07:25Z",
-  "count": 191,
-  "latest_date": "2026-12-18",
+  "updated_at": "2026-12-19T05:07:20Z",
+  "count": 192,
+  "latest_date": "2026-12-19",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "weekday": "Samstag",
+      "date_label": "Samstag, 19.12.2026",
+      "title": "Daily AI News, Samstag, 19.12.2026",
+      "dek": "Google bringt sein Modell Gemini Helium in Workspace, ChatGPT Voice bekommt Live-Video und Bildschirmfreigabe, und Mistral zeigt zwei offene Vorschau-Modelle aus Europa.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Workspace",
+        "Modell",
+        "OpenAI",
+        "ChatGPT",
+        "Voice",
+        "Video",
+        "Mistral",
+        "Open Weights",
+        "Europa",
+        "Vorschau"
+      ],
+      "hero": {
+        "topic": "Google bringt sein Modell Gemini Helium in Workspace, ChatGPT Voice bekommt Live-Video und Bildschirmfreigabe, und Mistral zeigt zwei offene Vorschau-Modelle aus Europa.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19.svg",
+        "image_alt": "Titelbild der KI-News vom 19.12.2026: der KIFlowstate-Ball, entspannt"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-19.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-19.html",
+      "item_count": 3,
+      "source_count": 4,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19.svg",
+      "mood": "calm",
+      "ball_take": "Neue Modelle kommen im Wochentakt. Ich warte bei Vorschauen gern, bis jemand außer dem Hersteller nachgemessen hat.",
+      "issue": 192,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "models"
+      ]
+    },
     {
       "id": "2026-12-18",
       "date": "2026-12-18",

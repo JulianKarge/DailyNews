@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-19",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 19.12.2026",
+    "title": "Daily AI News, Samstag, 19.12.2026",
+    "summary": "Google bringt sein Modell Gemini Helium in Workspace, ChatGPT Voice bekommt Live-Video und Bildschirmfreigabe, und Mistral zeigt zwei offene Vorschau-Modelle aus Europa.",
+    "file": "pages/2026-12-19.html",
+    "markdownFile": "news/2026-12-19.md",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Workspace",
+      "Modell",
+      "OpenAI",
+      "ChatGPT",
+      "Voice",
+      "Video",
+      "Mistral",
+      "Open Weights",
+      "Europa",
+      "Vorschau"
+    ],
+    "sources": [
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      },
+      {
+        "label": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-5/"
+      },
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "weekday": "Freitag",
     "dateLabel": "Freitag, 18.12.2026",

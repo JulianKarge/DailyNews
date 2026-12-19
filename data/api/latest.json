@@ -1,142 +1,144 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-18",
-  "date": "2026-12-18",
-  "weekday": "Freitag",
-  "date_label": "Freitag, 18.12.2026",
-  "title": "Daily AI News, Freitag, 18.12.2026",
-  "issue": 191,
-  "dek": "Claude Sheets verlässt die Beta für alle Tarife, Claude diktiert per Tastenkürzel in fast jede Anwendung, und Microsoft bringt GPT-6.3 Astra in Copilot.",
-  "summary": "Drei Werkzeuge, die den Büroalltag betreffen: Tabellen, Diktat und die Modellauswahl in Copilot. Bei allen dreien lohnt der Blick auf Tarif, Freigabe und Kosten, bevor das Team sie nutzt.",
-  "mood": "happy",
-  "ball_take": "Diktieren statt tippen klingt gut. Ich würde es erst mit einer Mail testen, die nicht an den Chef geht.",
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 19.12.2026",
+  "title": "Daily AI News, Samstag, 19.12.2026",
+  "issue": 192,
+  "dek": "Google bringt sein Modell Gemini Helium in Workspace, ChatGPT Voice bekommt Live-Video und Bildschirmfreigabe, und Mistral zeigt zwei offene Vorschau-Modelle aus Europa.",
+  "summary": "Alle drei Meldungen betreffen Modelle, die unter vertrauten Oberflächen ausgetauscht werden. Bei jeder lohnt sich der Blick auf Tarif, Status und Datenverarbeitung, bevor das Team sie im Alltag nutzt.",
+  "mood": "calm",
+  "ball_take": "Neue Modelle kommen im Wochentakt. Ich warte bei Vorschauen gern, bis jemand außer dem Hersteller nachgemessen hat.",
   "fact": {
-    "value": "60 Sprachen",
-    "label": "unterstützt das Diktat in Claude laut Anthropic jetzt, vorher waren es 23."
+    "value": "$0.21",
+    "label": "pro Million Eingabe-Tokens kostet Mistral 5 Flash laut Mistral in der API."
   },
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-18T05:07:25Z",
+  "generated_at": "2026-12-19T05:07:20Z",
   "tags": [
-    "Claude",
-    "Anthropic",
-    "Tabellen",
-    "Enterprise",
-    "Diktat",
-    "Beta",
-    "Microsoft",
-    "Copilot",
+    "Google",
+    "Gemini",
+    "Workspace",
+    "Modell",
     "OpenAI",
-    "Kosten"
+    "ChatGPT",
+    "Voice",
+    "Video",
+    "Mistral",
+    "Open Weights",
+    "Europa",
+    "Vorschau"
   ],
   "hero": {
-    "topic": "Claude Sheets verlässt die Beta für alle Tarife, Claude diktiert per Tastenkürzel in fast jede Anwendung, und Microsoft bringt GPT-6.3 Astra in Copilot.",
+    "topic": "Google bringt sein Modell Gemini Helium in Workspace, ChatGPT Voice bekommt Live-Video und Bildschirmfreigabe, und Mistral zeigt zwei offene Vorschau-Modelle aus Europa.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18.svg",
-    "image_alt": "Titelbild der KI-News vom 18.12.2026: der KIFlowstate-Ball, gut gelaunt"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19.svg",
+    "image_alt": "Titelbild der KI-News vom 19.12.2026: der KIFlowstate-Ball, entspannt"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-18.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-18.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-19.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-19.html",
   "items": [
     {
-      "title": "Claude Sheets ist für alle Tarife verfügbar, auch Free",
-      "summary": "Anthropic hat Claude Sheets am 17. Dezember 2026 aus der Beta genommen. Im Chat erstellt Claude eine Tabelle mit Reitern und Formeln, die Sie und Ihr Team gemeinsam mit Claude weiterbearbeiten. Neu sind unter anderem Reiter, die aus einem Konnektor befüllt und per Klick aktualisiert werden, sowie Pivot-Tabellen und Filteransichten.",
-      "why_it_matters": "Sie können eine Kalkulation oder einen Tracker ausprobieren, ohne einen Tarif zu wechseln, denn die Funktion wird laut Anthropic für alle Tarife ausgerollt. In Enterprise-Tarifen schaltet sie sich am 6. Januar von selbst ein, wenn die Organisation keine Einstellung gewählt hat. Admins sollten also vorher entscheiden. Zur Verfügbarkeit in der EU macht die Seite keine Angabe.",
+      "title": "Gemini Helium kommt in die Gemini-App und in Workspace-Funktionen",
+      "summary": "Google hat am 18. Dezember sein neues Modell Gemini Helium für Workspace-Kunden angekündigt. In der Gemini-App ist es nach Angaben von Google ab sofort verfügbar, ausgewählte Funktionen in Docs, Sheets, Slides und Apps Script folgen in einem erweiterten Rollout, der länger als 15 Tage dauern kann.",
+      "why_it_matters": "Die Ankündigung nennt die Tarife Business Starter, Standard und Plus sowie weitere Editionen. Preis und Status wie Beta oder allgemein verfügbar nennt Google nicht, und zu Ländern steht nur \"unterstützte Märkte und Sprachen\". Ob Helium in Deutschland sofort sichtbar ist, sollten Sie also selbst prüfen. Administratoren steuern es über die bestehenden Gemini-Einstellungen in der Admin-Konsole.",
       "category": "tools",
       "category_label": "Werkzeuge",
-      "published": "2026-12-17",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18-1.svg",
+      "published": "2026-12-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19-1.svg",
       "source": {
-        "name": "Claude Release Notes",
-        "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
       },
       "sources": [
         {
-          "name": "Claude Release Notes",
-          "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
         }
       ],
       "tags": [
-        "Claude",
-        "Anthropic",
-        "Tabellen",
-        "Enterprise"
+        "Google",
+        "Gemini",
+        "Workspace",
+        "Modell"
       ],
       "confidence": "high"
     },
     {
-      "title": "Claude diktiert per Tastenkürzel in fast jede Anwendung",
-      "summary": "Anthropic hat am 17. Dezember 2026 Quick Write als Beta in der Claude-Desktop-App für Mac, Windows und Linux vorgestellt. Per Kürzel diktieren Sie in fast jedes Programm, Claude bereinigt den Text, ein zweites Kürzel entwirft Antworten oder überarbeitet markierten Text. Das Diktat unterstützt jetzt 60 statt 23 Sprachen, der Sprachmodus 50 statt 15. Sprachen außer Englisch sind noch in der Beta.",
-      "why_it_matters": "Quick Write gibt es in Free, Pro, Max und Ultra, in Team und Enterprise noch nicht. Ein Betrieb mit Team-Tarif kann es also nicht flächendeckend einsetzen. Auf verwalteten Rechnern muss die IT es unter Umständen erlauben. Anthropic speichert kein Audio, aber die Anfragen und bereinigten Diktate als Text. Prüfen Sie das, bevor Sie Kundendaten diktieren.",
+      "title": "ChatGPT Voice zeigt Live-Video und teilt den Bildschirm",
+      "summary": "OpenAI hat am 18. Dezember GPT-Live-1.2 vorgestellt, ein Sprachmodell, das gleichzeitig zuhören, sprechen und über die Kamera sehen kann. In ChatGPT gibt es dazu Live-Video und Bildschirmfreigabe im Sprachmodus auf iOS und Android, außerdem 15 neue Stimmen.",
+      "why_it_matters": "In den Tarifen Plus, Pro, Business und Enterprise ist GPT-Live-1.2 das Standard-Sprachmodell, mit Live-Video und Bildschirmfreigabe. Für Free und Go nennt OpenAI ein anderes Standardmodell und sagt nicht, ob Video dabei ist. Zur Verfügbarkeit in einzelnen Ländern wie Deutschland macht die Quelle keine Angabe. Wer Kamera oder Bildschirm teilt, gibt auch Kundendaten preis: Regeln dafür sollten vorher stehen.",
       "category": "tools",
       "category_label": "Werkzeuge",
-      "published": "2026-12-17",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18-2.svg",
+      "published": "2026-12-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19-2.svg",
       "source": {
-        "name": "Anthropic",
-        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
       },
       "sources": [
         {
-          "name": "Anthropic",
-          "url": "https://claude.com/resources/articles/talk-instead-of-type"
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
         }
       ],
       "tags": [
-        "Claude",
-        "Anthropic",
-        "Diktat",
-        "Beta"
+        "OpenAI",
+        "ChatGPT",
+        "Voice",
+        "Video"
       ],
       "confidence": "high"
     },
     {
-      "title": "GPT-6.3 Astra ist in Microsoft Copilot wählbar",
-      "summary": "Microsoft hat am 17. Dezember 2026 gemeldet, dass OpenAIs Modell GPT-6.3 Astra in Copilot verfügbar ist. Es läuft für berechtigte Nutzer in Copilot Cowork, Word, Excel und PowerPoint. In Copilot Chat kommt es über das Frontier-Programm, der Rollout läuft noch.",
-      "why_it_matters": "Astra wird nutzungsbasiert abgerechnet, es kann also zusätzliche Kosten verursachen. Welche Modelle verfügbar sind und wer sie nutzen darf, entscheiden die IT-Admins im Microsoft 365 Admin Center, auch die Ausgaben lassen sich dort steuern. Welche Lizenz nötig ist und ob die Datenverarbeitung in der EU bleibt, nennt der Beitrag nicht. Die Verfügbarkeit kann je nach Region und Organisation abweichen.",
+      "title": "Mistral 5 Nano und Flash: offene Vorschau-Modelle aus Europa",
+      "summary": "Mistral hat am 17. Dezember zwei Vorschau-Modelle veröffentlicht, entwickelt mit NVIDIA: Nano und das größere Flash. Die Gewichte sind offen herunterladbar, außerdem laufen beide über die API von Mistral. Die Leistungsangaben stammen von Mistral selbst. Heise nennt die Modelle beeindruckend, fand beim Test aber auch klare Fehler.",
+      "why_it_matters": "Interessant ist das vor allem für Betriebe, die Modelle auf eigener Hardware betreiben wollen: Nano läuft laut Mistral auf einer einzelnen NVIDIA-Hopper-Grafikkarte. Die Lizenz ist frei, solange man mit den Modellen keine nennenswerten Einnahmen erzielt oder ein großes Unternehmen ist. Wo die API gehostet wird, sagt Mistral nicht. Für den Alltag im Büro ist das noch ein Beobachtungsthema.",
       "category": "models",
       "category_label": "Modelle und Agenten",
       "published": "2026-12-17",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-18-3.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19-3.svg",
       "source": {
-        "name": "Microsoft Copilot Blog",
-        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-5/"
       },
       "sources": [
         {
-          "name": "Microsoft Copilot Blog",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html"
         }
       ],
       "tags": [
-        "Microsoft",
-        "Copilot",
-        "OpenAI",
-        "Kosten"
+        "Mistral",
+        "Open Weights",
+        "Europa",
+        "Vorschau"
       ],
       "confidence": "high"
     }
   ],
   "sources": [
     {
-      "name": "Claude Release Notes",
-      "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
     },
     {
-      "name": "Anthropic",
-      "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
-      "name": "The Decoder",
-      "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/"
     },
     {
-      "name": "Microsoft Copilot Blog",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+      "name": "heise online",
+      "url": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html"
     }
   ]
 }
