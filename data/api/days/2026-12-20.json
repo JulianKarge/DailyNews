@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 20.12.2026",
+  "title": "Daily AI News, Sonntag, 20.12.2026",
+  "issue": 193,
+  "dek": "ChatGPT Business meldet Mitarbeitende bei Arbeitswerkzeugen automatisch an, der BGH legt dem EuGH die Frage zu Fotos in KI-Trainingsdaten vor, und Google Chat sammelt KI-Agenten in einem eigenen Bereich.",
+  "summary": "Heute geht es um Ordnung und Zuständigkeit: Wer darf sich wo anmelden, wer darf Daten fürs Training nutzen und wo finden Teams ihre Agenten. In allen drei Fällen lohnt der Blick in die Einstellungen oder die Spielregeln, bevor etwas Neues im Alltag landet.",
+  "mood": "curious",
+  "ball_take": "Bei dem Gerichtsfall dauert die Antwort noch. Bei den Einstellungen können Sie dagegen heute schon nachsehen.",
+  "fact": {
+    "value": "21",
+    "label": "Plugins unterstützen laut OpenAI die Managed Authorization in ChatGPT Business."
+  },
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-20T05:07:39Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT Business",
+    "Plugins",
+    "Admin",
+    "Beta",
+    "BGH",
+    "EuGH",
+    "Urheberrecht",
+    "KI-Training",
+    "LAION",
+    "Google",
+    "Workspace",
+    "Chat",
+    "Agenten",
+    "Gemini"
+  ],
+  "hero": {
+    "topic": "ChatGPT Business meldet Mitarbeitende bei Arbeitswerkzeugen automatisch an, der BGH legt dem EuGH die Frage zu Fotos in KI-Trainingsdaten vor, und Google Chat sammelt KI-Agenten in einem eigenen Bereich.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20.svg",
+    "image_alt": "Titelbild der KI-News vom 20.12.2026: der KIFlowstate-Ball, neugierig"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-20.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-20.html",
+  "items": [
+    {
+      "title": "ChatGPT Business: automatische Anmeldung bei Plugins in der Beta",
+      "summary": "OpenAI hat am 17. Dezember eine Beta für ChatGPT Business vorgestellt. Inhaber und Admins richten für ein unterstütztes Plugin einmal die Anmeldung ein, danach kann das Team Werkzeuge wie Slack oder Notion ohne eigenen Login direkt im Chat nutzen. Die Beta gilt laut OpenAI für Business-Workspaces weltweit, aber nicht für eigene Plugins des Workspaces.",
+      "why_it_matters": "Die automatische Anmeldung ist standardmäßig aus und gilt, einmal eingeschaltet, für alle, die Zugriff auf das Plugin haben. Die Rechte im jeweiligen Dienst bleiben bei den Einzelnen. Prüfen Sie vor dem Einschalten, welche Plugins Ihr Team wirklich braucht, und ob Ihre Anmeldung über Okta oder die OpenAI-Identität laufen soll. Zum Datenschutz im Detail macht die Seite keine Angaben.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20-1.svg",
+      "source": {
+        "name": "OpenAI Hilfe: ChatGPT Business Release Notes",
+        "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+      },
+      "sources": [
+        {
+          "name": "OpenAI Hilfe: ChatGPT Business Release Notes",
+          "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT Business",
+        "Plugins",
+        "Admin",
+        "Beta"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "BGH legt dem EuGH Fragen zu Fotos in KI-Trainingsdaten vor",
+      "summary": "Der Bundesgerichtshof hat am 17. Dezember das Verfahren des Fotografen Robert Kneschke gegen den Hamburger Verein LAION ausgesetzt und dem EuGH Fragen vorgelegt, wie beck-aktuell berichtet. Es geht darum, ob der automatische Abgleich eines Bildes mit seiner Beschreibung unter die Ausnahme für Text und Data Mining fällt und wie ein wirksamer Nutzungsvorbehalt aussehen muss. Eine Entscheidung in der Sache gibt es noch nicht.",
+      "why_it_matters": "Für Betriebe, die Bilder oder Texte online stellen, ist offen, ob ein allgemeines Verbot automatischer Zugriffe als Vorbehalt gegen KI-Training genügt. Bis der EuGH antwortet, bleibt die Rechtslage unklar. Wer Inhalte veröffentlicht, kann seinen Vorbehalt schon jetzt maschinenlesbar und ausdrücklich formulieren. Wer KI-Bilder oder Texte kommerziell nutzt, sollte die Entwicklung im Blick behalten.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-12-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20-2.svg",
+      "source": {
+        "name": "beck-aktuell",
+        "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
+      },
+      "sources": [
+        {
+          "name": "beck-aktuell",
+          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
+        }
+      ],
+      "tags": [
+        "BGH",
+        "EuGH",
+        "Urheberrecht",
+        "KI-Training",
+        "LAION"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Chat bekommt einen eigenen Bereich für KI-Agenten",
+      "summary": "Google hat am 18. Dezember einen neuen Bereich namens Agents in der Konversationsliste von Google Chat angekündigt, auf Desktop, Android und iOS. Dort liegen der Gemini-Agent, Team-Minis sowie eigene und fremde Agenten. Der Bereich lässt sich anheften, sortieren und filtern. Er erscheint, sobald mindestens ein Agent verfügbar ist.",
+      "why_it_matters": "Die Funktion ist laut Google standardmäßig an und hat keine eigene Admin-Einstellung. Welche Agenten Ihr Team sieht, bestimmen weiter die bestehenden Gemini- und Agenten-Installationseinstellungen. Die Einführung läuft bisher für die Domains mit Rapid oder Scheduled Release, zu anderen Domains nennt die Seite keinen Zeitpunkt. Mobil braucht es die aktuelle App.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace",
+        "Chat",
+        "Agenten",
+        "Gemini"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI Hilfe: ChatGPT Business Release Notes",
+      "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+    },
+    {
+      "name": "beck-aktuell",
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+    }
+  ]
+}

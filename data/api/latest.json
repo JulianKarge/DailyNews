@@ -1,144 +1,142 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-19",
-  "date": "2026-12-19",
-  "weekday": "Samstag",
-  "date_label": "Samstag, 19.12.2026",
-  "title": "Daily AI News, Samstag, 19.12.2026",
-  "issue": 192,
-  "dek": "Google bringt sein Modell Gemini Helium in Workspace, ChatGPT Voice bekommt Live-Video und Bildschirmfreigabe, und Mistral zeigt zwei offene Vorschau-Modelle aus Europa.",
-  "summary": "Alle drei Meldungen betreffen Modelle, die unter vertrauten Oberflächen ausgetauscht werden. Bei jeder lohnt sich der Blick auf Tarif, Status und Datenverarbeitung, bevor das Team sie im Alltag nutzt.",
-  "mood": "calm",
-  "ball_take": "Neue Modelle kommen im Wochentakt. Ich warte bei Vorschauen gern, bis jemand außer dem Hersteller nachgemessen hat.",
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "weekday": "Sonntag",
+  "date_label": "Sonntag, 20.12.2026",
+  "title": "Daily AI News, Sonntag, 20.12.2026",
+  "issue": 193,
+  "dek": "ChatGPT Business meldet Mitarbeitende bei Arbeitswerkzeugen automatisch an, der BGH legt dem EuGH die Frage zu Fotos in KI-Trainingsdaten vor, und Google Chat sammelt KI-Agenten in einem eigenen Bereich.",
+  "summary": "Heute geht es um Ordnung und Zuständigkeit: Wer darf sich wo anmelden, wer darf Daten fürs Training nutzen und wo finden Teams ihre Agenten. In allen drei Fällen lohnt der Blick in die Einstellungen oder die Spielregeln, bevor etwas Neues im Alltag landet.",
+  "mood": "curious",
+  "ball_take": "Bei dem Gerichtsfall dauert die Antwort noch. Bei den Einstellungen können Sie dagegen heute schon nachsehen.",
   "fact": {
-    "value": "$0.21",
-    "label": "pro Million Eingabe-Tokens kostet Mistral 5 Flash laut Mistral in der API."
+    "value": "21",
+    "label": "Plugins unterstützen laut OpenAI die Managed Authorization in ChatGPT Business."
   },
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-19T05:07:20Z",
+  "generated_at": "2026-12-20T05:07:39Z",
   "tags": [
-    "Google",
-    "Gemini",
-    "Workspace",
-    "Modell",
     "OpenAI",
-    "ChatGPT",
-    "Voice",
-    "Video",
-    "Mistral",
-    "Open Weights",
-    "Europa",
-    "Vorschau"
+    "ChatGPT Business",
+    "Plugins",
+    "Admin",
+    "Beta",
+    "BGH",
+    "EuGH",
+    "Urheberrecht",
+    "KI-Training",
+    "LAION",
+    "Google",
+    "Workspace",
+    "Chat",
+    "Agenten",
+    "Gemini"
   ],
   "hero": {
-    "topic": "Google bringt sein Modell Gemini Helium in Workspace, ChatGPT Voice bekommt Live-Video und Bildschirmfreigabe, und Mistral zeigt zwei offene Vorschau-Modelle aus Europa.",
+    "topic": "ChatGPT Business meldet Mitarbeitende bei Arbeitswerkzeugen automatisch an, der BGH legt dem EuGH die Frage zu Fotos in KI-Trainingsdaten vor, und Google Chat sammelt KI-Agenten in einem eigenen Bereich.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19.svg",
-    "image_alt": "Titelbild der KI-News vom 19.12.2026: der KIFlowstate-Ball, entspannt"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20.svg",
+    "image_alt": "Titelbild der KI-News vom 20.12.2026: der KIFlowstate-Ball, neugierig"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-19.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-19.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-20.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-20.html",
   "items": [
     {
-      "title": "Gemini Helium kommt in die Gemini-App und in Workspace-Funktionen",
-      "summary": "Google hat am 18. Dezember sein neues Modell Gemini Helium für Workspace-Kunden angekündigt. In der Gemini-App ist es nach Angaben von Google ab sofort verfügbar, ausgewählte Funktionen in Docs, Sheets, Slides und Apps Script folgen in einem erweiterten Rollout, der länger als 15 Tage dauern kann.",
-      "why_it_matters": "Die Ankündigung nennt die Tarife Business Starter, Standard und Plus sowie weitere Editionen. Preis und Status wie Beta oder allgemein verfügbar nennt Google nicht, und zu Ländern steht nur \"unterstützte Märkte und Sprachen\". Ob Helium in Deutschland sofort sichtbar ist, sollten Sie also selbst prüfen. Administratoren steuern es über die bestehenden Gemini-Einstellungen in der Admin-Konsole.",
+      "title": "ChatGPT Business: automatische Anmeldung bei Plugins in der Beta",
+      "summary": "OpenAI hat am 17. Dezember eine Beta für ChatGPT Business vorgestellt. Inhaber und Admins richten für ein unterstütztes Plugin einmal die Anmeldung ein, danach kann das Team Werkzeuge wie Slack oder Notion ohne eigenen Login direkt im Chat nutzen. Die Beta gilt laut OpenAI für Business-Workspaces weltweit, aber nicht für eigene Plugins des Workspaces.",
+      "why_it_matters": "Die automatische Anmeldung ist standardmäßig aus und gilt, einmal eingeschaltet, für alle, die Zugriff auf das Plugin haben. Die Rechte im jeweiligen Dienst bleiben bei den Einzelnen. Prüfen Sie vor dem Einschalten, welche Plugins Ihr Team wirklich braucht, und ob Ihre Anmeldung über Okta oder die OpenAI-Identität laufen soll. Zum Datenschutz im Detail macht die Seite keine Angaben.",
       "category": "tools",
       "category_label": "Werkzeuge",
-      "published": "2026-12-18",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19-1.svg",
+      "published": "2026-12-17",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20-1.svg",
       "source": {
-        "name": "Google Workspace Updates",
-        "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
+        "name": "OpenAI Hilfe: ChatGPT Business Release Notes",
+        "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
       },
       "sources": [
         {
-          "name": "Google Workspace Updates",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
-        }
-      ],
-      "tags": [
-        "Google",
-        "Gemini",
-        "Workspace",
-        "Modell"
-      ],
-      "confidence": "high"
-    },
-    {
-      "title": "ChatGPT Voice zeigt Live-Video und teilt den Bildschirm",
-      "summary": "OpenAI hat am 18. Dezember GPT-Live-1.2 vorgestellt, ein Sprachmodell, das gleichzeitig zuhören, sprechen und über die Kamera sehen kann. In ChatGPT gibt es dazu Live-Video und Bildschirmfreigabe im Sprachmodus auf iOS und Android, außerdem 15 neue Stimmen.",
-      "why_it_matters": "In den Tarifen Plus, Pro, Business und Enterprise ist GPT-Live-1.2 das Standard-Sprachmodell, mit Live-Video und Bildschirmfreigabe. Für Free und Go nennt OpenAI ein anderes Standardmodell und sagt nicht, ob Video dabei ist. Zur Verfügbarkeit in einzelnen Ländern wie Deutschland macht die Quelle keine Angabe. Wer Kamera oder Bildschirm teilt, gibt auch Kundendaten preis: Regeln dafür sollten vorher stehen.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-18",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19-2.svg",
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2"
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+          "name": "OpenAI Hilfe: ChatGPT Business Release Notes",
+          "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
         }
       ],
       "tags": [
         "OpenAI",
-        "ChatGPT",
-        "Voice",
-        "Video"
+        "ChatGPT Business",
+        "Plugins",
+        "Admin",
+        "Beta"
       ],
       "confidence": "high"
     },
     {
-      "title": "Mistral 5 Nano und Flash: offene Vorschau-Modelle aus Europa",
-      "summary": "Mistral hat am 17. Dezember zwei Vorschau-Modelle veröffentlicht, entwickelt mit NVIDIA: Nano und das größere Flash. Die Gewichte sind offen herunterladbar, außerdem laufen beide über die API von Mistral. Die Leistungsangaben stammen von Mistral selbst. Heise nennt die Modelle beeindruckend, fand beim Test aber auch klare Fehler.",
-      "why_it_matters": "Interessant ist das vor allem für Betriebe, die Modelle auf eigener Hardware betreiben wollen: Nano läuft laut Mistral auf einer einzelnen NVIDIA-Hopper-Grafikkarte. Die Lizenz ist frei, solange man mit den Modellen keine nennenswerten Einnahmen erzielt oder ein großes Unternehmen ist. Wo die API gehostet wird, sagt Mistral nicht. Für den Alltag im Büro ist das noch ein Beobachtungsthema.",
-      "category": "models",
-      "category_label": "Modelle und Agenten",
+      "title": "BGH legt dem EuGH Fragen zu Fotos in KI-Trainingsdaten vor",
+      "summary": "Der Bundesgerichtshof hat am 17. Dezember das Verfahren des Fotografen Robert Kneschke gegen den Hamburger Verein LAION ausgesetzt und dem EuGH Fragen vorgelegt, wie beck-aktuell berichtet. Es geht darum, ob der automatische Abgleich eines Bildes mit seiner Beschreibung unter die Ausnahme für Text und Data Mining fällt und wie ein wirksamer Nutzungsvorbehalt aussehen muss. Eine Entscheidung in der Sache gibt es noch nicht.",
+      "why_it_matters": "Für Betriebe, die Bilder oder Texte online stellen, ist offen, ob ein allgemeines Verbot automatischer Zugriffe als Vorbehalt gegen KI-Training genügt. Bis der EuGH antwortet, bleibt die Rechtslage unklar. Wer Inhalte veröffentlicht, kann seinen Vorbehalt schon jetzt maschinenlesbar und ausdrücklich formulieren. Wer KI-Bilder oder Texte kommerziell nutzt, sollte die Entwicklung im Blick behalten.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
       "published": "2026-12-17",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-19-3.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20-2.svg",
       "source": {
-        "name": "Mistral AI",
-        "url": "https://mistral.ai/news/mistral-5/"
+        "name": "beck-aktuell",
+        "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
       },
       "sources": [
         {
-          "name": "Mistral AI",
-          "url": "https://mistral.ai/news/mistral-5/"
-        },
-        {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html"
+          "name": "beck-aktuell",
+          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
         }
       ],
       "tags": [
-        "Mistral",
-        "Open Weights",
-        "Europa",
-        "Vorschau"
+        "BGH",
+        "EuGH",
+        "Urheberrecht",
+        "KI-Training",
+        "LAION"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google Chat bekommt einen eigenen Bereich für KI-Agenten",
+      "summary": "Google hat am 18. Dezember einen neuen Bereich namens Agents in der Konversationsliste von Google Chat angekündigt, auf Desktop, Android und iOS. Dort liegen der Gemini-Agent, Team-Minis sowie eigene und fremde Agenten. Der Bereich lässt sich anheften, sortieren und filtern. Er erscheint, sobald mindestens ein Agent verfügbar ist.",
+      "why_it_matters": "Die Funktion ist laut Google standardmäßig an und hat keine eigene Admin-Einstellung. Welche Agenten Ihr Team sieht, bestimmen weiter die bestehenden Gemini- und Agenten-Installationseinstellungen. Die Einführung läuft bisher für die Domains mit Rapid oder Scheduled Release, zu anderen Domains nennt die Seite keinen Zeitpunkt. Mobil braucht es die aktuelle App.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20-3.svg",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+      },
+      "sources": [
+        {
+          "name": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Workspace",
+        "Chat",
+        "Agenten",
+        "Gemini"
       ],
       "confidence": "high"
     }
   ],
   "sources": [
     {
+      "name": "OpenAI Hilfe: ChatGPT Business Release Notes",
+      "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+    },
+    {
+      "name": "beck-aktuell",
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
+    },
+    {
       "name": "Google Workspace Updates",
-      "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
-    },
-    {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "name": "Mistral AI",
-      "url": "https://mistral.ai/news/mistral-5/"
-    },
-    {
-      "name": "heise online",
-      "url": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html"
+      "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
     }
   ]
 }

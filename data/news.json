@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-20",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 20.12.2026",
+    "title": "Daily AI News, Sonntag, 20.12.2026",
+    "summary": "ChatGPT Business meldet Mitarbeitende bei Arbeitswerkzeugen automatisch an, der BGH legt dem EuGH die Frage zu Fotos in KI-Trainingsdaten vor, und Google Chat sammelt KI-Agenten in einem eigenen Bereich.",
+    "file": "pages/2026-12-20.html",
+    "markdownFile": "news/2026-12-20.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT Business",
+      "Plugins",
+      "Admin",
+      "Beta",
+      "BGH",
+      "EuGH",
+      "Urheberrecht",
+      "KI-Training",
+      "LAION",
+      "Google",
+      "Workspace",
+      "Chat",
+      "Agenten",
+      "Gemini"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI Hilfe: ChatGPT Business Release Notes",
+        "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+      },
+      {
+        "label": "beck-aktuell",
+        "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
+      },
+      {
+        "label": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "weekday": "Samstag",
     "dateLabel": "Samstag, 19.12.2026",
