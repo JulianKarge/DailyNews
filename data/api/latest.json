@@ -1,142 +1,133 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-20",
-  "date": "2026-12-20",
-  "weekday": "Sonntag",
-  "date_label": "Sonntag, 20.12.2026",
-  "title": "Daily AI News, Sonntag, 20.12.2026",
-  "issue": 193,
-  "dek": "ChatGPT Business meldet Mitarbeitende bei Arbeitswerkzeugen automatisch an, der BGH legt dem EuGH die Frage zu Fotos in KI-Trainingsdaten vor, und Google Chat sammelt KI-Agenten in einem eigenen Bereich.",
-  "summary": "Heute geht es um Ordnung und Zuständigkeit: Wer darf sich wo anmelden, wer darf Daten fürs Training nutzen und wo finden Teams ihre Agenten. In allen drei Fällen lohnt der Blick in die Einstellungen oder die Spielregeln, bevor etwas Neues im Alltag landet.",
-  "mood": "curious",
-  "ball_take": "Bei dem Gerichtsfall dauert die Antwort noch. Bei den Einstellungen können Sie dagegen heute schon nachsehen.",
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "weekday": "Montag",
+  "date_label": "Montag, 21.12.2026",
+  "title": "Daily AI News, Montag, 21.12.2026",
+  "issue": 194,
+  "dek": "Claude füllt Bestätigungscodes aus verbundenen Apps ein, n8n bekommt Schutzregeln für KI-Agenten, und heise liest die Datenschutzerklärungen von Metas Muse und dots sowie von ChatGPT.",
+  "summary": "Heute geht es um Kontrolle: Wer KI-Werkzeuge Aufgaben erledigen lässt, sollte wissen, was sie dürfen und welche Daten sie sehen. Zwei Meldungen bringen neue Einstellungen dafür, eine dritte erklärt, warum ein Blick in die Datenschutzerklärung nötig bleibt.",
+  "mood": "alert",
+  "ball_take": "Mein Tipp für Montag: erst nachsehen, was Ihr Werkzeug schon darf, dann entscheiden, was es noch dürfen soll.",
   "fact": {
-    "value": "21",
-    "label": "Plugins unterstützen laut OpenAI die Managed Authorization in ChatGPT Business."
+    "value": "19. Januar",
+    "label": "Ab diesem Tag ist die Code-Funktion laut Anthropic in Enterprise-Organisationen standardmäßig eingeschaltet."
   },
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-20T05:07:39Z",
+  "generated_at": "2026-12-21T05:08:14Z",
   "tags": [
-    "OpenAI",
-    "ChatGPT Business",
-    "Plugins",
-    "Admin",
-    "Beta",
-    "BGH",
-    "EuGH",
-    "Urheberrecht",
-    "KI-Training",
-    "LAION",
-    "Google",
-    "Workspace",
-    "Chat",
-    "Agenten",
-    "Gemini"
+    "Claude",
+    "Team",
+    "Enterprise",
+    "Sicherheit",
+    "n8n",
+    "KI-Agenten",
+    "Datenschutz",
+    "ChatGPT",
+    "Meta",
+    "DSGVO"
   ],
   "hero": {
-    "topic": "ChatGPT Business meldet Mitarbeitende bei Arbeitswerkzeugen automatisch an, der BGH legt dem EuGH die Frage zu Fotos in KI-Trainingsdaten vor, und Google Chat sammelt KI-Agenten in einem eigenen Bereich.",
+    "topic": "Claude füllt Bestätigungscodes aus verbundenen Apps ein, n8n bekommt Schutzregeln für KI-Agenten, und heise liest die Datenschutzerklärungen von Metas Muse und dots sowie von ChatGPT.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20.svg",
-    "image_alt": "Titelbild der KI-News vom 20.12.2026: der KIFlowstate-Ball, neugierig"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21.svg",
+    "image_alt": "Titelbild der KI-News vom 21.12.2026: der KIFlowstate-Ball, wachsam"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-20.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-20.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-21.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-21.html",
   "items": [
     {
-      "title": "ChatGPT Business: automatische Anmeldung bei Plugins in der Beta",
-      "summary": "OpenAI hat am 17. Dezember eine Beta für ChatGPT Business vorgestellt. Inhaber und Admins richten für ein unterstütztes Plugin einmal die Anmeldung ein, danach kann das Team Werkzeuge wie Slack oder Notion ohne eigenen Login direkt im Chat nutzen. Die Beta gilt laut OpenAI für Business-Workspaces weltweit, aber nicht für eigene Plugins des Workspaces.",
-      "why_it_matters": "Die automatische Anmeldung ist standardmäßig aus und gilt, einmal eingeschaltet, für alle, die Zugriff auf das Plugin haben. Die Rechte im jeweiligen Dienst bleiben bei den Einzelnen. Prüfen Sie vor dem Einschalten, welche Plugins Ihr Team wirklich braucht, und ob Ihre Anmeldung über Okta oder die OpenAI-Identität laufen soll. Zum Datenschutz im Detail macht die Seite keine Angaben.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-17",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20-1.svg",
-      "source": {
-        "name": "OpenAI Hilfe: ChatGPT Business Release Notes",
-        "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
-      },
-      "sources": [
-        {
-          "name": "OpenAI Hilfe: ChatGPT Business Release Notes",
-          "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
-        }
-      ],
-      "tags": [
-        "OpenAI",
-        "ChatGPT Business",
-        "Plugins",
-        "Admin",
-        "Beta"
-      ],
-      "confidence": "high"
-    },
-    {
-      "title": "BGH legt dem EuGH Fragen zu Fotos in KI-Trainingsdaten vor",
-      "summary": "Der Bundesgerichtshof hat am 17. Dezember das Verfahren des Fotografen Robert Kneschke gegen den Hamburger Verein LAION ausgesetzt und dem EuGH Fragen vorgelegt, wie beck-aktuell berichtet. Es geht darum, ob der automatische Abgleich eines Bildes mit seiner Beschreibung unter die Ausnahme für Text und Data Mining fällt und wie ein wirksamer Nutzungsvorbehalt aussehen muss. Eine Entscheidung in der Sache gibt es noch nicht.",
-      "why_it_matters": "Für Betriebe, die Bilder oder Texte online stellen, ist offen, ob ein allgemeines Verbot automatischer Zugriffe als Vorbehalt gegen KI-Training genügt. Bis der EuGH antwortet, bleibt die Rechtslage unklar. Wer Inhalte veröffentlicht, kann seinen Vorbehalt schon jetzt maschinenlesbar und ausdrücklich formulieren. Wer KI-Bilder oder Texte kommerziell nutzt, sollte die Entwicklung im Blick behalten.",
-      "category": "rules",
-      "category_label": "Regeln und Recht",
-      "published": "2026-12-17",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20-2.svg",
-      "source": {
-        "name": "beck-aktuell",
-        "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
-      },
-      "sources": [
-        {
-          "name": "beck-aktuell",
-          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
-        }
-      ],
-      "tags": [
-        "BGH",
-        "EuGH",
-        "Urheberrecht",
-        "KI-Training",
-        "LAION"
-      ],
-      "confidence": "medium"
-    },
-    {
-      "title": "Google Chat bekommt einen eigenen Bereich für KI-Agenten",
-      "summary": "Google hat am 18. Dezember einen neuen Bereich namens Agents in der Konversationsliste von Google Chat angekündigt, auf Desktop, Android und iOS. Dort liegen der Gemini-Agent, Team-Minis sowie eigene und fremde Agenten. Der Bereich lässt sich anheften, sortieren und filtern. Er erscheint, sobald mindestens ein Agent verfügbar ist.",
-      "why_it_matters": "Die Funktion ist laut Google standardmäßig an und hat keine eigene Admin-Einstellung. Welche Agenten Ihr Team sieht, bestimmen weiter die bestehenden Gemini- und Agenten-Installationseinstellungen. Die Einführung läuft bisher für die Domains mit Rapid oder Scheduled Release, zu anderen Domains nennt die Seite keinen Zeitpunkt. Mobil braucht es die aktuelle App.",
+      "title": "Claude findet Bestätigungscodes in verbundenen Apps und trägt sie ein",
+      "summary": "Anthropic hat am 18. Dezember gemeldet, dass Claude bei einer Browser-Aufgabe den Code für eine Zwei-Faktor-Anmeldung in einer verbundenen App wie dem E-Mail-Postfach suchen kann. Nach Ihrer Freigabe trägt Claude den Code ein; Sie können ihn auch selbst eingeben. Die Funktion läuft im Browser von Claude Cowork und in Claude in Chrome. Für Team-Tarife ist sie allgemein verfügbar.",
+      "why_it_matters": "Die Funktion ist bei Team standardmäßig an, Administratoren können sie in den Organisationseinstellungen abschalten. In Enterprise-Organisationen wird sie laut Anthropic am 19. Januar 2027 standardmäßig aktiv. Klären Sie vorher, ob Claude Zugriff auf Ihr Postfach haben soll, und legen Sie fest, wer das entscheidet. Der Cloud-Browser ist bei Team und Enterprise nicht eingeschlossen. Angaben zu Europa macht die Quelle nicht.",
       "category": "tools",
       "category_label": "Werkzeuge",
       "published": "2026-12-18",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-20-3.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21-1.svg",
       "source": {
-        "name": "Google Workspace Updates",
-        "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+        "name": "Claude Release Notes",
+        "url": "https://claude.com/changelog/claude-finds-verification-codes"
       },
       "sources": [
         {
-          "name": "Google Workspace Updates",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+          "name": "Claude Release Notes",
+          "url": "https://claude.com/changelog/claude-finds-verification-codes"
         }
       ],
       "tags": [
-        "Google",
-        "Workspace",
-        "Chat",
-        "Agenten",
-        "Gemini"
+        "Claude",
+        "Team",
+        "Enterprise",
+        "Sicherheit"
       ],
       "confidence": "high"
+    },
+    {
+      "title": "n8n Agents bekommen Guardrails als Schutzregeln",
+      "summary": "n8n hat am 18. Dezember Guardrails für seine KI-Agenten vorgestellt. Das sind Regeln, die prüfen, was ein Agent bekommt und ausgibt, und festlegen, was bei einem Verstoß geschieht. Eingebaut sind unter anderem Prüfungen auf gesperrte Begriffe, personenbezogene Daten, geheime Schlüssel, erlaubte Web-Adressen und Jailbreaks. Eigene Prüfungen lassen sich als Workflow bauen. Verfügbar sind sie ab n8n 3.7.",
+      "why_it_matters": "Die Regeln greifen unabhängig davon, ob sich das Modell an seine Anweisung hält. Das hilft, wenn ein Agent mit Kundendaten oder E-Mails arbeitet. Bestehende Agenten ändern sich nicht, Sie müssen die Regeln selbst hinzufügen. Prüfungen mit einem Modell oder einem Workflow kosten laut n8n Zeit und zählen auf die Budgets. Welche Tarife und ob Cloud oder Selbsthosting betroffen sind, nennt die Quelle nicht.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21-2.svg",
+      "source": {
+        "name": "n8n Blog",
+        "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
+      },
+      "sources": [
+        {
+          "name": "n8n Blog",
+          "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
+        }
+      ],
+      "tags": [
+        "n8n",
+        "KI-Agenten",
+        "Datenschutz"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "heise liest die Datenschutzerklärungen von Muse, dots und ChatGPT",
+      "summary": "Die Redaktion von heise online hat am 18. Dezember die Datenschutzerklärungen von Metas Muse und dots sowie von ChatGPT ausgewertet. Es ist eine redaktionelle Lesart, keine technische Prüfung. Beide Anbieter erfassen laut Artikel Eingaben, Dateien und Nutzungsdaten, auch hochgeladene Kontakte Dritter. Wohin die Daten gehen, bleibt in den Erklärungen teils vage.",
+      "why_it_matters": "Der Artikel betrachtet nur Angebote für Privatpersonen, nicht die Business-Tarife. Prüfen Sie daher die Bedingungen Ihres Tarifs gesondert. Heise rät dazu, Kunden-, Mitarbeiter- und Drittdaten aus solchen Diensten herauszuhalten und Kontakt-Synchronisierung sowie Konnektoren einzuschränken. Wer private Konten für die Arbeit nutzt, sollte das im Team klären.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-12-18",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21-3.svg",
+      "source": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html"
+      },
+      "sources": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html"
+        }
+      ],
+      "tags": [
+        "Datenschutz",
+        "ChatGPT",
+        "Meta",
+        "DSGVO"
+      ],
+      "confidence": "medium"
     }
   ],
   "sources": [
     {
-      "name": "OpenAI Hilfe: ChatGPT Business Release Notes",
-      "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+      "name": "Claude Release Notes",
+      "url": "https://claude.com/changelog/claude-finds-verification-codes"
     },
     {
-      "name": "beck-aktuell",
-      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
+      "name": "n8n Blog",
+      "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
     },
     {
-      "name": "Google Workspace Updates",
-      "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html"
     }
   ]
 }

@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-21",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 21.12.2026",
+    "title": "Daily AI News, Montag, 21.12.2026",
+    "summary": "Claude füllt Bestätigungscodes aus verbundenen Apps ein, n8n bekommt Schutzregeln für KI-Agenten, und heise liest die Datenschutzerklärungen von Metas Muse und dots sowie von ChatGPT.",
+    "file": "pages/2026-12-21.html",
+    "markdownFile": "news/2026-12-21.md",
+    "tags": [
+      "Claude",
+      "Team",
+      "Enterprise",
+      "Sicherheit",
+      "n8n",
+      "KI-Agenten",
+      "Datenschutz",
+      "ChatGPT",
+      "Meta",
+      "DSGVO"
+    ],
+    "sources": [
+      {
+        "label": "Claude Release Notes",
+        "url": "https://claude.com/changelog/claude-finds-verification-codes"
+      },
+      {
+        "label": "n8n Blog",
+        "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
+      },
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "weekday": "Sonntag",
     "dateLabel": "Sonntag, 20.12.2026",

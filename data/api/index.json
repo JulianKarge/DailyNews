@@ -4,11 +4,52 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-20T05:07:39Z",
-  "count": 193,
-  "latest_date": "2026-12-20",
+  "updated_at": "2026-12-21T05:08:14Z",
+  "count": 194,
+  "latest_date": "2026-12-21",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "weekday": "Montag",
+      "date_label": "Montag, 21.12.2026",
+      "title": "Daily AI News, Montag, 21.12.2026",
+      "dek": "Claude füllt Bestätigungscodes aus verbundenen Apps ein, n8n bekommt Schutzregeln für KI-Agenten, und heise liest die Datenschutzerklärungen von Metas Muse und dots sowie von ChatGPT.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Claude",
+        "Team",
+        "Enterprise",
+        "Sicherheit",
+        "n8n",
+        "KI-Agenten",
+        "Datenschutz",
+        "ChatGPT",
+        "Meta",
+        "DSGVO"
+      ],
+      "hero": {
+        "topic": "Claude füllt Bestätigungscodes aus verbundenen Apps ein, n8n bekommt Schutzregeln für KI-Agenten, und heise liest die Datenschutzerklärungen von Metas Muse und dots sowie von ChatGPT.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21.svg",
+        "image_alt": "Titelbild der KI-News vom 21.12.2026: der KIFlowstate-Ball, wachsam"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-21.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-21.html",
+      "item_count": 3,
+      "source_count": 3,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21.svg",
+      "mood": "alert",
+      "ball_take": "Mein Tipp für Montag: erst nachsehen, was Ihr Werkzeug schon darf, dann entscheiden, was es noch dürfen soll.",
+      "issue": 194,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "security"
+      ]
+    },
     {
       "id": "2026-12-20",
       "date": "2026-12-20",
