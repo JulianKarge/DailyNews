@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 22.12.2026",
+  "title": "Daily AI News, Dienstag, 22.12.2026",
+  "issue": 195,
+  "dek": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, Opus 5.6 läuft nur mit eingeschalteter Datenspeicherung, und Claude 3D Builds startet als Beta für bezahlte Tarife.",
+  "summary": "Anthropic hat am 21. Dezember gleich mehrere Neuerungen für Claude veröffentlicht. Für Betriebe zählen vor allem die Voreinstellungen: Enterprise-Organisationen sollten bis zum 5. Januar ihre Modelleinstellungen prüfen, und wer Opus 5.6 nutzen will, muss die Datenspeicherung akzeptieren.",
+  "mood": "alert",
+  "ball_take": "Neue Modelle sind schnell eingeschaltet. Ob Ihre Datenschutzregeln dazu passen, sollten Sie vorher nachsehen.",
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-22T05:07:17Z",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Opus 5.6",
+    "Sonnet 5.6",
+    "Enterprise",
+    "Datenschutz",
+    "API",
+    "3D",
+    "Beta"
+  ],
+  "hero": {
+    "topic": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, Opus 5.6 läuft nur mit eingeschalteter Datenspeicherung, und Claude 3D Builds startet als Beta für bezahlte Tarife.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22.svg",
+    "image_alt": "Titelbild der KI-News vom 22.12.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-22.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-22.html",
+  "items": [
+    {
+      "title": "Claude Opus 5.6 und Sonnet 5.6 sind allgemein verfügbar",
+      "summary": "Anthropic hat am 21. Dezember die Modelle Claude Opus 5.6 und Sonnet 5.6 veröffentlicht. Beide sind laut Changelog in den Claude-Apps und in Claude Code für bezahlte Tarife nutzbar, Sonnet 5.6 auch im kostenlosen Tarif. Die Preise auf der Claude Platform entsprechen denen der 5.5-Modelle.",
+      "why_it_matters": "In Enterprise-Organisationen sind beide Modelle zunächst ausgeschaltet. Ein Inhaber kann sie unter Organisationseinstellungen und Modelle aktivieren. Am 5. Januar werden Zugriff und Standardwerte laut Anthropic anhand der aktuellen Einstellungen angepasst, es sei denn, ein Inhaber widerspricht vorher. Wer eigene Anwendungen über die Schnittstelle betreibt, sollte beachten, dass strukturierte Ausgaben das Schema nicht mehr garantieren.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-12-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22-1.svg",
+      "source": {
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "sources": [
+        {
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Opus 5.6",
+        "Sonnet 5.6",
+        "Enterprise"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude Opus 5.6 verlangt standardmäßig Datenspeicherung",
+      "summary": "Anthropic weist in einem Changelog-Eintrag vom 21. Dezember darauf hin, dass Claude Opus 5.6 eine eingeschaltete Datenspeicherung verlangt, egal ob man das Modell direkt bei Anthropic oder über einen Cloud-Anbieter nutzt. Betroffen sind auch Konten mit Zero Data Retention, also ohne Speicherung von Eingaben.",
+      "why_it_matters": "Wer über die API arbeitet und Zero Data Retention hat, ohne dafür für Opus 5.6 zugelassen zu sein, bekommt laut Anthropic Fehlermeldungen, bis die Speicherung eingeschaltet wird. Prüfen Sie vor einem Wechsel, ob Ihre Zulassung gilt, und klären Sie mit Ihrer Datenschutzbeauftragten oder Ihrem Datenschutzbeauftragten, ob die Speicherung zu Ihren Verträgen passt. Zur EU nennt die Seite nichts.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22-2.svg",
+      "source": {
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      },
+      "sources": [
+        {
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        },
+        {
+          "name": "Anthropic Changelog: Opus 5.6 und Sonnet 5.6",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Datenschutz",
+        "Opus 5.6",
+        "API"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude 3D Builds startet als Beta für Pro, Max und Ultra",
+      "summary": "Anthropic hat am 21. Dezember Claude 3D Builds als Beta eingeführt. Man beschreibt ein Objekt oder lädt Foto, Skizze oder CAD-Datei hoch, Claude erstellt ein 3D-Modell, das sich anpassen, in einer Simulation testen und als STL-, 3MF- oder STEP-Datei exportieren lässt. Dazu gibt es Bauanleitungen.",
+      "why_it_matters": "Für Handwerk, Werkstätten und kleine Konstruktionsbüros kann das bei Prototypen und einfachen Teilen helfen. Die Funktion setzt einen Pro-, Max- oder Ultra-Tarif voraus. Die Seite nennt keine Länder, ob sie in Deutschland nutzbar ist, steht dort also nicht. Anthropic rät, tragende oder sicherheitsrelevante Teile in der Praxis zu testen, die Simulation ersetzt das nicht.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22-3.svg",
+      "source": {
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+      },
+      "sources": [
+        {
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "3D",
+        "Beta"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    },
+    {
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+    }
+  ]
+}

@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-22",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 22.12.2026",
+    "title": "Daily AI News, Dienstag, 22.12.2026",
+    "summary": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, Opus 5.6 läuft nur mit eingeschalteter Datenspeicherung, und Claude 3D Builds startet als Beta für bezahlte Tarife.",
+    "file": "pages/2026-12-22.html",
+    "markdownFile": "news/2026-12-22.md",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Opus 5.6",
+      "Sonnet 5.6",
+      "Enterprise",
+      "Datenschutz",
+      "API",
+      "3D",
+      "Beta"
+    ],
+    "sources": [
+      {
+        "label": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "label": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      },
+      {
+        "label": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "weekday": "Montag",
     "dateLabel": "Montag, 21.12.2026",

@@ -1,133 +1,135 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-21",
-  "date": "2026-12-21",
-  "weekday": "Montag",
-  "date_label": "Montag, 21.12.2026",
-  "title": "Daily AI News, Montag, 21.12.2026",
-  "issue": 194,
-  "dek": "Claude füllt Bestätigungscodes aus verbundenen Apps ein, n8n bekommt Schutzregeln für KI-Agenten, und heise liest die Datenschutzerklärungen von Metas Muse und dots sowie von ChatGPT.",
-  "summary": "Heute geht es um Kontrolle: Wer KI-Werkzeuge Aufgaben erledigen lässt, sollte wissen, was sie dürfen und welche Daten sie sehen. Zwei Meldungen bringen neue Einstellungen dafür, eine dritte erklärt, warum ein Blick in die Datenschutzerklärung nötig bleibt.",
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "weekday": "Dienstag",
+  "date_label": "Dienstag, 22.12.2026",
+  "title": "Daily AI News, Dienstag, 22.12.2026",
+  "issue": 195,
+  "dek": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, Opus 5.6 läuft nur mit eingeschalteter Datenspeicherung, und Claude 3D Builds startet als Beta für bezahlte Tarife.",
+  "summary": "Anthropic hat am 21. Dezember gleich mehrere Neuerungen für Claude veröffentlicht. Für Betriebe zählen vor allem die Voreinstellungen: Enterprise-Organisationen sollten bis zum 5. Januar ihre Modelleinstellungen prüfen, und wer Opus 5.6 nutzen will, muss die Datenspeicherung akzeptieren.",
   "mood": "alert",
-  "ball_take": "Mein Tipp für Montag: erst nachsehen, was Ihr Werkzeug schon darf, dann entscheiden, was es noch dürfen soll.",
-  "fact": {
-    "value": "19. Januar",
-    "label": "Ab diesem Tag ist die Code-Funktion laut Anthropic in Enterprise-Organisationen standardmäßig eingeschaltet."
-  },
+  "ball_take": "Neue Modelle sind schnell eingeschaltet. Ob Ihre Datenschutzregeln dazu passen, sollten Sie vorher nachsehen.",
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-21T05:08:14Z",
+  "generated_at": "2026-12-22T05:07:17Z",
   "tags": [
+    "Anthropic",
     "Claude",
-    "Team",
+    "Opus 5.6",
+    "Sonnet 5.6",
     "Enterprise",
-    "Sicherheit",
-    "n8n",
-    "KI-Agenten",
     "Datenschutz",
-    "ChatGPT",
-    "Meta",
-    "DSGVO"
+    "API",
+    "3D",
+    "Beta"
   ],
   "hero": {
-    "topic": "Claude füllt Bestätigungscodes aus verbundenen Apps ein, n8n bekommt Schutzregeln für KI-Agenten, und heise liest die Datenschutzerklärungen von Metas Muse und dots sowie von ChatGPT.",
+    "topic": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, Opus 5.6 läuft nur mit eingeschalteter Datenspeicherung, und Claude 3D Builds startet als Beta für bezahlte Tarife.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21.svg",
-    "image_alt": "Titelbild der KI-News vom 21.12.2026: der KIFlowstate-Ball, wachsam"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22.svg",
+    "image_alt": "Titelbild der KI-News vom 22.12.2026: der KIFlowstate-Ball, wachsam"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-21.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-21.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-22.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-22.html",
   "items": [
     {
-      "title": "Claude findet Bestätigungscodes in verbundenen Apps und trägt sie ein",
-      "summary": "Anthropic hat am 18. Dezember gemeldet, dass Claude bei einer Browser-Aufgabe den Code für eine Zwei-Faktor-Anmeldung in einer verbundenen App wie dem E-Mail-Postfach suchen kann. Nach Ihrer Freigabe trägt Claude den Code ein; Sie können ihn auch selbst eingeben. Die Funktion läuft im Browser von Claude Cowork und in Claude in Chrome. Für Team-Tarife ist sie allgemein verfügbar.",
-      "why_it_matters": "Die Funktion ist bei Team standardmäßig an, Administratoren können sie in den Organisationseinstellungen abschalten. In Enterprise-Organisationen wird sie laut Anthropic am 19. Januar 2027 standardmäßig aktiv. Klären Sie vorher, ob Claude Zugriff auf Ihr Postfach haben soll, und legen Sie fest, wer das entscheidet. Der Cloud-Browser ist bei Team und Enterprise nicht eingeschlossen. Angaben zu Europa macht die Quelle nicht.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-18",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21-1.svg",
+      "title": "Claude Opus 5.6 und Sonnet 5.6 sind allgemein verfügbar",
+      "summary": "Anthropic hat am 21. Dezember die Modelle Claude Opus 5.6 und Sonnet 5.6 veröffentlicht. Beide sind laut Changelog in den Claude-Apps und in Claude Code für bezahlte Tarife nutzbar, Sonnet 5.6 auch im kostenlosen Tarif. Die Preise auf der Claude Platform entsprechen denen der 5.5-Modelle.",
+      "why_it_matters": "In Enterprise-Organisationen sind beide Modelle zunächst ausgeschaltet. Ein Inhaber kann sie unter Organisationseinstellungen und Modelle aktivieren. Am 5. Januar werden Zugriff und Standardwerte laut Anthropic anhand der aktuellen Einstellungen angepasst, es sei denn, ein Inhaber widerspricht vorher. Wer eigene Anwendungen über die Schnittstelle betreibt, sollte beachten, dass strukturierte Ausgaben das Schema nicht mehr garantieren.",
+      "category": "models",
+      "category_label": "Modelle und Agenten",
+      "published": "2026-12-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22-1.svg",
       "source": {
-        "name": "Claude Release Notes",
-        "url": "https://claude.com/changelog/claude-finds-verification-codes"
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
       },
       "sources": [
         {
-          "name": "Claude Release Notes",
-          "url": "https://claude.com/changelog/claude-finds-verification-codes"
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
         }
       ],
       "tags": [
+        "Anthropic",
         "Claude",
-        "Team",
-        "Enterprise",
-        "Sicherheit"
+        "Opus 5.6",
+        "Sonnet 5.6",
+        "Enterprise"
       ],
       "confidence": "high"
     },
     {
-      "title": "n8n Agents bekommen Guardrails als Schutzregeln",
-      "summary": "n8n hat am 18. Dezember Guardrails für seine KI-Agenten vorgestellt. Das sind Regeln, die prüfen, was ein Agent bekommt und ausgibt, und festlegen, was bei einem Verstoß geschieht. Eingebaut sind unter anderem Prüfungen auf gesperrte Begriffe, personenbezogene Daten, geheime Schlüssel, erlaubte Web-Adressen und Jailbreaks. Eigene Prüfungen lassen sich als Workflow bauen. Verfügbar sind sie ab n8n 3.7.",
-      "why_it_matters": "Die Regeln greifen unabhängig davon, ob sich das Modell an seine Anweisung hält. Das hilft, wenn ein Agent mit Kundendaten oder E-Mails arbeitet. Bestehende Agenten ändern sich nicht, Sie müssen die Regeln selbst hinzufügen. Prüfungen mit einem Modell oder einem Workflow kosten laut n8n Zeit und zählen auf die Budgets. Welche Tarife und ob Cloud oder Selbsthosting betroffen sind, nennt die Quelle nicht.",
+      "title": "Claude Opus 5.6 verlangt standardmäßig Datenspeicherung",
+      "summary": "Anthropic weist in einem Changelog-Eintrag vom 21. Dezember darauf hin, dass Claude Opus 5.6 eine eingeschaltete Datenspeicherung verlangt, egal ob man das Modell direkt bei Anthropic oder über einen Cloud-Anbieter nutzt. Betroffen sind auch Konten mit Zero Data Retention, also ohne Speicherung von Eingaben.",
+      "why_it_matters": "Wer über die API arbeitet und Zero Data Retention hat, ohne dafür für Opus 5.6 zugelassen zu sein, bekommt laut Anthropic Fehlermeldungen, bis die Speicherung eingeschaltet wird. Prüfen Sie vor einem Wechsel, ob Ihre Zulassung gilt, und klären Sie mit Ihrer Datenschutzbeauftragten oder Ihrem Datenschutzbeauftragten, ob die Speicherung zu Ihren Verträgen passt. Zur EU nennt die Seite nichts.",
       "category": "tools",
       "category_label": "Werkzeuge",
-      "published": "2026-12-18",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21-2.svg",
+      "published": "2026-12-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22-2.svg",
       "source": {
-        "name": "n8n Blog",
-        "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
       },
       "sources": [
         {
-          "name": "n8n Blog",
-          "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        },
+        {
+          "name": "Anthropic Changelog: Opus 5.6 und Sonnet 5.6",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
         }
       ],
       "tags": [
-        "n8n",
-        "KI-Agenten",
-        "Datenschutz"
+        "Anthropic",
+        "Claude",
+        "Datenschutz",
+        "Opus 5.6",
+        "API"
       ],
       "confidence": "high"
     },
     {
-      "title": "heise liest die Datenschutzerklärungen von Muse, dots und ChatGPT",
-      "summary": "Die Redaktion von heise online hat am 18. Dezember die Datenschutzerklärungen von Metas Muse und dots sowie von ChatGPT ausgewertet. Es ist eine redaktionelle Lesart, keine technische Prüfung. Beide Anbieter erfassen laut Artikel Eingaben, Dateien und Nutzungsdaten, auch hochgeladene Kontakte Dritter. Wohin die Daten gehen, bleibt in den Erklärungen teils vage.",
-      "why_it_matters": "Der Artikel betrachtet nur Angebote für Privatpersonen, nicht die Business-Tarife. Prüfen Sie daher die Bedingungen Ihres Tarifs gesondert. Heise rät dazu, Kunden-, Mitarbeiter- und Drittdaten aus solchen Diensten herauszuhalten und Kontakt-Synchronisierung sowie Konnektoren einzuschränken. Wer private Konten für die Arbeit nutzt, sollte das im Team klären.",
-      "category": "security",
-      "category_label": "Sicherheit",
-      "published": "2026-12-18",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-21-3.svg",
+      "title": "Claude 3D Builds startet als Beta für Pro, Max und Ultra",
+      "summary": "Anthropic hat am 21. Dezember Claude 3D Builds als Beta eingeführt. Man beschreibt ein Objekt oder lädt Foto, Skizze oder CAD-Datei hoch, Claude erstellt ein 3D-Modell, das sich anpassen, in einer Simulation testen und als STL-, 3MF- oder STEP-Datei exportieren lässt. Dazu gibt es Bauanleitungen.",
+      "why_it_matters": "Für Handwerk, Werkstätten und kleine Konstruktionsbüros kann das bei Prototypen und einfachen Teilen helfen. Die Funktion setzt einen Pro-, Max- oder Ultra-Tarif voraus. Die Seite nennt keine Länder, ob sie in Deutschland nutzbar ist, steht dort also nicht. Anthropic rät, tragende oder sicherheitsrelevante Teile in der Praxis zu testen, die Simulation ersetzt das nicht.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22-3.svg",
       "source": {
-        "name": "heise online",
-        "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html"
+        "name": "Anthropic Changelog",
+        "url": "https://claude.com/changelog/design-3d-parts-in-claude"
       },
       "sources": [
         {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html"
+          "name": "Anthropic Changelog",
+          "url": "https://claude.com/changelog/design-3d-parts-in-claude"
         }
       ],
       "tags": [
-        "Datenschutz",
-        "ChatGPT",
-        "Meta",
-        "DSGVO"
+        "Anthropic",
+        "Claude",
+        "3D",
+        "Beta"
       ],
-      "confidence": "medium"
+      "confidence": "high"
     }
   ],
   "sources": [
     {
-      "name": "Claude Release Notes",
-      "url": "https://claude.com/changelog/claude-finds-verification-codes"
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
     },
     {
-      "name": "n8n Blog",
-      "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
     },
     {
-      "name": "heise online",
-      "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html"
+      "name": "Anthropic Changelog",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude"
     }
   ]
 }

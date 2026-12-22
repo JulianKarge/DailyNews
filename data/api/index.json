@@ -4,11 +4,51 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-21T05:08:14Z",
-  "count": 194,
-  "latest_date": "2026-12-21",
+  "updated_at": "2026-12-22T05:07:17Z",
+  "count": 195,
+  "latest_date": "2026-12-22",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "weekday": "Dienstag",
+      "date_label": "Dienstag, 22.12.2026",
+      "title": "Daily AI News, Dienstag, 22.12.2026",
+      "dek": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, Opus 5.6 läuft nur mit eingeschalteter Datenspeicherung, und Claude 3D Builds startet als Beta für bezahlte Tarife.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Opus 5.6",
+        "Sonnet 5.6",
+        "Enterprise",
+        "Datenschutz",
+        "API",
+        "3D",
+        "Beta"
+      ],
+      "hero": {
+        "topic": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, Opus 5.6 läuft nur mit eingeschalteter Datenspeicherung, und Claude 3D Builds startet als Beta für bezahlte Tarife.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22.svg",
+        "image_alt": "Titelbild der KI-News vom 22.12.2026: der KIFlowstate-Ball, wachsam"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-22.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-22.html",
+      "item_count": 3,
+      "source_count": 3,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22.svg",
+      "mood": "alert",
+      "ball_take": "Neue Modelle sind schnell eingeschaltet. Ob Ihre Datenschutzregeln dazu passen, sollten Sie vorher nachsehen.",
+      "issue": 195,
+      "backfilled": false,
+      "categories": [
+        "models",
+        "tools"
+      ]
+    },
     {
       "id": "2026-12-21",
       "date": "2026-12-21",
