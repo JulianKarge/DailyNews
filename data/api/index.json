@@ -4,11 +4,54 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-22T05:07:17Z",
-  "count": 195,
-  "latest_date": "2026-12-22",
+  "updated_at": "2026-12-24T05:07:49Z",
+  "count": 196,
+  "latest_date": "2026-12-24",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-24",
+      "date": "2026-12-24",
+      "weekday": "Donnerstag",
+      "date_label": "Donnerstag, 24.12.2026",
+      "title": "Daily AI News, Donnerstag, 24.12.2026",
+      "dek": "Microsoft bringt Claude Opus 5.6 und Sonnet 5.6 in Copilot, das BSI veröffentlicht eine Prüfsystematik für KI-Systeme, und ein Gericht erklärt die Datenschutzbeschwerde eines KI-Assistenten für unwirksam.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "Claude",
+        "Datenschutz",
+        "BSI",
+        "Prüfung",
+        "Cloud",
+        "Sicherheit",
+        "Gericht",
+        "KI-Agenten",
+        "DSGVO"
+      ],
+      "hero": {
+        "topic": "Microsoft bringt Claude Opus 5.6 und Sonnet 5.6 in Copilot, das BSI veröffentlicht eine Prüfsystematik für KI-Systeme, und ein Gericht erklärt die Datenschutzbeschwerde eines KI-Assistenten für unwirksam.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24.svg",
+        "image_alt": "Titelbild der KI-News vom 24.12.2026: der KIFlowstate-Ball, wachsam"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-24.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-24.html",
+      "item_count": 3,
+      "source_count": 4,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24.svg",
+      "mood": "alert",
+      "ball_take": "Der Assistent darf Entwürfe schreiben, abschicken muss am Ende ein Mensch. Das Gericht sieht das offenbar ähnlich.",
+      "issue": 196,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "practice",
+        "rules"
+      ]
+    },
     {
       "id": "2026-12-22",
       "date": "2026-12-22",

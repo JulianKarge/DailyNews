@@ -1,135 +1,139 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-22",
-  "date": "2026-12-22",
-  "weekday": "Dienstag",
-  "date_label": "Dienstag, 22.12.2026",
-  "title": "Daily AI News, Dienstag, 22.12.2026",
-  "issue": 195,
-  "dek": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, Opus 5.6 läuft nur mit eingeschalteter Datenspeicherung, und Claude 3D Builds startet als Beta für bezahlte Tarife.",
-  "summary": "Anthropic hat am 21. Dezember gleich mehrere Neuerungen für Claude veröffentlicht. Für Betriebe zählen vor allem die Voreinstellungen: Enterprise-Organisationen sollten bis zum 5. Januar ihre Modelleinstellungen prüfen, und wer Opus 5.6 nutzen will, muss die Datenspeicherung akzeptieren.",
+  "id": "2026-12-24",
+  "date": "2026-12-24",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 24.12.2026",
+  "title": "Daily AI News, Donnerstag, 24.12.2026",
+  "issue": 196,
+  "dek": "Microsoft bringt Claude Opus 5.6 und Sonnet 5.6 in Copilot, das BSI veröffentlicht eine Prüfsystematik für KI-Systeme, und ein Gericht erklärt die Datenschutzbeschwerde eines KI-Assistenten für unwirksam.",
+  "summary": "Heute geht es um Verantwortung beim Einsatz von KI: Wer darf welches Modell im Betrieb freischalten, nach welchen Kriterien lässt sich ein KI-System prüfen, und wer haftet für das, was ein Assistent verschickt. Alle drei Meldungen betreffen Entscheidungen, die in Ihrem Betrieb bei Menschen bleiben.",
   "mood": "alert",
-  "ball_take": "Neue Modelle sind schnell eingeschaltet. Ob Ihre Datenschutzregeln dazu passen, sollten Sie vorher nachsehen.",
+  "ball_take": "Der Assistent darf Entwürfe schreiben, abschicken muss am Ende ein Mensch. Das Gericht sieht das offenbar ähnlich.",
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-22T05:07:17Z",
+  "generated_at": "2026-12-24T05:07:40Z",
   "tags": [
-    "Anthropic",
+    "Microsoft",
+    "Copilot",
     "Claude",
-    "Opus 5.6",
-    "Sonnet 5.6",
-    "Enterprise",
     "Datenschutz",
-    "API",
-    "3D",
-    "Beta"
+    "BSI",
+    "Prüfung",
+    "Cloud",
+    "Sicherheit",
+    "Gericht",
+    "KI-Agenten",
+    "DSGVO"
   ],
   "hero": {
-    "topic": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, Opus 5.6 läuft nur mit eingeschalteter Datenspeicherung, und Claude 3D Builds startet als Beta für bezahlte Tarife.",
+    "topic": "Microsoft bringt Claude Opus 5.6 und Sonnet 5.6 in Copilot, das BSI veröffentlicht eine Prüfsystematik für KI-Systeme, und ein Gericht erklärt die Datenschutzbeschwerde eines KI-Assistenten für unwirksam.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22.svg",
-    "image_alt": "Titelbild der KI-News vom 22.12.2026: der KIFlowstate-Ball, wachsam"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24.svg",
+    "image_alt": "Titelbild der KI-News vom 24.12.2026: der KIFlowstate-Ball, wachsam"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-22.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-22.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-24.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-24.html",
   "items": [
     {
-      "title": "Claude Opus 5.6 und Sonnet 5.6 sind allgemein verfügbar",
-      "summary": "Anthropic hat am 21. Dezember die Modelle Claude Opus 5.6 und Sonnet 5.6 veröffentlicht. Beide sind laut Changelog in den Claude-Apps und in Claude Code für bezahlte Tarife nutzbar, Sonnet 5.6 auch im kostenlosen Tarif. Die Preise auf der Claude Platform entsprechen denen der 5.5-Modelle.",
-      "why_it_matters": "In Enterprise-Organisationen sind beide Modelle zunächst ausgeschaltet. Ein Inhaber kann sie unter Organisationseinstellungen und Modelle aktivieren. Am 5. Januar werden Zugriff und Standardwerte laut Anthropic anhand der aktuellen Einstellungen angepasst, es sei denn, ein Inhaber widerspricht vorher. Wer eigene Anwendungen über die Schnittstelle betreibt, sollte beachten, dass strukturierte Ausgaben das Schema nicht mehr garantieren.",
-      "category": "models",
-      "category_label": "Modelle und Agenten",
-      "published": "2026-12-21",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22-1.svg",
+      "title": "Claude Opus 5.6 und Sonnet 5.6 sind jetzt in Microsoft Copilot",
+      "summary": "Microsoft hat am 22. Dezember angekündigt, dass Claude Opus 5.6 und Claude Sonnet 5.6 von Anthropic schrittweise in Copilot Cowork, Copilot Studio, Copilot Chat sowie Word, Excel und PowerPoint verfügbar werden. Administratoren steuern im Microsoft 365 Admin Center, welche Modelle in ihrer Organisation freigegeben sind.",
+      "why_it_matters": "Bei Sonnet 5.6 speichert Anthropic laut Microsoft keine Daten, bei Opus 5.6 ist die Datenspeicherung standardmäßig deaktiviert, und Organisationen ohne Berechtigung müssen sie aktiv freigeben. Prüfen Sie daher, was Ihre IT freigeben darf. Welche Lizenz nötig ist, nennt der Beitrag nicht, und zur Verfügbarkeit in der EU macht er keine Angaben. Die Verfügbarkeit kann je nach Region und Organisation abweichen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-22",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24-1.svg",
       "source": {
-        "name": "Anthropic Changelog",
-        "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+        "name": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
       },
       "sources": [
         {
-          "name": "Anthropic Changelog",
-          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+          "name": "Microsoft Copilot Blog",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
         }
       ],
       "tags": [
-        "Anthropic",
+        "Microsoft",
+        "Copilot",
         "Claude",
-        "Opus 5.6",
-        "Sonnet 5.6",
-        "Enterprise"
+        "Datenschutz"
       ],
       "confidence": "high"
     },
     {
-      "title": "Claude Opus 5.6 verlangt standardmäßig Datenspeicherung",
-      "summary": "Anthropic weist in einem Changelog-Eintrag vom 21. Dezember darauf hin, dass Claude Opus 5.6 eine eingeschaltete Datenspeicherung verlangt, egal ob man das Modell direkt bei Anthropic oder über einen Cloud-Anbieter nutzt. Betroffen sind auch Konten mit Zero Data Retention, also ohne Speicherung von Eingaben.",
-      "why_it_matters": "Wer über die API arbeitet und Zero Data Retention hat, ohne dafür für Opus 5.6 zugelassen zu sein, bekommt laut Anthropic Fehlermeldungen, bis die Speicherung eingeschaltet wird. Prüfen Sie vor einem Wechsel, ob Ihre Zulassung gilt, und klären Sie mit Ihrer Datenschutzbeauftragten oder Ihrem Datenschutzbeauftragten, ob die Speicherung zu Ihren Verträgen passt. Zur EU nennt die Seite nichts.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-21",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22-2.svg",
+      "title": "BSI veröffentlicht Prüfsystematik A5 für KI-Systeme",
+      "summary": "Das Bundesamt für Sicherheit in der Informationstechnik hat am 23. Dezember die finale Fassung der Prüfsystematik A5 vorgestellt. Sie bewertet die Vertrauenswürdigkeit von KI-Systemen und besteht aus einem allgemeinen Basismodul, einem Betriebsmodul für Cloud-Infrastruktur, einer Prüfmethodik und einem Leitfaden. Die Kriterien liegen auch maschinenlesbar vor.",
+      "why_it_matters": "A5 richtet sich an Anbieter und Betreiber von KI-Systemen sowie an alle, die deren Betrieb und Aufsicht verantworten. Wenn Sie KI-Dienste einkaufen, können Sie die Kriterien als Fragenliste an Ihren Anbieter nutzen. Das BSI will die Systematik weiterentwickeln.",
+      "category": "practice",
+      "category_label": "Praxis",
+      "published": "2026-12-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24-2.svg",
       "source": {
-        "name": "Anthropic Changelog",
-        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        "name": "BSI Pressemitteilung",
+        "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html"
       },
       "sources": [
         {
-          "name": "Anthropic Changelog",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+          "name": "BSI Pressemitteilung",
+          "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html"
+        }
+      ],
+      "tags": [
+        "BSI",
+        "Prüfung",
+        "Cloud",
+        "Sicherheit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Gericht: KI-Assistent kann keine Datenschutzbeschwerde einreichen",
+      "summary": "Das Verwaltungsgericht Düsseldorf hat per Gerichtsbescheid vom 3. Dezember eine Klage als unzulässig abgewiesen. Die Beschwerde bei der Datenschutzbehörde NRW war von einem KI-Assistenten verschickt worden, der im Auftrag des Klägers unterschrieb. Laut heise und beck-aktuell steht das Beschwerderecht nur Menschen zu, und dem Assistenten fehlt die Handlungsfähigkeit.",
+      "why_it_matters": "Wenn ein KI-Agent in Ihrem Namen Schreiben an Behörden schickt, kann das wirkungslos sein. Lassen Sie solche Post von einem Menschen prüfen und im eigenen Namen abschicken. Die Entscheidung ist noch nicht rechtskräftig, ein Antrag auf Zulassung der Berufung ist möglich.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-12-23",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24-3.svg",
+      "source": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html"
+      },
+      "sources": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html"
         },
         {
-          "name": "Anthropic Changelog: Opus 5.6 und Sonnet 5.6",
-          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+          "name": "beck-aktuell",
+          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-duesseldorf-29k944526-ki-assistent-klage-schriftsatz-nicht-beschwerdebefugt-datenschutz-2026-12-14"
         }
       ],
       "tags": [
-        "Anthropic",
-        "Claude",
+        "Gericht",
         "Datenschutz",
-        "Opus 5.6",
-        "API"
+        "KI-Agenten",
+        "DSGVO"
       ],
-      "confidence": "high"
-    },
-    {
-      "title": "Claude 3D Builds startet als Beta für Pro, Max und Ultra",
-      "summary": "Anthropic hat am 21. Dezember Claude 3D Builds als Beta eingeführt. Man beschreibt ein Objekt oder lädt Foto, Skizze oder CAD-Datei hoch, Claude erstellt ein 3D-Modell, das sich anpassen, in einer Simulation testen und als STL-, 3MF- oder STEP-Datei exportieren lässt. Dazu gibt es Bauanleitungen.",
-      "why_it_matters": "Für Handwerk, Werkstätten und kleine Konstruktionsbüros kann das bei Prototypen und einfachen Teilen helfen. Die Funktion setzt einen Pro-, Max- oder Ultra-Tarif voraus. Die Seite nennt keine Länder, ob sie in Deutschland nutzbar ist, steht dort also nicht. Anthropic rät, tragende oder sicherheitsrelevante Teile in der Praxis zu testen, die Simulation ersetzt das nicht.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-21",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-22-3.svg",
-      "source": {
-        "name": "Anthropic Changelog",
-        "url": "https://claude.com/changelog/design-3d-parts-in-claude"
-      },
-      "sources": [
-        {
-          "name": "Anthropic Changelog",
-          "url": "https://claude.com/changelog/design-3d-parts-in-claude"
-        }
-      ],
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "3D",
-        "Beta"
-      ],
-      "confidence": "high"
+      "confidence": "medium"
     }
   ],
   "sources": [
     {
-      "name": "Anthropic Changelog",
-      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+      "name": "Microsoft Copilot Blog",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
     },
     {
-      "name": "Anthropic Changelog",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      "name": "BSI Pressemitteilung",
+      "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html"
     },
     {
-      "name": "Anthropic Changelog",
-      "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html"
+    },
+    {
+      "name": "beck-aktuell",
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-duesseldorf-29k944526-ki-assistent-klage-schriftsatz-nicht-beschwerdebefugt-datenschutz-2026-12-14"
     }
   ]
 }

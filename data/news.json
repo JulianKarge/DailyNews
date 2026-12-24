@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-24",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 24.12.2026",
+    "title": "Daily AI News, Donnerstag, 24.12.2026",
+    "summary": "Microsoft bringt Claude Opus 5.6 und Sonnet 5.6 in Copilot, das BSI veröffentlicht eine Prüfsystematik für KI-Systeme, und ein Gericht erklärt die Datenschutzbeschwerde eines KI-Assistenten für unwirksam.",
+    "file": "pages/2026-12-24.html",
+    "markdownFile": "news/2026-12-24.md",
+    "tags": [
+      "Microsoft",
+      "Copilot",
+      "Claude",
+      "Datenschutz",
+      "BSI",
+      "Prüfung",
+      "Cloud",
+      "Sicherheit",
+      "Gericht",
+      "KI-Agenten",
+      "DSGVO"
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Copilot Blog",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
+      },
+      {
+        "label": "BSI Pressemitteilung",
+        "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html"
+      },
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html"
+      },
+      {
+        "label": "beck-aktuell",
+        "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-duesseldorf-29k944526-ki-assistent-klage-schriftsatz-nicht-beschwerdebefugt-datenschutz-2026-12-14"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "weekday": "Dienstag",
     "dateLabel": "Dienstag, 22.12.2026",
