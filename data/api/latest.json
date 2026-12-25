@@ -1,139 +1,139 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-24",
-  "date": "2026-12-24",
-  "weekday": "Donnerstag",
-  "date_label": "Donnerstag, 24.12.2026",
-  "title": "Daily AI News, Donnerstag, 24.12.2026",
-  "issue": 196,
-  "dek": "Microsoft bringt Claude Opus 5.6 und Sonnet 5.6 in Copilot, das BSI veröffentlicht eine Prüfsystematik für KI-Systeme, und ein Gericht erklärt die Datenschutzbeschwerde eines KI-Assistenten für unwirksam.",
-  "summary": "Heute geht es um Verantwortung beim Einsatz von KI: Wer darf welches Modell im Betrieb freischalten, nach welchen Kriterien lässt sich ein KI-System prüfen, und wer haftet für das, was ein Assistent verschickt. Alle drei Meldungen betreffen Entscheidungen, die in Ihrem Betrieb bei Menschen bleiben.",
-  "mood": "alert",
-  "ball_take": "Der Assistent darf Entwürfe schreiben, abschicken muss am Ende ein Mensch. Das Gericht sieht das offenbar ähnlich.",
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "weekday": "Freitag",
+  "date_label": "Freitag, 25.12.2026",
+  "title": "Daily AI News, Freitag, 25.12.2026",
+  "issue": 197,
+  "dek": "ChatGPT schreibt in Meetings mit und bekommt Sound per Textbefehl, außerdem verbietet ein Gericht in Amsterdam Meta den Verkauf seiner KI-Brillen in den Niederlanden.",
+  "summary": "Zwei Neuerungen in ChatGPT betreffen den Büroalltag: Meeting-Notizen auf dem Mac und Ton für eigene Projekte. Das Urteil gegen Meta zeigt, dass Aufnahmen von Dritten und ihre Nutzung für KI-Training datenschutzrechtlich ernst genommen werden.",
+  "mood": "curious",
+  "ball_take": "Ein Assistent, der still mithört, ist praktisch. Ich würde trotzdem vorher kurz in die Runde fragen.",
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-24T05:07:40Z",
+  "generated_at": "2026-12-25T05:08:15Z",
   "tags": [
-    "Microsoft",
-    "Copilot",
-    "Claude",
+    "ChatGPT",
+    "Business",
+    "Meetings",
+    "macOS",
+    "Sound",
+    "Codex",
+    "Bezahlte Tarife",
+    "Meta",
     "Datenschutz",
-    "BSI",
-    "Prüfung",
-    "Cloud",
-    "Sicherheit",
     "Gericht",
-    "KI-Agenten",
-    "DSGVO"
+    "KI-Brille"
   ],
   "hero": {
-    "topic": "Microsoft bringt Claude Opus 5.6 und Sonnet 5.6 in Copilot, das BSI veröffentlicht eine Prüfsystematik für KI-Systeme, und ein Gericht erklärt die Datenschutzbeschwerde eines KI-Assistenten für unwirksam.",
+    "topic": "ChatGPT schreibt in Meetings mit und bekommt Sound per Textbefehl, außerdem verbietet ein Gericht in Amsterdam Meta den Verkauf seiner KI-Brillen in den Niederlanden.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24.svg",
-    "image_alt": "Titelbild der KI-News vom 24.12.2026: der KIFlowstate-Ball, wachsam"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25.svg",
+    "image_alt": "Titelbild der KI-News vom 25.12.2026: der KIFlowstate-Ball, neugierig"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-24.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-24.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-25.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-25.html",
   "items": [
     {
-      "title": "Claude Opus 5.6 und Sonnet 5.6 sind jetzt in Microsoft Copilot",
-      "summary": "Microsoft hat am 22. Dezember angekündigt, dass Claude Opus 5.6 und Claude Sonnet 5.6 von Anthropic schrittweise in Copilot Cowork, Copilot Studio, Copilot Chat sowie Word, Excel und PowerPoint verfügbar werden. Administratoren steuern im Microsoft 365 Admin Center, welche Modelle in ihrer Organisation freigegeben sind.",
-      "why_it_matters": "Bei Sonnet 5.6 speichert Anthropic laut Microsoft keine Daten, bei Opus 5.6 ist die Datenspeicherung standardmäßig deaktiviert, und Organisationen ohne Berechtigung müssen sie aktiv freigeben. Prüfen Sie daher, was Ihre IT freigeben darf. Welche Lizenz nötig ist, nennt der Beitrag nicht, und zur Verfügbarkeit in der EU macht er keine Angaben. Die Verfügbarkeit kann je nach Region und Organisation abweichen.",
+      "title": "ChatGPT Business: Dot schreibt Meetings auf dem Mac mit",
+      "summary": "OpenAI hat am 22. Dezember in den Release Notes von ChatGPT eine neue Funktion für den Dot angekündigt. Mit Erlaubnis aller Beteiligten kann er ein Meeting mitschreiben, indem er den Ton des Computers abgreift, ohne als Teilnehmer beizutreten. Nach dem Ende der Aufnahme liefert er Notizen und Aufgaben, die in einem ChatGPT Space abgelegt werden.",
+      "why_it_matters": "Die Funktion wird weltweit schrittweise für berechtigte Business- und Enterprise-Nutzer in der macOS-App ausgerollt. Bei Enterprise muss ein Administrator sie zuerst freischalten. Die Quelle nennt keine Einschränkung für Europa. Klären Sie vor dem Einsatz, wie Sie die Zustimmung aller Gesprächspartner einholen, vor allem bei externen Teilnehmern.",
       "category": "tools",
       "category_label": "Werkzeuge",
       "published": "2026-12-22",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24-1.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25-1.svg",
       "source": {
-        "name": "Microsoft Copilot Blog",
-        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
+        "name": "OpenAI, ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-22"
       },
       "sources": [
         {
-          "name": "Microsoft Copilot Blog",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
+          "name": "OpenAI, ChatGPT Release Notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-22"
         }
       ],
       "tags": [
-        "Microsoft",
-        "Copilot",
-        "Claude",
-        "Datenschutz"
+        "ChatGPT",
+        "Business",
+        "Meetings",
+        "macOS"
       ],
       "confidence": "high"
     },
     {
-      "title": "BSI veröffentlicht Prüfsystematik A5 für KI-Systeme",
-      "summary": "Das Bundesamt für Sicherheit in der Informationstechnik hat am 23. Dezember die finale Fassung der Prüfsystematik A5 vorgestellt. Sie bewertet die Vertrauenswürdigkeit von KI-Systemen und besteht aus einem allgemeinen Basismodul, einem Betriebsmodul für Cloud-Infrastruktur, einer Prüfmethodik und einem Leitfaden. Die Kriterien liegen auch maschinenlesbar vor.",
-      "why_it_matters": "A5 richtet sich an Anbieter und Betreiber von KI-Systemen sowie an alle, die deren Betrieb und Aufsicht verantworten. Wenn Sie KI-Dienste einkaufen, können Sie die Kriterien als Fragenliste an Ihren Anbieter nutzen. Das BSI will die Systematik weiterentwickeln.",
-      "category": "practice",
-      "category_label": "Praxis",
+      "title": "ChatGPT erzeugt Geräusche, Musik und Sprache für Projekte",
+      "summary": "OpenAI meldet in den Release Notes vom 23. Dezember, dass sich in ChatGPT und Codex per Textbefehl Soundeffekte, Atmosphäre, Instrumentalmusik und Sprache zu einem Projekt hinzufügen lassen. Das geht bei einem bestehenden und bei einem neuen Projekt. Als Beispiel nennt OpenAI den Befehl, leisen Regen und ein Türknarren zu ergänzen.",
+      "why_it_matters": "Die Funktion wird weltweit für alle bezahlten ChatGPT-Tarife im Web und auf dem Desktop ausgerollt. In ChatGPT ist dafür höheres Reasoning nötig, über die API ist sie derzeit nicht verfügbar. Für Betriebe taugt das etwa für Hintergrundton in Erklär- oder Produktvideos. Prüfen Sie vor einer gewerblichen Nutzung selbst die Nutzungsbedingungen, dazu macht die Quelle keine Angabe.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
       "published": "2026-12-23",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24-2.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25-2.svg",
       "source": {
-        "name": "BSI Pressemitteilung",
-        "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html"
+        "name": "OpenAI, ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23"
       },
       "sources": [
         {
-          "name": "BSI Pressemitteilung",
-          "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html"
+          "name": "OpenAI, ChatGPT Release Notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23"
         }
       ],
       "tags": [
-        "BSI",
-        "Prüfung",
-        "Cloud",
-        "Sicherheit"
+        "ChatGPT",
+        "Sound",
+        "Codex",
+        "Bezahlte Tarife"
       ],
       "confidence": "high"
     },
     {
-      "title": "Gericht: KI-Assistent kann keine Datenschutzbeschwerde einreichen",
-      "summary": "Das Verwaltungsgericht Düsseldorf hat per Gerichtsbescheid vom 3. Dezember eine Klage als unzulässig abgewiesen. Die Beschwerde bei der Datenschutzbehörde NRW war von einem KI-Assistenten verschickt worden, der im Auftrag des Klägers unterschrieb. Laut heise und beck-aktuell steht das Beschwerderecht nur Menschen zu, und dem Assistenten fehlt die Handlungsfähigkeit.",
-      "why_it_matters": "Wenn ein KI-Agent in Ihrem Namen Schreiben an Behörden schickt, kann das wirkungslos sein. Lassen Sie solche Post von einem Menschen prüfen und im eigenen Namen abschicken. Die Entscheidung ist noch nicht rechtskräftig, ein Antrag auf Zulassung der Berufung ist möglich.",
+      "title": "Gericht in Amsterdam verbietet Verkauf von Metas KI-Brillen",
+      "summary": "Ein Gericht in Amsterdam hat Meta laut Handelsblatt den Verkauf seiner smarten Brillen in den Niederlanden untersagt. Die Richter sehen heimliche Aufnahmen und unzureichenden Schutz. Meta darf zudem Aufnahmen von in den Niederlanden lebenden Personen nicht verarbeiten und nicht für KI-Training nutzen. Meta legt Berufung gegen das Verkaufsverbot ein.",
+      "why_it_matters": "Das Verbot gilt nur für die Niederlande, der Fall zeigt aber, wie streng Aufnahmen Dritter und ihre Nutzung für KI-Training bewertet werden. Wenn Mitarbeitende solche Brillen bei Kunden, in der Werkstatt oder im Büro tragen, sollten Sie das intern regeln. Ab dem 18. Januar 2027 drohen Meta Zwangsgelder von 100.000 Euro pro Tag, höchstens zehn Millionen Euro.",
       "category": "rules",
       "category_label": "Regeln und Recht",
-      "published": "2026-12-23",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-24-3.svg",
+      "published": "2026-12-24",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25-3.svg",
       "source": {
-        "name": "heise online",
-        "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html"
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
       },
       "sources": [
         {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html"
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
         },
         {
-          "name": "beck-aktuell",
-          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-duesseldorf-29k944526-ki-assistent-klage-schriftsatz-nicht-beschwerdebefugt-datenschutz-2026-12-14"
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
         }
       ],
       "tags": [
-        "Gericht",
+        "Meta",
         "Datenschutz",
-        "KI-Agenten",
-        "DSGVO"
+        "Gericht",
+        "KI-Brille"
       ],
       "confidence": "medium"
     }
   ],
   "sources": [
     {
-      "name": "Microsoft Copilot Blog",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
+      "name": "OpenAI, ChatGPT Release Notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-22"
     },
     {
-      "name": "BSI Pressemitteilung",
-      "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html"
+      "name": "OpenAI, ChatGPT Release Notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23"
     },
     {
-      "name": "heise online",
-      "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html"
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
     },
     {
-      "name": "beck-aktuell",
-      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-duesseldorf-29k944526-ki-assistent-klage-schriftsatz-nicht-beschwerdebefugt-datenschutz-2026-12-14"
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
     }
   ]
 }

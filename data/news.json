@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-25",
+    "weekday": "Freitag",
+    "dateLabel": "Freitag, 25.12.2026",
+    "title": "Daily AI News, Freitag, 25.12.2026",
+    "summary": "ChatGPT schreibt in Meetings mit und bekommt Sound per Textbefehl, außerdem verbietet ein Gericht in Amsterdam Meta den Verkauf seiner KI-Brillen in den Niederlanden.",
+    "file": "pages/2026-12-25.html",
+    "markdownFile": "news/2026-12-25.md",
+    "tags": [
+      "ChatGPT",
+      "Business",
+      "Meetings",
+      "macOS",
+      "Sound",
+      "Codex",
+      "Bezahlte Tarife",
+      "Meta",
+      "Datenschutz",
+      "Gericht",
+      "KI-Brille"
+    ],
+    "sources": [
+      {
+        "label": "OpenAI, ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-22"
+      },
+      {
+        "label": "OpenAI, ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23"
+      },
+      {
+        "label": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
+      },
+      {
+        "label": "The Next Web",
+        "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "weekday": "Donnerstag",
     "dateLabel": "Donnerstag, 24.12.2026",

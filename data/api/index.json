@@ -4,11 +4,53 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-24T05:07:49Z",
-  "count": 196,
-  "latest_date": "2026-12-24",
+  "updated_at": "2026-12-25T05:08:15Z",
+  "count": 197,
+  "latest_date": "2026-12-25",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "weekday": "Freitag",
+      "date_label": "Freitag, 25.12.2026",
+      "title": "Daily AI News, Freitag, 25.12.2026",
+      "dek": "ChatGPT schreibt in Meetings mit und bekommt Sound per Textbefehl, außerdem verbietet ein Gericht in Amsterdam Meta den Verkauf seiner KI-Brillen in den Niederlanden.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "ChatGPT",
+        "Business",
+        "Meetings",
+        "macOS",
+        "Sound",
+        "Codex",
+        "Bezahlte Tarife",
+        "Meta",
+        "Datenschutz",
+        "Gericht",
+        "KI-Brille"
+      ],
+      "hero": {
+        "topic": "ChatGPT schreibt in Meetings mit und bekommt Sound per Textbefehl, außerdem verbietet ein Gericht in Amsterdam Meta den Verkauf seiner KI-Brillen in den Niederlanden.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25.svg",
+        "image_alt": "Titelbild der KI-News vom 25.12.2026: der KIFlowstate-Ball, neugierig"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-25.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-25.html",
+      "item_count": 3,
+      "source_count": 4,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25.svg",
+      "mood": "curious",
+      "ball_take": "Ein Assistent, der still mithört, ist praktisch. Ich würde trotzdem vorher kurz in die Runde fragen.",
+      "issue": 197,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "rules"
+      ]
+    },
     {
       "id": "2026-12-24",
       "date": "2026-12-24",
