@@ -4,11 +4,54 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-25T05:08:15Z",
-  "count": 197,
-  "latest_date": "2026-12-25",
+  "updated_at": "2026-12-26T05:08:43Z",
+  "count": 198,
+  "latest_date": "2026-12-26",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "weekday": "Samstag",
+      "date_label": "Samstag, 26.12.2026",
+      "title": "Daily AI News, Samstag, 26.12.2026",
+      "dek": "Claude Duet lässt Sie Modell und Denkaufwand selbst wählen, die Aufgaben-App Things lässt sich mit ChatGPT und Claude verbinden, und heise iX erklärt, welche EU-Pflichten 2027 greifen.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Claude",
+        "Claude Duet",
+        "Modellwahl",
+        "Tarife",
+        "Things",
+        "MCP",
+        "ChatGPT",
+        "Beta",
+        "Produkthaftung",
+        "Cyber Resilience Act",
+        "KI-Verordnung",
+        "EU"
+      ],
+      "hero": {
+        "topic": "Claude Duet lässt Sie Modell und Denkaufwand selbst wählen, die Aufgaben-App Things lässt sich mit ChatGPT und Claude verbinden, und heise iX erklärt, welche EU-Pflichten 2027 greifen.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26.svg",
+        "image_alt": "Titelbild der KI-News vom 26.12.2026: der KIFlowstate-Ball, entspannt"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-26.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-26.html",
+      "item_count": 3,
+      "source_count": 4,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26.svg",
+      "mood": "calm",
+      "ball_take": "Ein ruhiger Tag zwischen den Jahren. Genau die richtige Zeit, um Fristen für 2027 in den Kalender zu schreiben.",
+      "issue": 198,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "rules"
+      ]
+    },
     {
       "id": "2026-12-25",
       "date": "2026-12-25",

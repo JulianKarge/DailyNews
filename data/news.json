@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-26",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 26.12.2026",
+    "title": "Daily AI News, Samstag, 26.12.2026",
+    "summary": "Claude Duet lässt Sie Modell und Denkaufwand selbst wählen, die Aufgaben-App Things lässt sich mit ChatGPT und Claude verbinden, und heise iX erklärt, welche EU-Pflichten 2027 greifen.",
+    "file": "pages/2026-12-26.html",
+    "markdownFile": "news/2026-12-26.md",
+    "tags": [
+      "Claude",
+      "Claude Duet",
+      "Modellwahl",
+      "Tarife",
+      "Things",
+      "MCP",
+      "ChatGPT",
+      "Beta",
+      "Produkthaftung",
+      "Cyber Resilience Act",
+      "KI-Verordnung",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Claude Changelog",
+        "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+      },
+      {
+        "label": "Things Blog (Cultured Code)",
+        "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      },
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "weekday": "Freitag",
     "dateLabel": "Freitag, 25.12.2026",

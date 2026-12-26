@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 26.12.2026",
+  "title": "Daily AI News, Samstag, 26.12.2026",
+  "issue": 198,
+  "dek": "Claude Duet lässt Sie Modell und Denkaufwand selbst wählen, die Aufgaben-App Things lässt sich mit ChatGPT und Claude verbinden, und heise iX erklärt, welche EU-Pflichten 2027 greifen.",
+  "summary": "Zwischen den Feiertagen gibt es keine großen Sprünge, aber drei Dinge, die den Alltag betreffen: mehr Kontrolle in Claude, ein neuer Zugang zu einem beliebten Aufgaben-Werkzeug und der Blick auf Pflichten, die im neuen Jahr konkret werden. Wer Software oder KI anbietet, sollte die Haftungsregeln im Blick behalten.",
+  "mood": "calm",
+  "ball_take": "Ein ruhiger Tag zwischen den Jahren. Genau die richtige Zeit, um Fristen für 2027 in den Kalender zu schreiben.",
+  "fact": {
+    "value": "11.12.2027",
+    "label": "beginnen laut heise iX die Hauptpflichten des Cyber Resilience Act für neue Produkte."
+  },
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-26T05:08:36Z",
+  "tags": [
+    "Claude",
+    "Claude Duet",
+    "Modellwahl",
+    "Tarife",
+    "Things",
+    "MCP",
+    "ChatGPT",
+    "Beta",
+    "Produkthaftung",
+    "Cyber Resilience Act",
+    "KI-Verordnung",
+    "EU"
+  ],
+  "hero": {
+    "topic": "Claude Duet lässt Sie Modell und Denkaufwand selbst wählen, die Aufgaben-App Things lässt sich mit ChatGPT und Claude verbinden, und heise iX erklärt, welche EU-Pflichten 2027 greifen.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26.svg",
+    "image_alt": "Titelbild der KI-News vom 26.12.2026: der KIFlowstate-Ball, entspannt"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-26.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-26.html",
+  "items": [
+    {
+      "title": "Claude Duet: Modell und Denkaufwand selbst wählen",
+      "summary": "Anthropic hat am 21. Dezember 2026 im Änderungsprotokoll von Claude vermerkt, dass sich in Claude Duet in den Einstellungen nun ein Modell und eine Stufe für den Denkaufwand wählen lassen. Die Wahl gilt für den Chat und für die Aufgaben, die Sie dort starten.",
+      "why_it_matters": "Die Auswahl gibt es in den Tarifen Pro, Max und Ultra. In Team-Tarifen gibt es sie nur, wenn die Einstellungen der Organisation das erlauben, und welche Modelle erscheinen, hängt von Tarif und Organisation ab. Die Seite sagt nichts zur Verfügbarkeit in der EU. Prüfen Sie deshalb in Ihrem Konto, was angezeigt wird, bevor Sie Abläufe darauf aufbauen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26-1.svg",
+      "source": {
+        "name": "Claude Changelog",
+        "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+      },
+      "sources": [
+        {
+          "name": "Claude Changelog",
+          "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+        }
+      ],
+      "tags": [
+        "Claude",
+        "Claude Duet",
+        "Modellwahl",
+        "Tarife"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Things lässt sich per MCP mit ChatGPT und Claude verbinden",
+      "summary": "Cultured Code, der Hersteller der Aufgaben-App Things, hat am 22. Dezember 2026 mit Version 3.26 eine Anbindung per Model Context Protocol (MCP) als öffentliche Beta gestartet. MCP ist ein Standard, über den KI-Assistenten auf andere Programme zugreifen. Es gibt einen lokalen Server auf dem Mac und einen Cloud-Server für mobile KI-Apps wie ChatGPT, Claude oder Grok.",
+      "why_it_matters": "Der Mac-Server darf Aufgaben lesen und ändern, der Cloud-Server kann nur neue Aufgaben und Projekte anlegen. Beide Verbindungen sind ausgeschaltet, bis Sie sie selbst einrichten. Der Hersteller weist darauf hin, dass die abgerufenen Daten im Chatverlauf beim KI-Anbieter landen. Prüfen Sie vor dem Einschalten, ob das für Ihre Aufgabenlisten in Ordnung ist, besonders bei Kundennamen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-22",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26-2.svg",
+      "source": {
+        "name": "Things Blog (Cultured Code)",
+        "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"
+      },
+      "sources": [
+        {
+          "name": "Things Blog (Cultured Code)",
+          "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        }
+      ],
+      "tags": [
+        "Things",
+        "MCP",
+        "ChatGPT",
+        "Claude",
+        "Beta"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "heise iX: 2027 wird aus Regulierung Umsetzung",
+      "summary": "Autor Tobias Haar beschreibt am 24. Dezember 2026 in heise iX, dass die EU-Digitalregeln 2027 weniger neue Gesetze bringen und mehr Pflichten, die schon beschlossen sind. Er nennt unter anderem das neue deutsche Produkthaftungsgesetz, das seit dem 9. Dezember 2026 gilt und Software einschließlich KI-Systemen als Produkt behandelt.",
+      "why_it_matters": "Laut Artikel entfallen dabei die Haftungsobergrenze und der Selbstbehalt bei Sachschäden. Die Regeln gelten nur für Produkte, die nach dem 9. Dezember 2026 in Verkehr kommen oder danach wesentlich geändert werden. Wenn Sie Software oder KI-Lösungen anbieten oder anpassen, sollten Sie die Haftung und Ihre Verträge prüfen. Die Hauptpflichten des Cyber Resilience Act beginnen laut Artikel am 11. Dezember 2027.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-12-24",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26-3.svg",
+      "source": {
+        "name": "heise online",
+        "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html"
+      },
+      "sources": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html"
+        }
+      ],
+      "tags": [
+        "Produkthaftung",
+        "Cyber Resilience Act",
+        "KI-Verordnung",
+        "EU"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude Changelog",
+      "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+    },
+    {
+      "name": "Things Blog (Cultured Code)",
+      "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html"
+    }
+  ]
+}

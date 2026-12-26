@@ -1,139 +1,145 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-25",
-  "date": "2026-12-25",
-  "weekday": "Freitag",
-  "date_label": "Freitag, 25.12.2026",
-  "title": "Daily AI News, Freitag, 25.12.2026",
-  "issue": 197,
-  "dek": "ChatGPT schreibt in Meetings mit und bekommt Sound per Textbefehl, außerdem verbietet ein Gericht in Amsterdam Meta den Verkauf seiner KI-Brillen in den Niederlanden.",
-  "summary": "Zwei Neuerungen in ChatGPT betreffen den Büroalltag: Meeting-Notizen auf dem Mac und Ton für eigene Projekte. Das Urteil gegen Meta zeigt, dass Aufnahmen von Dritten und ihre Nutzung für KI-Training datenschutzrechtlich ernst genommen werden.",
-  "mood": "curious",
-  "ball_take": "Ein Assistent, der still mithört, ist praktisch. Ich würde trotzdem vorher kurz in die Runde fragen.",
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 26.12.2026",
+  "title": "Daily AI News, Samstag, 26.12.2026",
+  "issue": 198,
+  "dek": "Claude Duet lässt Sie Modell und Denkaufwand selbst wählen, die Aufgaben-App Things lässt sich mit ChatGPT und Claude verbinden, und heise iX erklärt, welche EU-Pflichten 2027 greifen.",
+  "summary": "Zwischen den Feiertagen gibt es keine großen Sprünge, aber drei Dinge, die den Alltag betreffen: mehr Kontrolle in Claude, ein neuer Zugang zu einem beliebten Aufgaben-Werkzeug und der Blick auf Pflichten, die im neuen Jahr konkret werden. Wer Software oder KI anbietet, sollte die Haftungsregeln im Blick behalten.",
+  "mood": "calm",
+  "ball_take": "Ein ruhiger Tag zwischen den Jahren. Genau die richtige Zeit, um Fristen für 2027 in den Kalender zu schreiben.",
+  "fact": {
+    "value": "11.12.2027",
+    "label": "beginnen laut heise iX die Hauptpflichten des Cyber Resilience Act für neue Produkte."
+  },
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-25T05:08:15Z",
+  "generated_at": "2026-12-26T05:08:36Z",
   "tags": [
+    "Claude",
+    "Claude Duet",
+    "Modellwahl",
+    "Tarife",
+    "Things",
+    "MCP",
     "ChatGPT",
-    "Business",
-    "Meetings",
-    "macOS",
-    "Sound",
-    "Codex",
-    "Bezahlte Tarife",
-    "Meta",
-    "Datenschutz",
-    "Gericht",
-    "KI-Brille"
+    "Beta",
+    "Produkthaftung",
+    "Cyber Resilience Act",
+    "KI-Verordnung",
+    "EU"
   ],
   "hero": {
-    "topic": "ChatGPT schreibt in Meetings mit und bekommt Sound per Textbefehl, außerdem verbietet ein Gericht in Amsterdam Meta den Verkauf seiner KI-Brillen in den Niederlanden.",
+    "topic": "Claude Duet lässt Sie Modell und Denkaufwand selbst wählen, die Aufgaben-App Things lässt sich mit ChatGPT und Claude verbinden, und heise iX erklärt, welche EU-Pflichten 2027 greifen.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25.svg",
-    "image_alt": "Titelbild der KI-News vom 25.12.2026: der KIFlowstate-Ball, neugierig"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26.svg",
+    "image_alt": "Titelbild der KI-News vom 26.12.2026: der KIFlowstate-Ball, entspannt"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-25.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-25.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-26.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-26.html",
   "items": [
     {
-      "title": "ChatGPT Business: Dot schreibt Meetings auf dem Mac mit",
-      "summary": "OpenAI hat am 22. Dezember in den Release Notes von ChatGPT eine neue Funktion für den Dot angekündigt. Mit Erlaubnis aller Beteiligten kann er ein Meeting mitschreiben, indem er den Ton des Computers abgreift, ohne als Teilnehmer beizutreten. Nach dem Ende der Aufnahme liefert er Notizen und Aufgaben, die in einem ChatGPT Space abgelegt werden.",
-      "why_it_matters": "Die Funktion wird weltweit schrittweise für berechtigte Business- und Enterprise-Nutzer in der macOS-App ausgerollt. Bei Enterprise muss ein Administrator sie zuerst freischalten. Die Quelle nennt keine Einschränkung für Europa. Klären Sie vor dem Einsatz, wie Sie die Zustimmung aller Gesprächspartner einholen, vor allem bei externen Teilnehmern.",
+      "title": "Claude Duet: Modell und Denkaufwand selbst wählen",
+      "summary": "Anthropic hat am 21. Dezember 2026 im Änderungsprotokoll von Claude vermerkt, dass sich in Claude Duet in den Einstellungen nun ein Modell und eine Stufe für den Denkaufwand wählen lassen. Die Wahl gilt für den Chat und für die Aufgaben, die Sie dort starten.",
+      "why_it_matters": "Die Auswahl gibt es in den Tarifen Pro, Max und Ultra. In Team-Tarifen gibt es sie nur, wenn die Einstellungen der Organisation das erlauben, und welche Modelle erscheinen, hängt von Tarif und Organisation ab. Die Seite sagt nichts zur Verfügbarkeit in der EU. Prüfen Sie deshalb in Ihrem Konto, was angezeigt wird, bevor Sie Abläufe darauf aufbauen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-21",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26-1.svg",
+      "source": {
+        "name": "Claude Changelog",
+        "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+      },
+      "sources": [
+        {
+          "name": "Claude Changelog",
+          "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+        }
+      ],
+      "tags": [
+        "Claude",
+        "Claude Duet",
+        "Modellwahl",
+        "Tarife"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Things lässt sich per MCP mit ChatGPT und Claude verbinden",
+      "summary": "Cultured Code, der Hersteller der Aufgaben-App Things, hat am 22. Dezember 2026 mit Version 3.26 eine Anbindung per Model Context Protocol (MCP) als öffentliche Beta gestartet. MCP ist ein Standard, über den KI-Assistenten auf andere Programme zugreifen. Es gibt einen lokalen Server auf dem Mac und einen Cloud-Server für mobile KI-Apps wie ChatGPT, Claude oder Grok.",
+      "why_it_matters": "Der Mac-Server darf Aufgaben lesen und ändern, der Cloud-Server kann nur neue Aufgaben und Projekte anlegen. Beide Verbindungen sind ausgeschaltet, bis Sie sie selbst einrichten. Der Hersteller weist darauf hin, dass die abgerufenen Daten im Chatverlauf beim KI-Anbieter landen. Prüfen Sie vor dem Einschalten, ob das für Ihre Aufgabenlisten in Ordnung ist, besonders bei Kundennamen.",
       "category": "tools",
       "category_label": "Werkzeuge",
       "published": "2026-12-22",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25-1.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26-2.svg",
       "source": {
-        "name": "OpenAI, ChatGPT Release Notes",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-22"
+        "name": "Things Blog (Cultured Code)",
+        "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"
       },
       "sources": [
         {
-          "name": "OpenAI, ChatGPT Release Notes",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-22"
+          "name": "Things Blog (Cultured Code)",
+          "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
         }
       ],
       "tags": [
+        "Things",
+        "MCP",
         "ChatGPT",
-        "Business",
-        "Meetings",
-        "macOS"
+        "Claude",
+        "Beta"
       ],
       "confidence": "high"
     },
     {
-      "title": "ChatGPT erzeugt Geräusche, Musik und Sprache für Projekte",
-      "summary": "OpenAI meldet in den Release Notes vom 23. Dezember, dass sich in ChatGPT und Codex per Textbefehl Soundeffekte, Atmosphäre, Instrumentalmusik und Sprache zu einem Projekt hinzufügen lassen. Das geht bei einem bestehenden und bei einem neuen Projekt. Als Beispiel nennt OpenAI den Befehl, leisen Regen und ein Türknarren zu ergänzen.",
-      "why_it_matters": "Die Funktion wird weltweit für alle bezahlten ChatGPT-Tarife im Web und auf dem Desktop ausgerollt. In ChatGPT ist dafür höheres Reasoning nötig, über die API ist sie derzeit nicht verfügbar. Für Betriebe taugt das etwa für Hintergrundton in Erklär- oder Produktvideos. Prüfen Sie vor einer gewerblichen Nutzung selbst die Nutzungsbedingungen, dazu macht die Quelle keine Angabe.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-23",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25-2.svg",
-      "source": {
-        "name": "OpenAI, ChatGPT Release Notes",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23"
-      },
-      "sources": [
-        {
-          "name": "OpenAI, ChatGPT Release Notes",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23"
-        }
-      ],
-      "tags": [
-        "ChatGPT",
-        "Sound",
-        "Codex",
-        "Bezahlte Tarife"
-      ],
-      "confidence": "high"
-    },
-    {
-      "title": "Gericht in Amsterdam verbietet Verkauf von Metas KI-Brillen",
-      "summary": "Ein Gericht in Amsterdam hat Meta laut Handelsblatt den Verkauf seiner smarten Brillen in den Niederlanden untersagt. Die Richter sehen heimliche Aufnahmen und unzureichenden Schutz. Meta darf zudem Aufnahmen von in den Niederlanden lebenden Personen nicht verarbeiten und nicht für KI-Training nutzen. Meta legt Berufung gegen das Verkaufsverbot ein.",
-      "why_it_matters": "Das Verbot gilt nur für die Niederlande, der Fall zeigt aber, wie streng Aufnahmen Dritter und ihre Nutzung für KI-Training bewertet werden. Wenn Mitarbeitende solche Brillen bei Kunden, in der Werkstatt oder im Büro tragen, sollten Sie das intern regeln. Ab dem 18. Januar 2027 drohen Meta Zwangsgelder von 100.000 Euro pro Tag, höchstens zehn Millionen Euro.",
+      "title": "heise iX: 2027 wird aus Regulierung Umsetzung",
+      "summary": "Autor Tobias Haar beschreibt am 24. Dezember 2026 in heise iX, dass die EU-Digitalregeln 2027 weniger neue Gesetze bringen und mehr Pflichten, die schon beschlossen sind. Er nennt unter anderem das neue deutsche Produkthaftungsgesetz, das seit dem 9. Dezember 2026 gilt und Software einschließlich KI-Systemen als Produkt behandelt.",
+      "why_it_matters": "Laut Artikel entfallen dabei die Haftungsobergrenze und der Selbstbehalt bei Sachschäden. Die Regeln gelten nur für Produkte, die nach dem 9. Dezember 2026 in Verkehr kommen oder danach wesentlich geändert werden. Wenn Sie Software oder KI-Lösungen anbieten oder anpassen, sollten Sie die Haftung und Ihre Verträge prüfen. Die Hauptpflichten des Cyber Resilience Act beginnen laut Artikel am 11. Dezember 2027.",
       "category": "rules",
       "category_label": "Regeln und Recht",
       "published": "2026-12-24",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-25-3.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-26-3.svg",
       "source": {
-        "name": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
+        "name": "heise online",
+        "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html"
       },
       "sources": [
         {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
-        },
-        {
-          "name": "The Next Web",
-          "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
+          "name": "heise online",
+          "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html"
         }
       ],
       "tags": [
-        "Meta",
-        "Datenschutz",
-        "Gericht",
-        "KI-Brille"
+        "Produkthaftung",
+        "Cyber Resilience Act",
+        "KI-Verordnung",
+        "EU"
       ],
       "confidence": "medium"
     }
   ],
   "sources": [
     {
-      "name": "OpenAI, ChatGPT Release Notes",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-22"
+      "name": "Claude Changelog",
+      "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
     },
     {
-      "name": "OpenAI, ChatGPT Release Notes",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23"
+      "name": "Things Blog (Cultured Code)",
+      "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"
     },
     {
-      "name": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     },
     {
-      "name": "The Next Web",
-      "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
+      "name": "heise online",
+      "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html"
     }
   ]
 }
