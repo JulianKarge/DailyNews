@@ -4,11 +4,53 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-26T05:08:43Z",
-  "count": 198,
-  "latest_date": "2026-12-26",
+  "updated_at": "2026-12-27T05:08:51Z",
+  "count": 199,
+  "latest_date": "2026-12-27",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-27",
+      "date": "2026-12-27",
+      "weekday": "Sonntag",
+      "date_label": "Sonntag, 27.12.2026",
+      "title": "Daily AI News, Sonntag, 27.12.2026",
+      "dek": "Claude-Projekte können sich in der Beta gegenseitig Nachrichten schicken, eine Science-Studie zeigt, dass Chatbots bei Medizinfragen unter Druck einknicken, und Bain meldet wachsende Ablehnung von KI-Inhalten.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Claude",
+        "Projekte",
+        "Beta",
+        "Studie",
+        "Chatbots",
+        "Sicherheit",
+        "Science",
+        "Bain",
+        "Umfrage",
+        "KI-Inhalte",
+        "Kunden"
+      ],
+      "hero": {
+        "topic": "Claude-Projekte können sich in der Beta gegenseitig Nachrichten schicken, eine Science-Studie zeigt, dass Chatbots bei Medizinfragen unter Druck einknicken, und Bain meldet wachsende Ablehnung von KI-Inhalten.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-27.svg",
+        "image_alt": "Titelbild der KI-News vom 27.12.2026: der KIFlowstate-Ball, neugierig"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-27.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-27.html",
+      "item_count": 3,
+      "source_count": 4,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-27.svg",
+      "mood": "curious",
+      "ball_take": "Chatbots geben nach, wenn man oft genug nachhakt. Bei Fakten würde ich deshalb lieber einmal mehr gegenprüfen.",
+      "issue": 199,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "study"
+      ]
+    },
     {
       "id": "2026-12-26",
       "date": "2026-12-26",

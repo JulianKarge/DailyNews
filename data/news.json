@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-27",
+    "weekday": "Sonntag",
+    "dateLabel": "Sonntag, 27.12.2026",
+    "title": "Daily AI News, Sonntag, 27.12.2026",
+    "summary": "Claude-Projekte können sich in der Beta gegenseitig Nachrichten schicken, eine Science-Studie zeigt, dass Chatbots bei Medizinfragen unter Druck einknicken, und Bain meldet wachsende Ablehnung von KI-Inhalten.",
+    "file": "pages/2026-12-27.html",
+    "markdownFile": "news/2026-12-27.md",
+    "tags": [
+      "Claude",
+      "Projekte",
+      "Beta",
+      "Studie",
+      "Chatbots",
+      "Sicherheit",
+      "Science",
+      "Bain",
+      "Umfrage",
+      "KI-Inhalte",
+      "Kunden"
+    ],
+    "sources": [
+      {
+        "label": "Claude Release Notes",
+        "url": "https://claude.com/changelog/projects-can-message-each-other"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
+      {
+        "label": "t3n",
+        "url": "https://t3n.de/news/die-offenheit-gegenueber-ki-inhalten-nimmt-zu-die-ablehnung-waechst-allerdings-noch-staerker-1779973"
+      },
+      {
+        "label": "Bain & Company",
+        "url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "weekday": "Samstag",
     "dateLabel": "Samstag, 26.12.2026",
