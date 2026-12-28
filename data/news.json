@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-28",
+    "weekday": "Montag",
+    "dateLabel": "Montag, 28.12.2026",
+    "title": "Daily AI News, Montag, 28.12.2026",
+    "summary": "Mistral meldet einen Sicherheitsvorfall in Test- und Arbeitsumgebungen, Google sperrt Gemini für Angriffe auf Verschlüsselung, und ein Test zeigt Schwächen eines KI-Text-Detektors.",
+    "file": "pages/2026-12-28.html",
+    "markdownFile": "news/2026-12-28.md",
+    "tags": [
+      "Mistral",
+      "Sicherheitsvorfall",
+      "Vibe",
+      "Zugangsdaten",
+      "Google",
+      "Gemini",
+      "Verschlüsselung",
+      "Nutzungsregeln",
+      "Pangram",
+      "KI-Erkennung",
+      "Test",
+      "Personal"
+    ],
+    "sources": [
+      {
+        "label": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html"
+      },
+      {
+        "label": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      },
+      {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/"
+      },
+      {
+        "label": "XDA-Developers",
+        "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "weekday": "Sonntag",
     "dateLabel": "Sonntag, 27.12.2026",

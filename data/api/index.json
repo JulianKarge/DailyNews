@@ -4,11 +4,54 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-27T05:08:51Z",
-  "count": 199,
-  "latest_date": "2026-12-27",
+  "updated_at": "2026-12-28T05:08:07Z",
+  "count": 200,
+  "latest_date": "2026-12-28",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "weekday": "Montag",
+      "date_label": "Montag, 28.12.2026",
+      "title": "Daily AI News, Montag, 28.12.2026",
+      "dek": "Mistral meldet einen Sicherheitsvorfall in Test- und Arbeitsumgebungen, Google sperrt Gemini für Angriffe auf Verschlüsselung, und ein Test zeigt Schwächen eines KI-Text-Detektors.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Mistral",
+        "Sicherheitsvorfall",
+        "Vibe",
+        "Zugangsdaten",
+        "Google",
+        "Gemini",
+        "Verschlüsselung",
+        "Nutzungsregeln",
+        "Pangram",
+        "KI-Erkennung",
+        "Test",
+        "Personal"
+      ],
+      "hero": {
+        "topic": "Mistral meldet einen Sicherheitsvorfall in Test- und Arbeitsumgebungen, Google sperrt Gemini für Angriffe auf Verschlüsselung, und ein Test zeigt Schwächen eines KI-Text-Detektors.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28.svg",
+        "image_alt": "Titelbild der KI-News vom 28.12.2026: der KIFlowstate-Ball, wachsam"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-28.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-28.html",
+      "item_count": 3,
+      "source_count": 6,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28.svg",
+      "mood": "alert",
+      "ball_take": "Ein Prüfwerkzeug, das sich vom Jahr im Text beeindrucken lässt, würde ich nicht als Richter einsetzen.",
+      "issue": 200,
+      "backfilled": false,
+      "categories": [
+        "security",
+        "study"
+      ]
+    },
     {
       "id": "2026-12-27",
       "date": "2026-12-27",

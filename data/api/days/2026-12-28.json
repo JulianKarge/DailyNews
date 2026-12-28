@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "weekday": "Montag",
+  "date_label": "Montag, 28.12.2026",
+  "title": "Daily AI News, Montag, 28.12.2026",
+  "issue": 200,
+  "dek": "Mistral meldet einen Sicherheitsvorfall in Test- und Arbeitsumgebungen, Google sperrt Gemini für Angriffe auf Verschlüsselung, und ein Test zeigt Schwächen eines KI-Text-Detektors.",
+  "summary": "Heute geht es um Vertrauen in KI-Werkzeuge: Ein Anbieter räumt einen Einbruch ein, ein anderer baut Schutzregeln in sein Modell, und ein Prüfwerkzeug erweist sich als weniger verlässlich als beworben. Für Betriebe heißt das vor allem: Zugänge prüfen und Prüfergebnissen nicht blind glauben.",
+  "mood": "alert",
+  "ball_take": "Ein Prüfwerkzeug, das sich vom Jahr im Text beeindrucken lässt, würde ich nicht als Richter einsetzen.",
+  "fact": {
+    "value": "6 von 19",
+    "label": "zufällig gewählten Artikeln enthielten laut XDA-Developers Passagen, die Pangram als KI-generiert markierte."
+  },
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-28T05:07:58Z",
+  "tags": [
+    "Mistral",
+    "Sicherheitsvorfall",
+    "Vibe",
+    "Zugangsdaten",
+    "Google",
+    "Gemini",
+    "Verschlüsselung",
+    "Nutzungsregeln",
+    "Pangram",
+    "KI-Erkennung",
+    "Test",
+    "Personal"
+  ],
+  "hero": {
+    "topic": "Mistral meldet einen Sicherheitsvorfall in Test- und Arbeitsumgebungen, Google sperrt Gemini für Angriffe auf Verschlüsselung, und ein Test zeigt Schwächen eines KI-Text-Detektors.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28.svg",
+    "image_alt": "Titelbild der KI-News vom 28.12.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-28.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-28.html",
+  "items": [
+    {
+      "title": "Mistral meldet Sicherheitsvorfall in Sandboxen",
+      "summary": "Der französische KI-Anbieter Mistral hat am Sonntagabend einen Sicherheitsvorfall in einigen Sandboxen eingeräumt, also abgeschotteten Testumgebungen. Laut Handelsblatt, das sich auf Reuters stützt, wurde der Vorfall binnen weniger Stunden eingedämmt, die gestohlenen Zugangsdaten wurden gesperrt und betroffene Kunden direkt informiert. Fachmedien berichten, es gehe um die Produkte Vibe Code und Vibe Work und um den 3. und 4. November.",
+      "why_it_matters": "Nutzen Sie Mistrals Vibe-Produkte, prüfen Sie, ob in dieser Zeit Aufgaben mit Quellcode, Dateien oder verbundenen Diensten liefen. Tauschen Sie dann Zugangsdaten aus, die dort gelegen haben könnten, und kontrollieren Sie Ihre Konten auf ungewöhnliche Aktivität. Mistral hat laut Berichten noch keine Sicherheitsmeldung auf der eigenen Seite veröffentlicht und nennt weder Zahl noch Umfang der betroffenen Kunden.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-12-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28-1.svg",
+      "source": {
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html"
+      },
+      "sources": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+        }
+      ],
+      "tags": [
+        "Mistral",
+        "Sicherheitsvorfall",
+        "Vibe",
+        "Zugangsdaten"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Google sperrt Gemini für Angriffe auf Verschlüsselung",
+      "summary": "Google DeepMind hat am 27. Dezember Schutzmechanismen für Gemini vorgestellt. Sie sollen verhindern, dass die neuesten Modelle dazu genutzt werden, gängige Verschlüsselungsverfahren zu knacken oder zu schwächen. Zugleich ergänzt Google seine Nutzungsregeln um ein ausdrückliches Verbot.",
+      "why_it_matters": "Für die meisten Betriebe ändert sich im Alltag nichts: Google spricht von einer begrenzten Zahl sehr spezieller Anfragen. Erlaubt bleibt ausdrücklich Abwehrarbeit, etwa Code auf Verschlüsselung für die Zeit der Quantencomputer umzustellen. Wer Gemini für Sicherheitsprüfungen nutzt, sollte wissen, dass Google gelegentliche unnötige Ablehnungen einräumt.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-12-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28-2.svg",
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Verschlüsselung",
+        "Nutzungsregeln"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Test: KI-Detektor Pangram bleibt hinter Versprechen zurück",
+      "summary": "Ein mehrwöchiger Test des Redakteurs Adam Conway von XDA-Developers zeigt, dass der Dienst Pangram, der KI-Texte erkennen soll, auf Kleinigkeiten reagiert. Ein geändertes Jahr, andere Apostrophe oder eine neue Programmversion verschoben die Ergebnisse deutlich. Die Fachseite The Decoder fasst den Test zusammen.",
+      "why_it_matters": "Setzen Sie solche Detektoren nicht als alleinigen Beleg ein, etwa bei Bewerbungen, Texten von Freelancern oder Prüfungen. Conway rät, die Ergebnisse nicht als eindeutig zu behandeln. Besonders heikel sind folgenreiche Entscheidungen wie Einstellung oder Bewertung.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-12-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28-3.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/"
+        },
+        {
+          "name": "XDA-Developers",
+          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+        }
+      ],
+      "tags": [
+        "Pangram",
+        "KI-Erkennung",
+        "Test",
+        "Personal"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html"
+    },
+    {
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/"
+    },
+    {
+      "name": "XDA-Developers",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+    }
+  ]
+}

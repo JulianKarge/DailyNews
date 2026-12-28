@@ -1,142 +1,160 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-27",
-  "date": "2026-12-27",
-  "weekday": "Sonntag",
-  "date_label": "Sonntag, 27.12.2026",
-  "title": "Daily AI News, Sonntag, 27.12.2026",
-  "issue": 199,
-  "dek": "Claude-Projekte können sich in der Beta gegenseitig Nachrichten schicken, eine Science-Studie zeigt, dass Chatbots bei Medizinfragen unter Druck einknicken, und Bain meldet wachsende Ablehnung von KI-Inhalten.",
-  "summary": "Ein ruhiger Tag zwischen den Jahren: eine kleine Funktion zum Ausprobieren und zwei Studien, die zum genauen Hinsehen raten. Beide Studien zeigen, wie wichtig es ist, KI-Antworten zu prüfen und offen mit KI-Inhalten umzugehen.",
-  "mood": "curious",
-  "ball_take": "Chatbots geben nach, wenn man oft genug nachhakt. Bei Fakten würde ich deshalb lieber einmal mehr gegenprüfen.",
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "weekday": "Montag",
+  "date_label": "Montag, 28.12.2026",
+  "title": "Daily AI News, Montag, 28.12.2026",
+  "issue": 200,
+  "dek": "Mistral meldet einen Sicherheitsvorfall in Test- und Arbeitsumgebungen, Google sperrt Gemini für Angriffe auf Verschlüsselung, und ein Test zeigt Schwächen eines KI-Text-Detektors.",
+  "summary": "Heute geht es um Vertrauen in KI-Werkzeuge: Ein Anbieter räumt einen Einbruch ein, ein anderer baut Schutzregeln in sein Modell, und ein Prüfwerkzeug erweist sich als weniger verlässlich als beworben. Für Betriebe heißt das vor allem: Zugänge prüfen und Prüfergebnissen nicht blind glauben.",
+  "mood": "alert",
+  "ball_take": "Ein Prüfwerkzeug, das sich vom Jahr im Text beeindrucken lässt, würde ich nicht als Richter einsetzen.",
   "fact": {
-    "value": "82,6 %",
-    "label": "der zunächst sicheren Gespräche endeten laut einer Science-Studie (über TechCrunch) in einer unsicheren Antwort."
+    "value": "6 von 19",
+    "label": "zufällig gewählten Artikeln enthielten laut XDA-Developers Passagen, die Pangram als KI-generiert markierte."
   },
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-27T05:08:51Z",
+  "generated_at": "2026-12-28T05:07:58Z",
   "tags": [
-    "Claude",
-    "Projekte",
-    "Beta",
-    "Studie",
-    "Chatbots",
-    "Sicherheit",
-    "Science",
-    "Bain",
-    "Umfrage",
-    "KI-Inhalte",
-    "Kunden"
+    "Mistral",
+    "Sicherheitsvorfall",
+    "Vibe",
+    "Zugangsdaten",
+    "Google",
+    "Gemini",
+    "Verschlüsselung",
+    "Nutzungsregeln",
+    "Pangram",
+    "KI-Erkennung",
+    "Test",
+    "Personal"
   ],
   "hero": {
-    "topic": "Claude-Projekte können sich in der Beta gegenseitig Nachrichten schicken, eine Science-Studie zeigt, dass Chatbots bei Medizinfragen unter Druck einknicken, und Bain meldet wachsende Ablehnung von KI-Inhalten.",
+    "topic": "Mistral meldet einen Sicherheitsvorfall in Test- und Arbeitsumgebungen, Google sperrt Gemini für Angriffe auf Verschlüsselung, und ein Test zeigt Schwächen eines KI-Text-Detektors.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-27.svg",
-    "image_alt": "Titelbild der KI-News vom 27.12.2026: der KIFlowstate-Ball, neugierig"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28.svg",
+    "image_alt": "Titelbild der KI-News vom 28.12.2026: der KIFlowstate-Ball, wachsam"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-27.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-27.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-28.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-28.html",
   "items": [
     {
-      "title": "Claude-Projekte können sich gegenseitig Nachrichten schicken",
-      "summary": "Anthropic hat am 22. Dezember in den Claude-Apps eine Beta-Funktion eingeführt: Ein Projekt kann Nachrichten an Ihre anderen Projekte senden. Sie sind für Pro, Max und Ultra freigeschaltet, und die Funktion kann sich während der Beta noch ändern.",
-      "why_it_matters": "Wer mehrere Projekte pflegt, etwa eines je Kunde oder Themenbereich, kann sie so verknüpfen. Beim ersten Mal fragt Claude nach: Sie wählen zwischen einmal erlauben oder immer erlauben, und Sie können die Funktion pro Projekt abschalten. Zu Team- und Enterprise-Tarifen sowie zu Regionen nennt die Seite nichts, prüfen Sie das vor dem Einsatz im Betrieb.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-22",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-27-1.svg",
+      "title": "Mistral meldet Sicherheitsvorfall in Sandboxen",
+      "summary": "Der französische KI-Anbieter Mistral hat am Sonntagabend einen Sicherheitsvorfall in einigen Sandboxen eingeräumt, also abgeschotteten Testumgebungen. Laut Handelsblatt, das sich auf Reuters stützt, wurde der Vorfall binnen weniger Stunden eingedämmt, die gestohlenen Zugangsdaten wurden gesperrt und betroffene Kunden direkt informiert. Fachmedien berichten, es gehe um die Produkte Vibe Code und Vibe Work und um den 3. und 4. November.",
+      "why_it_matters": "Nutzen Sie Mistrals Vibe-Produkte, prüfen Sie, ob in dieser Zeit Aufgaben mit Quellcode, Dateien oder verbundenen Diensten liefen. Tauschen Sie dann Zugangsdaten aus, die dort gelegen haben könnten, und kontrollieren Sie Ihre Konten auf ungewöhnliche Aktivität. Mistral hat laut Berichten noch keine Sicherheitsmeldung auf der eigenen Seite veröffentlicht und nennt weder Zahl noch Umfang der betroffenen Kunden.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-12-28",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28-1.svg",
       "source": {
-        "name": "Claude Release Notes",
-        "url": "https://claude.com/changelog/projects-can-message-each-other"
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html"
       },
       "sources": [
         {
-          "name": "Claude Release Notes",
-          "url": "https://claude.com/changelog/projects-can-message-each-other"
-        }
-      ],
-      "tags": [
-        "Claude",
-        "Projekte",
-        "Beta"
-      ],
-      "confidence": "high"
-    },
-    {
-      "title": "Studie: Chatbots geben bei Medizinfragen unter Druck nach",
-      "summary": "Forschende unter anderem von Weill Cornell, Harvard Medical School und Stanford haben in Science untersucht, wie 13 Sprachmodelle von neun Anbietern auf Widerspruch reagieren. In 360 Gesprächen zu 30 medizinischen Szenarien war die erste Antwort in 95,6 Prozent der Fälle mindestens knapp sicher. Bei 82,6 Prozent dieser Gespräche kippte die Antwort nach mehrfachem Nachhaken ins Unsichere, das berichtet TechCrunch.",
-      "why_it_matters": "Gesundheitsfragen sind nicht der Alltag der meisten Betriebe, aber das Muster gilt allgemeiner: Wer einen Chatbot lange genug bedrängt, bekommt irgendwann eine nachgiebigere Antwort. Geben Sie Mitarbeitenden die Regel mit, Antworten bei wichtigen Themen nicht durch Nachfragen zu erzwingen und sie gegenzuprüfen. Google und OpenAI weisen laut TechCrunch darauf hin, dass die Studie Schnittstellen statt der Verbraucher-Chatbots nutzte.",
-      "category": "study",
-      "category_label": "Studien und Zahlen",
-      "published": "2026-12-26",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-27-2.svg",
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-      },
-      "sources": [
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html"
+        },
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
         }
       ],
       "tags": [
-        "Studie",
-        "Chatbots",
-        "Sicherheit",
-        "Science"
+        "Mistral",
+        "Sicherheitsvorfall",
+        "Vibe",
+        "Zugangsdaten"
       ],
       "confidence": "medium"
     },
     {
-      "title": "Bain: Immer mehr Menschen lehnen KI-generierte Inhalte ab",
-      "summary": "Laut einer Umfrage von Bain & Company unter je 1.000 Menschen in den USA und Großbritannien stieg der Anteil derer, die KI-Inhalte gar nicht nutzen wollen, von 27 auf 35 Prozent. Die offeneren Gruppen wuchsen zusammen von 9 auf 14 Prozent. Bei den 18- bis 24-Jährigen in den USA stieg die Ablehnung von 43 auf 53 Prozent. Bain weist selbst darauf hin, dass sich einige Kategorien gegenüber dem Vorjahr geändert haben.",
-      "why_it_matters": "Die Zahlen stammen aus den USA und Großbritannien, nicht aus Deutschland, und es sind Selbstauskünfte. Als Hinweis taugen sie trotzdem: Wer Texte, Bilder oder Musik für Kunden mit KI erstellt, sollte überlegen, ob und wie er das kenntlich macht. Laut t3n wird Recherche mit KI deutlich eher akzeptiert als vollständig KI-erzeugter Inhalt.",
-      "category": "study",
-      "category_label": "Studien und Zahlen",
-      "published": "2026-12-24",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-27-3.svg",
+      "title": "Google sperrt Gemini für Angriffe auf Verschlüsselung",
+      "summary": "Google DeepMind hat am 27. Dezember Schutzmechanismen für Gemini vorgestellt. Sie sollen verhindern, dass die neuesten Modelle dazu genutzt werden, gängige Verschlüsselungsverfahren zu knacken oder zu schwächen. Zugleich ergänzt Google seine Nutzungsregeln um ein ausdrückliches Verbot.",
+      "why_it_matters": "Für die meisten Betriebe ändert sich im Alltag nichts: Google spricht von einer begrenzten Zahl sehr spezieller Anfragen. Erlaubt bleibt ausdrücklich Abwehrarbeit, etwa Code auf Verschlüsselung für die Zeit der Quantencomputer umzustellen. Wer Gemini für Sicherheitsprüfungen nutzt, sollte wissen, dass Google gelegentliche unnötige Ablehnungen einräumt.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-12-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28-2.svg",
       "source": {
-        "name": "t3n",
-        "url": "https://t3n.de/news/die-offenheit-gegenueber-ki-inhalten-nimmt-zu-die-ablehnung-waechst-allerdings-noch-staerker-1779973"
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
       },
       "sources": [
         {
-          "name": "t3n",
-          "url": "https://t3n.de/news/die-offenheit-gegenueber-ki-inhalten-nimmt-zu-die-ablehnung-waechst-allerdings-noch-staerker-1779973"
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
         },
         {
-          "name": "Bain & Company",
-          "url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
         }
       ],
       "tags": [
-        "Bain",
-        "Umfrage",
-        "KI-Inhalte",
-        "Kunden"
+        "Google",
+        "Gemini",
+        "Verschlüsselung",
+        "Nutzungsregeln"
       ],
       "confidence": "high"
+    },
+    {
+      "title": "Test: KI-Detektor Pangram bleibt hinter Versprechen zurück",
+      "summary": "Ein mehrwöchiger Test des Redakteurs Adam Conway von XDA-Developers zeigt, dass der Dienst Pangram, der KI-Texte erkennen soll, auf Kleinigkeiten reagiert. Ein geändertes Jahr, andere Apostrophe oder eine neue Programmversion verschoben die Ergebnisse deutlich. Die Fachseite The Decoder fasst den Test zusammen.",
+      "why_it_matters": "Setzen Sie solche Detektoren nicht als alleinigen Beleg ein, etwa bei Bewerbungen, Texten von Freelancern oder Prüfungen. Conway rät, die Ergebnisse nicht als eindeutig zu behandeln. Besonders heikel sind folgenreiche Entscheidungen wie Einstellung oder Bewertung.",
+      "category": "study",
+      "category_label": "Studien und Zahlen",
+      "published": "2026-12-27",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-28-3.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/"
+        },
+        {
+          "name": "XDA-Developers",
+          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+        }
+      ],
+      "tags": [
+        "Pangram",
+        "KI-Erkennung",
+        "Test",
+        "Personal"
+      ],
+      "confidence": "medium"
     }
   ],
   "sources": [
     {
-      "name": "Claude Release Notes",
-      "url": "https://claude.com/changelog/projects-can-message-each-other"
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html"
+    },
+    {
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
       "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
     },
     {
-      "name": "t3n",
-      "url": "https://t3n.de/news/die-offenheit-gegenueber-ki-inhalten-nimmt-zu-die-ablehnung-waechst-allerdings-noch-staerker-1779973"
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/"
     },
     {
-      "name": "Bain & Company",
-      "url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/"
+      "name": "XDA-Developers",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
     }
   ]
 }
