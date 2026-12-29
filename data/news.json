@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-29",
+    "weekday": "Dienstag",
+    "dateLabel": "Dienstag, 29.12.2026",
+    "title": "Daily AI News, Dienstag, 29.12.2026",
+    "summary": "OpenAI beendet am 15. Januar die Unterstützung für die ChatGPT-App auf Intel-Macs, und die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Nutzungsbedingungen des KI-Agenten Muse ab.",
+    "file": "pages/2026-12-29.html",
+    "markdownFile": "news/2026-12-29.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "macOS",
+      "Support-Ende",
+      "Meta",
+      "Muse",
+      "Verbraucherzentrale",
+      "Nutzungsbedingungen",
+      "Datenschutz"
+    ],
+    "sources": [
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html"
+      },
+      {
+        "label": "OpenAI Help Center: ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "label": "Verbraucherzentrale Niedersachsen",
+        "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272"
+      },
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "weekday": "Montag",
     "dateLabel": "Montag, 28.12.2026",

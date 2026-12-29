@@ -4,11 +4,52 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-28T05:08:07Z",
-  "count": 200,
-  "latest_date": "2026-12-28",
+  "updated_at": "2026-12-29T05:08:37Z",
+  "count": 201,
+  "latest_date": "2026-12-29",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-29",
+      "date": "2026-12-29",
+      "weekday": "Dienstag",
+      "date_label": "Dienstag, 29.12.2026",
+      "title": "Daily AI News, Dienstag, 29.12.2026",
+      "dek": "OpenAI beendet am 15. Januar die Unterstützung für die ChatGPT-App auf Intel-Macs, und die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Nutzungsbedingungen des KI-Agenten Muse ab.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "macOS",
+        "Support-Ende",
+        "Meta",
+        "Muse",
+        "Verbraucherzentrale",
+        "Nutzungsbedingungen",
+        "Datenschutz"
+      ],
+      "hero": {
+        "topic": "OpenAI beendet am 15. Januar die Unterstützung für die ChatGPT-App auf Intel-Macs, und die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Nutzungsbedingungen des KI-Agenten Muse ab.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-29.svg",
+        "image_alt": "Titelbild der KI-News vom 29.12.2026: der KIFlowstate-Ball, skeptisch"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-29.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-29.html",
+      "item_count": 2,
+      "source_count": 4,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-29.svg",
+      "mood": "skeptical",
+      "ball_take": "Bei Agenten lese ich zuerst die Bedingungen, dann erst die Funktionsliste. Dort steht oft, wer am Ende haftet.",
+      "issue": 201,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "rules"
+      ]
+    },
     {
       "id": "2026-12-28",
       "date": "2026-12-28",
