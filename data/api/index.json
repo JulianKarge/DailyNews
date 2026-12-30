@@ -4,11 +4,53 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-29T05:08:37Z",
-  "count": 201,
-  "latest_date": "2026-12-29",
+  "updated_at": "2026-12-30T05:08:16Z",
+  "count": 202,
+  "latest_date": "2026-12-30",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "weekday": "Mittwoch",
+      "date_label": "Mittwoch, 30.12.2026",
+      "title": "Daily AI News, Mittwoch, 30.12.2026",
+      "dek": "Anthropic stoppt einen verdeckten Geräte-Test in Claude Desktop, Google meldet den Diebstahl von Code zweier Gemini-Modelle, und Microsoft kündigt einen MCP-Server für Power Automate Desktop an.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Anthropic",
+        "Claude Desktop",
+        "Datenschutz",
+        "Update",
+        "Google",
+        "Gemini",
+        "Sicherheitsvorfall",
+        "Microsoft",
+        "Power Automate",
+        "MCP",
+        "Automatisierung"
+      ],
+      "hero": {
+        "topic": "Anthropic stoppt einen verdeckten Geräte-Test in Claude Desktop, Google meldet den Diebstahl von Code zweier Gemini-Modelle, und Microsoft kündigt einen MCP-Server für Power Automate Desktop an.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30.svg",
+        "image_alt": "Titelbild der KI-News vom 30.12.2026: der KIFlowstate-Ball, wachsam"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-30.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-30.html",
+      "item_count": 3,
+      "source_count": 5,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30.svg",
+      "mood": "alert",
+      "ball_take": "Zwei Mal Vertrauen auf dem Prüfstand. Ich schaue heute zuerst nach, welche Version von Claude Desktop bei mir läuft.",
+      "issue": 202,
+      "backfilled": false,
+      "categories": [
+        "security",
+        "tools"
+      ]
+    },
     {
       "id": "2026-12-29",
       "date": "2026-12-29",

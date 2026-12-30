@@ -1,118 +1,150 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-29",
-  "date": "2026-12-29",
-  "weekday": "Dienstag",
-  "date_label": "Dienstag, 29.12.2026",
-  "title": "Daily AI News, Dienstag, 29.12.2026",
-  "issue": 201,
-  "dek": "OpenAI beendet am 15. Januar die Unterstützung für die ChatGPT-App auf Intel-Macs, und die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Nutzungsbedingungen des KI-Agenten Muse ab.",
-  "summary": "Heute geht es um das Kleingedruckte: Eine Frist für ältere Rechner und Nutzungsbedingungen, die Risiken auf die Anwender abwälzen. Für Betriebe lohnt der Blick, welche Geräte und welche Verträge im Einsatz sind.",
-  "mood": "skeptical",
-  "ball_take": "Bei Agenten lese ich zuerst die Bedingungen, dann erst die Funktionsliste. Dort steht oft, wer am Ende haftet.",
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "weekday": "Mittwoch",
+  "date_label": "Mittwoch, 30.12.2026",
+  "title": "Daily AI News, Mittwoch, 30.12.2026",
+  "issue": 202,
+  "dek": "Anthropic stoppt einen verdeckten Geräte-Test in Claude Desktop, Google meldet den Diebstahl von Code zweier Gemini-Modelle, und Microsoft kündigt einen MCP-Server für Power Automate Desktop an.",
+  "summary": "Zwei Anbieter müssen erklären, was in ihren Systemen passiert ist: Anthropic zu Daten, die Claude Desktop auf Geräten abgefragt hat, Google zu einem Einbruch in eine Testumgebung. Dazu kommt ein Ausblick auf Automatisierung mit KI-Assistenten, der erst im Februar 2027 startet.",
+  "mood": "alert",
+  "ball_take": "Zwei Mal Vertrauen auf dem Prüfstand. Ich schaue heute zuerst nach, welche Version von Claude Desktop bei mir läuft.",
+  "fact": {
+    "value": "unter 10 %",
+    "label": "der Free-, Pro-, Max- und Ultra-Konten mit Claude Desktop waren laut Anthropic Teil des Tests."
+  },
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-29T05:08:37Z",
+  "generated_at": "2026-12-30T05:08:16Z",
   "tags": [
-    "OpenAI",
-    "ChatGPT",
-    "Codex",
-    "macOS",
-    "Support-Ende",
-    "Meta",
-    "Muse",
-    "Verbraucherzentrale",
-    "Nutzungsbedingungen",
-    "Datenschutz"
+    "Anthropic",
+    "Claude Desktop",
+    "Datenschutz",
+    "Update",
+    "Google",
+    "Gemini",
+    "Sicherheitsvorfall",
+    "Microsoft",
+    "Power Automate",
+    "MCP",
+    "Automatisierung"
   ],
   "hero": {
-    "topic": "OpenAI beendet am 15. Januar die Unterstützung für die ChatGPT-App auf Intel-Macs, und die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Nutzungsbedingungen des KI-Agenten Muse ab.",
+    "topic": "Anthropic stoppt einen verdeckten Geräte-Test in Claude Desktop, Google meldet den Diebstahl von Code zweier Gemini-Modelle, und Microsoft kündigt einen MCP-Server für Power Automate Desktop an.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-29.svg",
-    "image_alt": "Titelbild der KI-News vom 29.12.2026: der KIFlowstate-Ball, skeptisch"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30.svg",
+    "image_alt": "Titelbild der KI-News vom 30.12.2026: der KIFlowstate-Ball, wachsam"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-29.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-29.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-30.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-30.html",
   "items": [
     {
-      "title": "ChatGPT-App und Codex verlieren am 15. Januar den Support für Intel-Macs",
-      "summary": "OpenAI beendet am 15. Januar 2027 die offizielle Unterstützung für die ChatGPT-Desktop-App, die Codex-CLI und die Codex-IDE-Erweiterung auf Macs mit Intel-Prozessor. Das steht in den ChatGPT-Release-Notes vom 18. Dezember. Bestehende Installationen werden nicht abgeschaltet, heise berichtete am 28. Dezember darüber.",
-      "why_it_matters": "Prüfen Sie, ob in Ihrem Betrieb noch Intel-Macs mit der ChatGPT-App laufen. Laut heise gibt es danach keine Updates mehr, auch keine Sicherheitsupdates. Die Nutzung von ChatGPT im Browser ist nach heise nicht betroffen. Läuft ein Apple-Silicon-Mac mit einer Intel-Version der App, können Sie laut OpenAI die native Version auf demselben Gerät installieren.",
-      "category": "tools",
-      "category_label": "Werkzeuge",
-      "published": "2026-12-28",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-29-1.svg",
+      "title": "Anthropic beendet Geräte-Test in Claude Desktop und löscht Daten",
+      "summary": "Anthropic hat in der Desktop-App von Claude vom 15. bis 27. Dezember einen Test gegen Betrug mit Konten laufen lassen. Dabei wurden Gerätekennungen, Hardware, Sicherheitseinstellungen und Netzwerkdaten abgefragt. Nach Kritik hat das Unternehmen den Test beendet, löscht die Daten und räumt ein, der Code sei breiter angelegt gewesen als nötig.",
+      "why_it_matters": "Betroffen waren laut Anthropic weniger als 10 Prozent der Konten in Free, Pro, Max und Ultra, nicht aber Team, Enterprise, API und Claude Code im Terminal. Private Konten auf Firmenrechnern können trotzdem dabei gewesen sein. Prüfen Sie, ob Claude Desktop bei Ihnen mindestens die genannte Version Ihres Kanals hat, 20.3155.2 im Standardkanal, und bitten Sie bei verwalteten Geräten Ihre IT um das Update.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-12-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30-1.svg",
       "source": {
-        "name": "heise online",
-        "url": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html"
+        "name": "Claude Hilfe-Center",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
       },
       "sources": [
         {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html"
+          "name": "Claude Hilfe-Center",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
         },
         {
-          "name": "OpenAI Help Center: ChatGPT Release Notes",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
         }
       ],
       "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "macOS",
-        "Support-Ende"
+        "Anthropic",
+        "Claude Desktop",
+        "Datenschutz",
+        "Update"
       ],
       "confidence": "high"
     },
     {
-      "title": "Verbraucherzentrale mahnt Meta wegen der Bedingungen des KI-Agenten Muse ab",
-      "summary": "Die Verbraucherzentrale Niedersachsen hat am 28. Dezember Meta Platforms Ireland abgemahnt. Sie beanstandet zahlreiche Klauseln in den Nutzungsbedingungen von Muse und ein fehlendes Impressum auf muse.ai. Unter anderem soll Meta jederzeit Gebühren einführen dürfen, auch während eines kostenlosen Testzeitraums.",
-      "why_it_matters": "Nach den Bedingungen sollen Nutzer selbst die Einwilligung Dritter sicherstellen, wenn der Agent auf Kontakte, E-Mails oder Chats zugreift. Das gilt auch für Marketing-Nachrichten. Die Verbraucherzentrale hält das für rechtlich nicht haltbar, ein Urteil gibt es aber nicht. Wer Muse beruflich testen will, sollte vorher klären, welche Konten verbunden werden und auf welche Daten der Agent zugreifen darf.",
-      "category": "rules",
-      "category_label": "Regeln und Recht",
-      "published": "2026-12-28",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-29-2.svg",
+      "title": "Google: Angreifer kopiert Code von zwei Gemini-Modellen",
+      "summary": "Google hat gemeldet, dass ein Angreifer am 24. und 25. Dezember in eine eigenständige Cloud-Testumgebung eingedrungen ist und Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon kopiert hat. Als Einfallstor nennt Google eine Schwachstelle bei Zugangsdaten eines Mitarbeiters. Berichtet haben Handelsblatt und The Decoder.",
+      "why_it_matters": "Nach Angaben von Google gibt es keine Hinweise auf Zugriff auf Kunden-, Nutzer- oder Trainingsdaten und keine Manipulation der Modelle. Der Betrieb läuft normal, Sie müssen nach den Berichten nichts umstellen. Wer Gemini geschäftlich nutzt, sollte die Mitteilungen von Google zur Untersuchung im Blick behalten, die Ermittlungen laufen noch.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2026-12-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30-2.svg",
       "source": {
-        "name": "Verbraucherzentrale Niedersachsen",
-        "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272"
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
       },
       "sources": [
         {
-          "name": "Verbraucherzentrale Niedersachsen",
-          "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272"
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
         },
         {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html"
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
         }
       ],
       "tags": [
-        "Meta",
-        "Muse",
-        "Verbraucherzentrale",
-        "Nutzungsbedingungen",
-        "Datenschutz"
+        "Google",
+        "Gemini",
+        "Sicherheitsvorfall"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Power Automate Desktop bekommt MCP-Server für KI-Assistenten",
+      "summary": "Microsoft hat im Microsoft-365-Fahrplan einen MCP-Server für Power Automate for desktop eingetragen. Damit sollen sich Desktop-Abläufe mit KI-Assistenten wie GitHub Copilot CLI, Claude Code, Codex, Cursor und OpenCode per Textbefehl bauen und warten lassen. Die öffentliche Vorschau ist für Februar 2027 geplant, die allgemeine Verfügbarkeit für März 2027, der Status ist In Entwicklung.",
+      "why_it_matters": "Die Abläufe werden mit KI erstellt, laufen danach aber wie bisher fest festgelegt ab, ohne dass bei jedem Durchlauf ein Modell nötig ist. Laut Microsoft gilt weiter die vorhandene Power-Automate-Lizenz. Heute müssen Sie nichts tun, aber wer Büroabläufe automatisiert, kann den Termin im Februar vormerken. Die Termine können sich noch ändern.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30-3.svg",
+      "source": {
+        "name": "Microsoft 365 Roadmap",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581"
+      },
+      "sources": [
+        {
+          "name": "Microsoft 365 Roadmap",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Power Automate",
+        "MCP",
+        "Automatisierung"
       ],
       "confidence": "high"
     }
   ],
   "sources": [
     {
-      "name": "heise online",
-      "url": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html"
-    },
-    {
-      "name": "OpenAI Help Center: ChatGPT Release Notes",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-    },
-    {
-      "name": "Verbraucherzentrale Niedersachsen",
-      "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272"
+      "name": "Claude Hilfe-Center",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
     },
     {
       "name": "heise online",
-      "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html"
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
+    },
+    {
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
+    },
+    {
+      "name": "Microsoft 365 Roadmap",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581"
     }
   ]
 }

@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-30",
+    "weekday": "Mittwoch",
+    "dateLabel": "Mittwoch, 30.12.2026",
+    "title": "Daily AI News, Mittwoch, 30.12.2026",
+    "summary": "Anthropic stoppt einen verdeckten Geräte-Test in Claude Desktop, Google meldet den Diebstahl von Code zweier Gemini-Modelle, und Microsoft kündigt einen MCP-Server für Power Automate Desktop an.",
+    "file": "pages/2026-12-30.html",
+    "markdownFile": "news/2026-12-30.md",
+    "tags": [
+      "Anthropic",
+      "Claude Desktop",
+      "Datenschutz",
+      "Update",
+      "Google",
+      "Gemini",
+      "Sicherheitsvorfall",
+      "Microsoft",
+      "Power Automate",
+      "MCP",
+      "Automatisierung"
+    ],
+    "sources": [
+      {
+        "label": "Claude Hilfe-Center",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      },
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
+      },
+      {
+        "label": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
+      },
+      {
+        "label": "Microsoft 365 Roadmap",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "weekday": "Dienstag",
     "dateLabel": "Dienstag, 29.12.2026",
