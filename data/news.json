@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-31",
+    "weekday": "Donnerstag",
+    "dateLabel": "Donnerstag, 31.12.2026",
+    "title": "Daily AI News, Donnerstag, 31.12.2026",
+    "summary": "Anthropic speichert Eingaben bei Claude Opus 5.6 für Geschäftskunden standardmäßig 30 Tage, Claude baut Widgets für den Home-Bildschirm, und die Behörde Zitis hilft beim Aufbau des deutschen KI-Sicherheitsinstituts.",
+    "file": "pages/2026-12-31.html",
+    "markdownFile": "news/2026-12-31.md",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Datenschutz",
+      "Zero Data Retention",
+      "Widgets",
+      "Beta",
+      "AISI",
+      "Zitis",
+      "BSI",
+      "Behörden"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+      },
+      {
+        "label": "Anthropic Hilfe",
+        "url": "https://support.claude.com/en/articles/15425695"
+      },
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html"
+      },
+      {
+        "label": "Anthropic Hilfe",
+        "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+      },
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "weekday": "Mittwoch",
     "dateLabel": "Mittwoch, 30.12.2026",

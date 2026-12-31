@@ -4,11 +4,52 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-30T05:08:16Z",
-  "count": 202,
-  "latest_date": "2026-12-30",
+  "updated_at": "2026-12-31T05:08:18Z",
+  "count": 203,
+  "latest_date": "2026-12-31",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "weekday": "Donnerstag",
+      "date_label": "Donnerstag, 31.12.2026",
+      "title": "Daily AI News, Donnerstag, 31.12.2026",
+      "dek": "Anthropic speichert Eingaben bei Claude Opus 5.6 für Geschäftskunden standardmäßig 30 Tage, Claude baut Widgets für den Home-Bildschirm, und die Behörde Zitis hilft beim Aufbau des deutschen KI-Sicherheitsinstituts.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Datenschutz",
+        "Zero Data Retention",
+        "Widgets",
+        "Beta",
+        "AISI",
+        "Zitis",
+        "BSI",
+        "Behörden"
+      ],
+      "hero": {
+        "topic": "Anthropic speichert Eingaben bei Claude Opus 5.6 für Geschäftskunden standardmäßig 30 Tage, Claude baut Widgets für den Home-Bildschirm, und die Behörde Zitis hilft beim Aufbau des deutschen KI-Sicherheitsinstituts.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31.svg",
+        "image_alt": "Titelbild der KI-News vom 31.12.2026: der KIFlowstate-Ball, wachsam"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-31.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-31.html",
+      "item_count": 3,
+      "source_count": 5,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31.svg",
+      "mood": "alert",
+      "ball_take": "Ein Haken im Vertrag ist schneller übersehen als ein Fehler im Text. Ich würde zuerst nachsehen, welches Modell bei Ihnen läuft.",
+      "issue": 203,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "rules"
+      ]
+    },
     {
       "id": "2026-12-30",
       "date": "2026-12-30",

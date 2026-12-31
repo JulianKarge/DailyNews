@@ -1,150 +1,150 @@
 {
   "schema_version": "1.0",
-  "id": "2026-12-30",
-  "date": "2026-12-30",
-  "weekday": "Mittwoch",
-  "date_label": "Mittwoch, 30.12.2026",
-  "title": "Daily AI News, Mittwoch, 30.12.2026",
-  "issue": 202,
-  "dek": "Anthropic stoppt einen verdeckten Geräte-Test in Claude Desktop, Google meldet den Diebstahl von Code zweier Gemini-Modelle, und Microsoft kündigt einen MCP-Server für Power Automate Desktop an.",
-  "summary": "Zwei Anbieter müssen erklären, was in ihren Systemen passiert ist: Anthropic zu Daten, die Claude Desktop auf Geräten abgefragt hat, Google zu einem Einbruch in eine Testumgebung. Dazu kommt ein Ausblick auf Automatisierung mit KI-Assistenten, der erst im Februar 2027 startet.",
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 31.12.2026",
+  "title": "Daily AI News, Donnerstag, 31.12.2026",
+  "issue": 203,
+  "dek": "Anthropic speichert Eingaben bei Claude Opus 5.6 für Geschäftskunden standardmäßig 30 Tage, Claude baut Widgets für den Home-Bildschirm, und die Behörde Zitis hilft beim Aufbau des deutschen KI-Sicherheitsinstituts.",
+  "summary": "Heute geht es um Daten und Kontrolle: Wo bleiben Ihre Eingaben, was darf ein KI-Baustein auf dem Handy sehen, und wer prüft künftig KI-Systeme in Deutschland. Alle drei Meldungen laden zum Nachschauen ein, nicht zum Umbauen.",
   "mood": "alert",
-  "ball_take": "Zwei Mal Vertrauen auf dem Prüfstand. Ich schaue heute zuerst nach, welche Version von Claude Desktop bei mir läuft.",
+  "ball_take": "Ein Haken im Vertrag ist schneller übersehen als ein Fehler im Text. Ich würde zuerst nachsehen, welches Modell bei Ihnen läuft.",
   "fact": {
-    "value": "unter 10 %",
-    "label": "der Free-, Pro-, Max- und Ultra-Konten mit Claude Desktop waren laut Anthropic Teil des Tests."
+    "value": "30 Tage",
+    "label": "werden laut Anthropic-Hilfeseite Eingaben und Antworten bei Claude Opus 5.6 mindestens gespeichert, bevor sie gelöscht werden."
   },
   "language": "de",
   "status": "published",
-  "generated_at": "2026-12-30T05:08:16Z",
+  "generated_at": "2026-12-31T05:08:18Z",
   "tags": [
     "Anthropic",
-    "Claude Desktop",
+    "Claude",
     "Datenschutz",
-    "Update",
-    "Google",
-    "Gemini",
-    "Sicherheitsvorfall",
-    "Microsoft",
-    "Power Automate",
-    "MCP",
-    "Automatisierung"
+    "Zero Data Retention",
+    "Widgets",
+    "Beta",
+    "AISI",
+    "Zitis",
+    "BSI",
+    "Behörden"
   ],
   "hero": {
-    "topic": "Anthropic stoppt einen verdeckten Geräte-Test in Claude Desktop, Google meldet den Diebstahl von Code zweier Gemini-Modelle, und Microsoft kündigt einen MCP-Server für Power Automate Desktop an.",
+    "topic": "Anthropic speichert Eingaben bei Claude Opus 5.6 für Geschäftskunden standardmäßig 30 Tage, Claude baut Widgets für den Home-Bildschirm, und die Behörde Zitis hilft beim Aufbau des deutschen KI-Sicherheitsinstituts.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30.svg",
-    "image_alt": "Titelbild der KI-News vom 30.12.2026: der KIFlowstate-Ball, wachsam"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31.svg",
+    "image_alt": "Titelbild der KI-News vom 31.12.2026: der KIFlowstate-Ball, wachsam"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-30.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-30.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-31.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-31.html",
   "items": [
     {
-      "title": "Anthropic beendet Geräte-Test in Claude Desktop und löscht Daten",
-      "summary": "Anthropic hat in der Desktop-App von Claude vom 15. bis 27. Dezember einen Test gegen Betrug mit Konten laufen lassen. Dabei wurden Gerätekennungen, Hardware, Sicherheitseinstellungen und Netzwerkdaten abgefragt. Nach Kritik hat das Unternehmen den Test beendet, löscht die Daten und räumt ein, der Code sei breiter angelegt gewesen als nötig.",
-      "why_it_matters": "Betroffen waren laut Anthropic weniger als 10 Prozent der Konten in Free, Pro, Max und Ultra, nicht aber Team, Enterprise, API und Claude Code im Terminal. Private Konten auf Firmenrechnern können trotzdem dabei gewesen sein. Prüfen Sie, ob Claude Desktop bei Ihnen mindestens die genannte Version Ihres Kanals hat, 20.3155.2 im Standardkanal, und bitten Sie bei verwalteten Geräten Ihre IT um das Update.",
-      "category": "security",
-      "category_label": "Sicherheit",
-      "published": "2026-12-29",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30-1.svg",
+      "title": "Claude Opus 5.6: Anthropic speichert Eingaben 30 Tage",
+      "summary": "Anthropic behandelt Claude Opus 5.6 als sogenanntes Covered Model. Eingaben und Antworten werden dafür mindestens 30 Tage gespeichert und dann automatisch gelöscht. Die Hilfeseite von Anthropic nennt als Ausnahme längere Speicherung bei Sicherheitsuntersuchungen oder gesetzlichen Pflichten. Über die Änderung bei Firmenkunden hat The Decoder am 30. Dezember berichtet.",
+      "why_it_matters": "Wenn Ihr Betrieb Claude über die API, Amazon Bedrock, Google Cloud oder Microsoft Foundry mit Zero Data Retention nutzt, also ohne Speicherung, gilt das für Opus 5.6 nicht mehr automatisch. Ausnahmen gibt es laut Anthropic nur für berechtigte Unternehmen, etwa bei internem Einsatz oder Produkten, in die Nutzer nichts eingeben können. Bei Opus 5.5 und älteren Modellen bleiben bestehende Einstellungen bestehen. Prüfen Sie vor einem Wechsel des Modells Ihre Datenschutzunterlagen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31-1.svg",
       "source": {
-        "name": "Claude Hilfe-Center",
-        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
       },
       "sources": [
         {
-          "name": "Claude Hilfe-Center",
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
         },
         {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
+          "name": "Anthropic Hilfe",
+          "url": "https://support.claude.com/en/articles/15425695"
         }
       ],
       "tags": [
         "Anthropic",
-        "Claude Desktop",
+        "Claude",
         "Datenschutz",
-        "Update"
+        "Zero Data Retention"
       ],
       "confidence": "high"
     },
     {
-      "title": "Google: Angreifer kopiert Code von zwei Gemini-Modellen",
-      "summary": "Google hat gemeldet, dass ein Angreifer am 24. und 25. Dezember in eine eigenständige Cloud-Testumgebung eingedrungen ist und Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon kopiert hat. Als Einfallstor nennt Google eine Schwachstelle bei Zugangsdaten eines Mitarbeiters. Berichtet haben Handelsblatt und The Decoder.",
-      "why_it_matters": "Nach Angaben von Google gibt es keine Hinweise auf Zugriff auf Kunden-, Nutzer- oder Trainingsdaten und keine Manipulation der Modelle. Der Betrieb läuft normal, Sie müssen nach den Berichten nichts umstellen. Wer Gemini geschäftlich nutzt, sollte die Mitteilungen von Google zur Untersuchung im Blick behalten, die Ermittlungen laufen noch.",
-      "category": "security",
-      "category_label": "Sicherheit",
-      "published": "2026-12-29",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30-2.svg",
-      "source": {
-        "name": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
-      },
-      "sources": [
-        {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
-        }
-      ],
-      "tags": [
-        "Google",
-        "Gemini",
-        "Sicherheitsvorfall"
-      ],
-      "confidence": "medium"
-    },
-    {
-      "title": "Power Automate Desktop bekommt MCP-Server für KI-Assistenten",
-      "summary": "Microsoft hat im Microsoft-365-Fahrplan einen MCP-Server für Power Automate for desktop eingetragen. Damit sollen sich Desktop-Abläufe mit KI-Assistenten wie GitHub Copilot CLI, Claude Code, Codex, Cursor und OpenCode per Textbefehl bauen und warten lassen. Die öffentliche Vorschau ist für Februar 2027 geplant, die allgemeine Verfügbarkeit für März 2027, der Status ist In Entwicklung.",
-      "why_it_matters": "Die Abläufe werden mit KI erstellt, laufen danach aber wie bisher fest festgelegt ab, ohne dass bei jedem Durchlauf ein Modell nötig ist. Laut Microsoft gilt weiter die vorhandene Power-Automate-Lizenz. Heute müssen Sie nichts tun, aber wer Büroabläufe automatisiert, kann den Termin im Februar vormerken. Die Termine können sich noch ändern.",
+      "title": "Claude erstellt Widgets für den Home-Bildschirm von Handy und Tablet",
+      "summary": "Anthropic lässt Claude aus einer Beschreibung eigene Widgets für iPhone, iPad und Android-Geräte bauen. Das Angebot ist in der Beta und für die Tarife Pro, Max und Ultra verfügbar. Darüber hat heise online am 29. Dezember berichtet, Anthropic beschreibt Voraussetzungen und Grenzen auf seinen Hilfeseiten.",
+      "why_it_matters": "Ein Widget kann zum Beispiel Termine oder Kennzahlen aus einer freigegebenen App zeigen. Pro Widget ist laut Anthropic eine verbundene App möglich, Finanz- und Gesundheits-Apps sind meist ausgeschlossen. Erstellen und Antworten zählen auf das Nutzungslimit Ihres Tarifs. Ob das in der EU gilt, sagen die Quellen nicht, probieren Sie es mit unkritischen Daten aus.",
       "category": "tools",
       "category_label": "Werkzeuge",
       "published": "2026-12-29",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-30-3.svg",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31-2.svg",
       "source": {
-        "name": "Microsoft 365 Roadmap",
-        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581"
+        "name": "heise online",
+        "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html"
       },
       "sources": [
         {
-          "name": "Microsoft 365 Roadmap",
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581"
+          "name": "heise online",
+          "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html"
+        },
+        {
+          "name": "Anthropic Hilfe",
+          "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
         }
       ],
       "tags": [
-        "Microsoft",
-        "Power Automate",
-        "MCP",
-        "Automatisierung"
+        "Anthropic",
+        "Claude",
+        "Widgets",
+        "Beta"
       ],
       "confidence": "high"
+    },
+    {
+      "title": "Zitis unterstützt den Aufbau des deutschen KI-Sicherheitsinstituts",
+      "summary": "Die Bundesbehörde Zitis ist seit November Teil des Aufbaustabs des geplanten deutschen KI-Sicherheitsinstituts AISI in Berlin, meldet heise online am 30. Dezember. Gemeinsam mit BSI und Bundesnetzagentur bildet sie in der Aufbauphase den Kern und soll die Verbindung zu den Sicherheitsbehörden des Innenministeriums halten. Kritiker sehen Interessenkonflikte und eine unklare Rechtsgrundlage.",
+      "why_it_matters": "Für Ihren Betrieb ändert sich dadurch heute nichts, es entstehen keine neuen Pflichten. Das Institut soll die Sicherheit moderner KI-Systeme prüfen, einen Starttermin nennt die Quelle nicht. Beobachten Sie, wie es sich zu BSI und Bundesnetzagentur verhält, die Ihnen bei KI-Fragen begegnen können.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-12-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31-3.svg",
+      "source": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html"
+      },
+      "sources": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html"
+        }
+      ],
+      "tags": [
+        "AISI",
+        "Zitis",
+        "BSI",
+        "Behörden"
+      ],
+      "confidence": "medium"
     }
   ],
   "sources": [
     {
-      "name": "Claude Hilfe-Center",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+    },
+    {
+      "name": "Anthropic Hilfe",
+      "url": "https://support.claude.com/en/articles/15425695"
     },
     {
       "name": "heise online",
-      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
+      "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html"
     },
     {
-      "name": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
+      "name": "Anthropic Hilfe",
+      "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
     },
     {
-      "name": "The Decoder",
-      "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
-    },
-    {
-      "name": "Microsoft 365 Roadmap",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581"
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html"
     }
   ]
 }

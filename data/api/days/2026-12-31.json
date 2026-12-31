@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "weekday": "Donnerstag",
+  "date_label": "Donnerstag, 31.12.2026",
+  "title": "Daily AI News, Donnerstag, 31.12.2026",
+  "issue": 203,
+  "dek": "Anthropic speichert Eingaben bei Claude Opus 5.6 für Geschäftskunden standardmäßig 30 Tage, Claude baut Widgets für den Home-Bildschirm, und die Behörde Zitis hilft beim Aufbau des deutschen KI-Sicherheitsinstituts.",
+  "summary": "Heute geht es um Daten und Kontrolle: Wo bleiben Ihre Eingaben, was darf ein KI-Baustein auf dem Handy sehen, und wer prüft künftig KI-Systeme in Deutschland. Alle drei Meldungen laden zum Nachschauen ein, nicht zum Umbauen.",
+  "mood": "alert",
+  "ball_take": "Ein Haken im Vertrag ist schneller übersehen als ein Fehler im Text. Ich würde zuerst nachsehen, welches Modell bei Ihnen läuft.",
+  "fact": {
+    "value": "30 Tage",
+    "label": "werden laut Anthropic-Hilfeseite Eingaben und Antworten bei Claude Opus 5.6 mindestens gespeichert, bevor sie gelöscht werden."
+  },
+  "language": "de",
+  "status": "published",
+  "generated_at": "2026-12-31T05:08:18Z",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Datenschutz",
+    "Zero Data Retention",
+    "Widgets",
+    "Beta",
+    "AISI",
+    "Zitis",
+    "BSI",
+    "Behörden"
+  ],
+  "hero": {
+    "topic": "Anthropic speichert Eingaben bei Claude Opus 5.6 für Geschäftskunden standardmäßig 30 Tage, Claude baut Widgets für den Home-Bildschirm, und die Behörde Zitis hilft beim Aufbau des deutschen KI-Sicherheitsinstituts.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31.svg",
+    "image_alt": "Titelbild der KI-News vom 31.12.2026: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2026-12-31.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2026-12-31.html",
+  "items": [
+    {
+      "title": "Claude Opus 5.6: Anthropic speichert Eingaben 30 Tage",
+      "summary": "Anthropic behandelt Claude Opus 5.6 als sogenanntes Covered Model. Eingaben und Antworten werden dafür mindestens 30 Tage gespeichert und dann automatisch gelöscht. Die Hilfeseite von Anthropic nennt als Ausnahme längere Speicherung bei Sicherheitsuntersuchungen oder gesetzlichen Pflichten. Über die Änderung bei Firmenkunden hat The Decoder am 30. Dezember berichtet.",
+      "why_it_matters": "Wenn Ihr Betrieb Claude über die API, Amazon Bedrock, Google Cloud oder Microsoft Foundry mit Zero Data Retention nutzt, also ohne Speicherung, gilt das für Opus 5.6 nicht mehr automatisch. Ausnahmen gibt es laut Anthropic nur für berechtigte Unternehmen, etwa bei internem Einsatz oder Produkten, in die Nutzer nichts eingeben können. Bei Opus 5.5 und älteren Modellen bleiben bestehende Einstellungen bestehen. Prüfen Sie vor einem Wechsel des Modells Ihre Datenschutzunterlagen.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+        },
+        {
+          "name": "Anthropic Hilfe",
+          "url": "https://support.claude.com/en/articles/15425695"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Datenschutz",
+        "Zero Data Retention"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Claude erstellt Widgets für den Home-Bildschirm von Handy und Tablet",
+      "summary": "Anthropic lässt Claude aus einer Beschreibung eigene Widgets für iPhone, iPad und Android-Geräte bauen. Das Angebot ist in der Beta und für die Tarife Pro, Max und Ultra verfügbar. Darüber hat heise online am 29. Dezember berichtet, Anthropic beschreibt Voraussetzungen und Grenzen auf seinen Hilfeseiten.",
+      "why_it_matters": "Ein Widget kann zum Beispiel Termine oder Kennzahlen aus einer freigegebenen App zeigen. Pro Widget ist laut Anthropic eine verbundene App möglich, Finanz- und Gesundheits-Apps sind meist ausgeschlossen. Erstellen und Antworten zählen auf das Nutzungslimit Ihres Tarifs. Ob das in der EU gilt, sagen die Quellen nicht, probieren Sie es mit unkritischen Daten aus.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2026-12-29",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31-2.svg",
+      "source": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html"
+      },
+      "sources": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html"
+        },
+        {
+          "name": "Anthropic Hilfe",
+          "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Widgets",
+        "Beta"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Zitis unterstützt den Aufbau des deutschen KI-Sicherheitsinstituts",
+      "summary": "Die Bundesbehörde Zitis ist seit November Teil des Aufbaustabs des geplanten deutschen KI-Sicherheitsinstituts AISI in Berlin, meldet heise online am 30. Dezember. Gemeinsam mit BSI und Bundesnetzagentur bildet sie in der Aufbauphase den Kern und soll die Verbindung zu den Sicherheitsbehörden des Innenministeriums halten. Kritiker sehen Interessenkonflikte und eine unklare Rechtsgrundlage.",
+      "why_it_matters": "Für Ihren Betrieb ändert sich dadurch heute nichts, es entstehen keine neuen Pflichten. Das Institut soll die Sicherheit moderner KI-Systeme prüfen, einen Starttermin nennt die Quelle nicht. Beobachten Sie, wie es sich zu BSI und Bundesnetzagentur verhält, die Ihnen bei KI-Fragen begegnen können.",
+      "category": "rules",
+      "category_label": "Regeln und Recht",
+      "published": "2026-12-30",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2026-12-31-3.svg",
+      "source": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html"
+      },
+      "sources": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html"
+        }
+      ],
+      "tags": [
+        "AISI",
+        "Zitis",
+        "BSI",
+        "Behörden"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+    },
+    {
+      "name": "Anthropic Hilfe",
+      "url": "https://support.claude.com/en/articles/15425695"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html"
+    },
+    {
+      "name": "Anthropic Hilfe",
+      "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html"
+    }
+  ]
+}
