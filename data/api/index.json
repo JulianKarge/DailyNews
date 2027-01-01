@@ -4,11 +4,50 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2026-12-31T05:08:18Z",
-  "count": 203,
-  "latest_date": "2026-12-31",
+  "updated_at": "2027-01-01T05:08:57Z",
+  "count": 204,
+  "latest_date": "2027-01-01",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "weekday": "Freitag",
+      "date_label": "Freitag, 01.01.2027",
+      "title": "Daily AI News, Freitag, 01.01.2027",
+      "dek": "KI-Agenten feilschen in den USA mit Autohändlern um Preise, und Anthropic meldet, einen Hackerangriff abgewehrt zu haben, während bei Google Code von Gemini-Modellen abfloss.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "KI-Agenten",
+        "Autohandel",
+        "Preisverhandlung",
+        "Caredge",
+        "Anthropic",
+        "Claude",
+        "Sicherheit",
+        "Google"
+      ],
+      "hero": {
+        "topic": "KI-Agenten feilschen in den USA mit Autohändlern um Preise, und Anthropic meldet, einen Hackerangriff abgewehrt zu haben, während bei Google Code von Gemini-Modellen abfloss.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-01.svg",
+        "image_alt": "Titelbild der KI-News vom 01.01.2027: der KIFlowstate-Ball, neugierig"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2027-01-01.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2027-01-01.html",
+      "item_count": 2,
+      "source_count": 2,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-01.svg",
+      "mood": "curious",
+      "ball_take": "Wenn Kundenanfragen bald von Agenten kommen, lohnt ein Blick, wie der eigene Posteingang damit umgeht.",
+      "issue": 204,
+      "backfilled": false,
+      "categories": [
+        "practice",
+        "security"
+      ]
+    },
     {
       "id": "2026-12-31",
       "date": "2026-12-31",
