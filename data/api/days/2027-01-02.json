@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 02.01.2027",
+  "title": "Daily AI News, Samstag, 02.01.2027",
+  "issue": 205,
+  "dek": "OpenAIs Desktop-App hat trotz Datenschutz-Schalter Code-Dateien hochgeladen, Anthropic hat Chat-Titel an einen Betrugsschutz-Dienstleister geschickt, und beim Aufnahmegerät Plaud gab es einen Datenabfluss.",
+  "summary": "Drei Meldungen zum Jahreswechsel drehen sich um dieselbe Frage: Wohin gehen Ihre Daten, wenn ein KI-Werkzeug im Hintergrund arbeitet? Bei zwei der drei Fälle haben die Anbieter Fehler eingeräumt, beim dritten ist der Umfang noch offen.",
+  "mood": "alert",
+  "ball_take": "Ein Schalter in den Einstellungen ist noch keine Garantie. Ich würde bei sensiblen Projekten zweimal hinschauen.",
+  "fact": {
+    "value": "über 3 Mio.",
+    "label": "Nutzer hat Plaud laut The Verge nach eigenen Angaben weltweit."
+  },
+  "language": "de",
+  "status": "published",
+  "generated_at": "2027-01-02T05:07:42Z",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Codex",
+    "Datenschutz",
+    "Desktop-App",
+    "Anthropic",
+    "Claude",
+    "Sift",
+    "Plaud",
+    "Aufnahmegerät",
+    "Datenleck"
+  ],
+  "hero": {
+    "topic": "OpenAIs Desktop-App hat trotz Datenschutz-Schalter Code-Dateien hochgeladen, Anthropic hat Chat-Titel an einen Betrugsschutz-Dienstleister geschickt, und beim Aufnahmegerät Plaud gab es einen Datenabfluss.",
+    "accent": "#3369f2",
+    "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02.svg",
+    "image_alt": "Titelbild der KI-News vom 02.01.2027: der KIFlowstate-Ball, wachsam"
+  },
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2027-01-02.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2027-01-02.html",
+  "items": [
+    {
+      "title": "OpenAIs Desktop-App lud trotz Datenschutz-Schalter Code hoch",
+      "summary": "Laut The Decoder hat die Desktop-App für ChatGPT und Codex in Projektordnern mit Git-Versionsverwaltung lokale Dateiänderungen an einen Analytik-Server von OpenAI gesendet, auch bei abgeschaltetem Modelltraining und abgeschalteter Analytik. Zwei unabhängige Tests zeigten das, darunter ein Bericht auf GitHub. OpenAI-Produktmanager Tibo Sottiaux bestätigte den Fehler und erklärte, die Funktion sei abgeschaltet.",
+      "why_it_matters": "Betroffen waren nur Projekte mit Git-Ordnern, gewöhnliche Chats lösten den Upload laut Bericht nicht aus. Wer die App für Programmierprojekte nutzt, sollte prüfen, ob dort Zugangsdaten oder Kundendaten lagen, und gegebenenfalls Schlüssel erneuern. OpenAI sagt, das abgeschaltete Modelltraining sei serverseitig eingehalten worden und die Daten seien ungenutzt geblieben. Das stammt allerdings vom Anbieter selbst.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2027-01-01",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02-1.svg",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "Datenschutz",
+        "Desktop-App"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Anthropic räumt ein: Claude schickte Chat-Titel an Sift",
+      "summary": "Anthropic hat im Claude Help Center mitgeteilt, dass Titel von Chats, Projekten und Artefakten versehentlich an den Betrugsschutz-Anbieter Sift gingen. Bei Claude im Web und in Claude Desktop betrifft das alle Tarife von Juni 2024 bis Dezember 2026. In begrenzten Fällen wurden auch Standortdaten der mobilen App übermittelt. Vollständige Gespräche waren nicht dabei.",
+      "why_it_matters": "Titel können Prompts wörtlich wiedergeben und damit Namen oder Geschäftsinterna enthalten. Nicht betroffen sind laut Anthropic die Claude-API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry und Claude Code im Terminal. Betriebe mit Claude im Web oder Desktop sollten die Mitteilung lesen und prüfen, ob sie ihre Datenschutzdokumentation anpassen müssen. Die Mobil-Apps sollten auf Version 1.260709 oder neuer sein.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2027-01-01",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02-2.svg",
+      "source": {
+        "name": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      },
+      "sources": [
+        {
+          "name": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Datenschutz",
+        "Sift"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Plaud meldet Zugriff auf Aufnahmen und KI-Zusammenfassungen",
+      "summary": "Der Hersteller von KI-Aufnahmegeräten Plaud hat laut The Verge einen Datenvorfall bekannt gegeben. Am 15. Dezember habe das Unternehmen einen Cybervorfall entdeckt, bei dem ein Unbefugter auf einzelne Aufnahmen, Transkripte und KI-Zusammenfassungen eines Teils der Kunden zugreifen konnte. Wie viele Kunden betroffen sind, sagt Plaud nicht.",
+      "why_it_matters": "Wer solche Geräte für Besprechungen oder Kundengespräche nutzt, sollte auf eine Nachricht von Plaud achten, denn Betroffene will das Unternehmen direkt informieren. Offen sind laut The Verge auch die Dauer des Zugriffs und seine Folgen. Betriebe sollten klären, welche Gespräche mit diesen Geräten aufgenommen wurden und ob daraus Meldepflichten entstehen.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2027-01-01",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02-3.svg",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ],
+      "tags": [
+        "Plaud",
+        "Datenschutz",
+        "Aufnahmegerät",
+        "Datenleck"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
+    },
+    {
+      "name": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+  ]
+}

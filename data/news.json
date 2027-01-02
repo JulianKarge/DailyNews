@@ -1,5 +1,45 @@
 [
   {
+    "date": "2027-01-02",
+    "weekday": "Samstag",
+    "dateLabel": "Samstag, 02.01.2027",
+    "title": "Daily AI News, Samstag, 02.01.2027",
+    "summary": "OpenAIs Desktop-App hat trotz Datenschutz-Schalter Code-Dateien hochgeladen, Anthropic hat Chat-Titel an einen Betrugsschutz-Dienstleister geschickt, und beim Aufnahmegerät Plaud gab es einen Datenabfluss.",
+    "file": "pages/2027-01-02.html",
+    "markdownFile": "news/2027-01-02.md",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "Datenschutz",
+      "Desktop-App",
+      "Anthropic",
+      "Claude",
+      "Sift",
+      "Plaud",
+      "Aufnahmegerät",
+      "Datenleck"
+    ],
+    "sources": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
+      },
+      {
+        "label": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      },
+      {
+        "label": "heise online",
+        "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "weekday": "Freitag",
     "dateLabel": "Freitag, 01.01.2027",

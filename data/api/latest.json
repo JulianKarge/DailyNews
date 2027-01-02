@@ -1,102 +1,144 @@
 {
   "schema_version": "1.0",
-  "id": "2027-01-01",
-  "date": "2027-01-01",
-  "weekday": "Freitag",
-  "date_label": "Freitag, 01.01.2027",
-  "title": "Daily AI News, Freitag, 01.01.2027",
-  "issue": 204,
-  "dek": "KI-Agenten feilschen in den USA mit Autohändlern um Preise, und Anthropic meldet, einen Hackerangriff abgewehrt zu haben, während bei Google Code von Gemini-Modellen abfloss.",
-  "summary": "Zum Jahresanfang ist es ruhig bei Produktmeldungen, dafür zeigen zwei Berichte, wie sich der Alltag mit KI verschiebt. Kunden lassen Agenten verhandeln, und Anbieter müssen ihre eigene Sicherheit ernster nehmen.",
-  "mood": "curious",
-  "ball_take": "Wenn Kundenanfragen bald von Agenten kommen, lohnt ein Blick, wie der eigene Posteingang damit umgeht.",
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "weekday": "Samstag",
+  "date_label": "Samstag, 02.01.2027",
+  "title": "Daily AI News, Samstag, 02.01.2027",
+  "issue": 205,
+  "dek": "OpenAIs Desktop-App hat trotz Datenschutz-Schalter Code-Dateien hochgeladen, Anthropic hat Chat-Titel an einen Betrugsschutz-Dienstleister geschickt, und beim Aufnahmegerät Plaud gab es einen Datenabfluss.",
+  "summary": "Drei Meldungen zum Jahreswechsel drehen sich um dieselbe Frage: Wohin gehen Ihre Daten, wenn ein KI-Werkzeug im Hintergrund arbeitet? Bei zwei der drei Fälle haben die Anbieter Fehler eingeräumt, beim dritten ist der Umfang noch offen.",
+  "mood": "alert",
+  "ball_take": "Ein Schalter in den Einstellungen ist noch keine Garantie. Ich würde bei sensiblen Projekten zweimal hinschauen.",
   "fact": {
-    "value": "24,99 USD",
-    "label": "kostet laut t3n beim Anbieter Caredge die Fahrzeugsuche durch einen KI-Agenten, Leasing ausgenommen."
+    "value": "über 3 Mio.",
+    "label": "Nutzer hat Plaud laut The Verge nach eigenen Angaben weltweit."
   },
   "language": "de",
   "status": "published",
-  "generated_at": "2027-01-01T05:08:57Z",
+  "generated_at": "2027-01-02T05:07:42Z",
   "tags": [
-    "KI-Agenten",
-    "Autohandel",
-    "Preisverhandlung",
-    "Caredge",
+    "OpenAI",
+    "ChatGPT",
+    "Codex",
+    "Datenschutz",
+    "Desktop-App",
     "Anthropic",
     "Claude",
-    "Sicherheit",
-    "Google"
+    "Sift",
+    "Plaud",
+    "Aufnahmegerät",
+    "Datenleck"
   ],
   "hero": {
-    "topic": "KI-Agenten feilschen in den USA mit Autohändlern um Preise, und Anthropic meldet, einen Hackerangriff abgewehrt zu haben, während bei Google Code von Gemini-Modellen abfloss.",
+    "topic": "OpenAIs Desktop-App hat trotz Datenschutz-Schalter Code-Dateien hochgeladen, Anthropic hat Chat-Titel an einen Betrugsschutz-Dienstleister geschickt, und beim Aufnahmegerät Plaud gab es einen Datenabfluss.",
     "accent": "#3369f2",
-    "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-01.svg",
-    "image_alt": "Titelbild der KI-News vom 01.01.2027: der KIFlowstate-Ball, neugierig"
+    "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02.svg",
+    "image_alt": "Titelbild der KI-News vom 02.01.2027: der KIFlowstate-Ball, wachsam"
   },
-  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2027-01-01.json",
-  "web_url": "https://juliankarge.github.io/DailyNews/pages/2027-01-01.html",
+  "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2027-01-02.json",
+  "web_url": "https://juliankarge.github.io/DailyNews/pages/2027-01-02.html",
   "items": [
     {
-      "title": "KI-Agenten handeln Autopreise aus, Händler rüsten nach",
-      "summary": "Laut einer t3n-Zusammenschau von Berichten des Wall Street Journal und anderer Medien lassen Käufer in den USA KI-Agenten per E-Mail mit Autohändlern verhandeln. In einem Fall soll ein Agent die Leasingkosten für einen Kia um etwa 1.000 US-Dollar gedrückt haben. Ein Softwareanbieter für Händler testet dagegen einen Prototyp, der vermutlich KI-geschriebene Anfragen erkennt.",
-      "why_it_matters": "Die Zahlen stammen vom Anbieter Caredge selbst und sagen nicht, was Käufer ohne Agent gezahlt hätten. Für Deutschland nennt t3n keine Zahlen: Der BMW-Deutschlandchef nannte die Testergebnisse bei einem Kongress im November erschreckend, das Land der Tests bleibt offen. Betriebe mit Preisverhandlungen per E-Mail sollten damit rechnen, dass Anfragen künftig von Agenten kommen können.",
-      "category": "practice",
-      "category_label": "Praxis",
-      "published": "2026-12-31",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-01-1.svg",
-      "source": {
-        "name": "t3n",
-        "url": "https://t3n.de/news/ki-agenten-autokauf-preisverhandlung-1780287"
-      },
-      "sources": [
-        {
-          "name": "t3n",
-          "url": "https://t3n.de/news/ki-agenten-autokauf-preisverhandlung-1780287"
-        }
-      ],
-      "tags": [
-        "KI-Agenten",
-        "Autohandel",
-        "Preisverhandlung",
-        "Caredge"
-      ],
-      "confidence": "medium"
-    },
-    {
-      "title": "Anthropic wehrt Hackerangriff ab und will Sicherheit priorisieren",
-      "summary": "Anthropic-Chef Dario Amodei hat auf X bestätigt, dass sein Unternehmen diese Woche einen Angriff durch KI-gestützte Hacker abgewehrt hat, wie The Decoder berichtet. Bei Google war zuvor Code von zwei Gemini-Modellen entwendet worden. Anthropic will Sicherheit im kommenden Jahr zur obersten Priorität machen und hat laut dem Bericht Entwickler in die Sicherheitsarbeit verlegt.",
-      "why_it_matters": "Ob Kundendaten von dem Angriff betroffen waren, geht aus dem Bericht nicht hervor. Auch konkrete neue Schutzmaßnahmen nennt er nicht, nur mehr Personal und Fokus ab Januar. Wer Claude geschäftlich nutzt, muss heute nichts umstellen, kann aber bei Anthropic auf weitere Angaben zur Sicherheit achten.",
-      "category": "security",
-      "category_label": "Sicherheit",
-      "published": "2026-12-31",
-      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-01-2.svg",
+      "title": "OpenAIs Desktop-App lud trotz Datenschutz-Schalter Code hoch",
+      "summary": "Laut The Decoder hat die Desktop-App für ChatGPT und Codex in Projektordnern mit Git-Versionsverwaltung lokale Dateiänderungen an einen Analytik-Server von OpenAI gesendet, auch bei abgeschaltetem Modelltraining und abgeschalteter Analytik. Zwei unabhängige Tests zeigten das, darunter ein Bericht auf GitHub. OpenAI-Produktmanager Tibo Sottiaux bestätigte den Fehler und erklärte, die Funktion sei abgeschaltet.",
+      "why_it_matters": "Betroffen waren nur Projekte mit Git-Ordnern, gewöhnliche Chats lösten den Upload laut Bericht nicht aus. Wer die App für Programmierprojekte nutzt, sollte prüfen, ob dort Zugangsdaten oder Kundendaten lagen, und gegebenenfalls Schlüssel erneuern. OpenAI sagt, das abgeschaltete Modelltraining sei serverseitig eingehalten worden und die Daten seien ungenutzt geblieben. Das stammt allerdings vom Anbieter selbst.",
+      "category": "tools",
+      "category_label": "Werkzeuge",
+      "published": "2027-01-01",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02-1.svg",
       "source": {
         "name": "The Decoder",
-        "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/"
+        "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
       },
       "sources": [
         {
           "name": "The Decoder",
-          "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/"
+          "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "Datenschutz",
+        "Desktop-App"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "title": "Anthropic räumt ein: Claude schickte Chat-Titel an Sift",
+      "summary": "Anthropic hat im Claude Help Center mitgeteilt, dass Titel von Chats, Projekten und Artefakten versehentlich an den Betrugsschutz-Anbieter Sift gingen. Bei Claude im Web und in Claude Desktop betrifft das alle Tarife von Juni 2024 bis Dezember 2026. In begrenzten Fällen wurden auch Standortdaten der mobilen App übermittelt. Vollständige Gespräche waren nicht dabei.",
+      "why_it_matters": "Titel können Prompts wörtlich wiedergeben und damit Namen oder Geschäftsinterna enthalten. Nicht betroffen sind laut Anthropic die Claude-API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry und Claude Code im Terminal. Betriebe mit Claude im Web oder Desktop sollten die Mitteilung lesen und prüfen, ob sie ihre Datenschutzdokumentation anpassen müssen. Die Mobil-Apps sollten auf Version 1.260709 oder neuer sein.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2027-01-01",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02-2.svg",
+      "source": {
+        "name": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      },
+      "sources": [
+        {
+          "name": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html"
         }
       ],
       "tags": [
         "Anthropic",
         "Claude",
-        "Sicherheit",
-        "Google"
+        "Datenschutz",
+        "Sift"
+      ],
+      "confidence": "high"
+    },
+    {
+      "title": "Plaud meldet Zugriff auf Aufnahmen und KI-Zusammenfassungen",
+      "summary": "Der Hersteller von KI-Aufnahmegeräten Plaud hat laut The Verge einen Datenvorfall bekannt gegeben. Am 15. Dezember habe das Unternehmen einen Cybervorfall entdeckt, bei dem ein Unbefugter auf einzelne Aufnahmen, Transkripte und KI-Zusammenfassungen eines Teils der Kunden zugreifen konnte. Wie viele Kunden betroffen sind, sagt Plaud nicht.",
+      "why_it_matters": "Wer solche Geräte für Besprechungen oder Kundengespräche nutzt, sollte auf eine Nachricht von Plaud achten, denn Betroffene will das Unternehmen direkt informieren. Offen sind laut The Verge auch die Dauer des Zugriffs und seine Folgen. Betriebe sollten klären, welche Gespräche mit diesen Geräten aufgenommen wurden und ob daraus Meldepflichten entstehen.",
+      "category": "security",
+      "category_label": "Sicherheit",
+      "published": "2027-01-01",
+      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02-3.svg",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ],
+      "tags": [
+        "Plaud",
+        "Datenschutz",
+        "Aufnahmegerät",
+        "Datenleck"
       ],
       "confidence": "medium"
     }
   ],
   "sources": [
     {
-      "name": "t3n",
-      "url": "https://t3n.de/news/ki-agenten-autokauf-preisverhandlung-1780287"
+      "name": "The Decoder",
+      "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
     },
     {
-      "name": "The Decoder",
-      "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/"
+      "name": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
     }
   ]
 }

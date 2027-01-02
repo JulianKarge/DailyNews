@@ -4,11 +4,53 @@
   "title": "DailyNews",
   "description": "Source-basierte tägliche AI-News auf Deutsch.",
   "language": "de",
-  "updated_at": "2027-01-01T05:08:57Z",
-  "count": 204,
-  "latest_date": "2027-01-01",
+  "updated_at": "2027-01-02T05:07:42Z",
+  "count": 205,
+  "latest_date": "2027-01-02",
   "base_url": "https://juliankarge.github.io/DailyNews/",
   "days": [
+    {
+      "id": "2027-01-02",
+      "date": "2027-01-02",
+      "weekday": "Samstag",
+      "date_label": "Samstag, 02.01.2027",
+      "title": "Daily AI News, Samstag, 02.01.2027",
+      "dek": "OpenAIs Desktop-App hat trotz Datenschutz-Schalter Code-Dateien hochgeladen, Anthropic hat Chat-Titel an einen Betrugsschutz-Dienstleister geschickt, und beim Aufnahmegerät Plaud gab es einen Datenabfluss.",
+      "language": "de",
+      "status": "published",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "Datenschutz",
+        "Desktop-App",
+        "Anthropic",
+        "Claude",
+        "Sift",
+        "Plaud",
+        "Aufnahmegerät",
+        "Datenleck"
+      ],
+      "hero": {
+        "topic": "OpenAIs Desktop-App hat trotz Datenschutz-Schalter Code-Dateien hochgeladen, Anthropic hat Chat-Titel an einen Betrugsschutz-Dienstleister geschickt, und beim Aufnahmegerät Plaud gab es einen Datenabfluss.",
+        "accent": "#3369f2",
+        "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02.svg",
+        "image_alt": "Titelbild der KI-News vom 02.01.2027: der KIFlowstate-Ball, wachsam"
+      },
+      "canonical_url": "https://juliankarge.github.io/DailyNews/data/api/days/2027-01-02.json",
+      "web_url": "https://juliankarge.github.io/DailyNews/pages/2027-01-02.html",
+      "item_count": 3,
+      "source_count": 4,
+      "image": "https://juliankarge.github.io/DailyNews/covers/2027-01-02.svg",
+      "mood": "alert",
+      "ball_take": "Ein Schalter in den Einstellungen ist noch keine Garantie. Ich würde bei sensiblen Projekten zweimal hinschauen.",
+      "issue": 205,
+      "backfilled": false,
+      "categories": [
+        "tools",
+        "security"
+      ]
+    },
     {
       "id": "2027-01-01",
       "date": "2027-01-01",
